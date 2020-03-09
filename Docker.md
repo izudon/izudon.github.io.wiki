@@ -27,3 +27,9 @@
   * rm?hello-world -> ? と出ているのは通常の半角スペースの文字化け。
   * tomcat 9.0.6 -> 9.0.31
   * docker run -it -> -i:interactive -t:tty
+
+
+# インストール
+
+* [Ubuntuにdockerをインストールする - Qiita](https://qiita.com/tkyonezu/items/0f6da57eb2d823d2611d)
+
