@@ -1,7 +1,6 @@
-# Docker
+# 勉強
 
-
-## 勉強１：入門
+## １：入門
 
 * [Docker入門 - さくらのナレッジ](https://knowledge.sakura.ad.jp/13265/)
 
