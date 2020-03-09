@@ -1,5 +1,11 @@
 # 勉強
 
+
+## ２：ローカルリポジトリの作り方（ハンズオンで必須）
+
+* [Deploy a registory server | Docker Documentation](https://docs.docker.com/registry/deploying/) <- [Google翻訳](https://translate.google.co.jp/translate?hl=ja&sl=auto&tl=ja&u=https%3A%2F%2Fdocs.docker.com%2Fregistry%2Fdeploying%2F) みてから原文読むと良い。
+
+
 ## １：入門
 
 * [Docker入門 - さくらのナレッジ](https://knowledge.sakura.ad.jp/13265/)
