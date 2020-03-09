@@ -8,7 +8,8 @@
 ### 個人的感想
 
 * Ouch!（痛い思い）
-  * stop しないで rm すると、使用不能になることがあることがわかった。
+  * stop しないで rm すると、使用不能になることがあることがわかった。  
+    -> [対処法](https://nsmr.tk/removalinprogress.html) サービスを止めてディレクトリ /var/lib/docker/containers/(Container ID) を削除
   * docker stop は数秒かかる場合がある。Ctl-C すると不安定になる恐れ。気長に待つ。
   * docker stop するとコンテナ内で起動していた tomcat daemon も stop 。  
     次に docker start しても立ち上がってないので再度入って立ち上げる必要があった。
