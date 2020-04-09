@@ -1,0 +1,1 @@
+![Redmine を支える構造](https://izudon.github.io/images/redmine-structure.jpg)
