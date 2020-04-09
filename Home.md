@@ -5,11 +5,6 @@
 * [その他](https://a1.izudon.net/fswiki/wiki.cgi?page=%A5%CB%A5%E5%A1%BC%A5%B9%A5%B9%A5%BF%A5%F3%A5%C9)
 
 
-# ToDo
-
-* [ウィキペディアタウンの歩き方（１） - Qiita](https://qiita.com/Unimoi/items/6bb881533e746b6e7394) の要約。
-
-
 ## 地図
 
 * [[地理院地図パートナーネットワーク会議]]
@@ -17,10 +12,9 @@
 * [[ベクトルタイル]]
 * [[オープンデータ]]
 
-## 技術一般
 
+## 勉強
+
+* [ウィキペディアタウンの歩き方（１） - Qiita](https://qiita.com/Unimoi/items/6bb881533e746b6e7394) の要約。
 * [[Docker]]
-
-## Redmine
-
 * [[Step By Step Redmine]]
