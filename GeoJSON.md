@@ -36,7 +36,7 @@
 > * MultiPoint（地点の集合）
 > * MultiLineString（連続直線の集合）
 > * MultiPolygon（多角形の集合）
-> * GeometryCollection（ジオメトリコレクション）
+> * GeometryCollection（空間領域のコレクション）
 >
 > GeoJSON における Feature は
 >
