@@ -1,0 +1,5 @@
+* 仕様
+  * [Specification.ja · topojson/topojson Wiki](https://github.com/topojson/topojson/wiki/Specification.ja)
+* 原理
+  * [TopoJSON v2, v3の使い方 -コマンドライン編- - Qiita](https://qiita.com/cieloazul310/items/6dfd73952304ab61cd20)
+
