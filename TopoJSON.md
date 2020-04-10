@@ -1,3 +1,5 @@
+![TopoJSON 概念図](https://github.com/mbostock/topojson/wiki/example.png)
+
 * 仕様
   * [Specification.ja · topojson/topojson Wiki](https://github.com/topojson/topojson/wiki/Specification.ja)
 * 原理
