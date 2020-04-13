@@ -12,7 +12,7 @@
 * [[ベクトルタイル]]
 * [[オープンデータ]]
 * [[例えば新大阪駅付近で１ｍは経緯度何度に相当するか]]
-* [[Leaflet]] / [[D3 + Leaflet]]
+* [[Leaflet]] / [[D3 plus Leaflet]]
 * [[GeoJSON]]
 * [[TopoJSON]]
 
