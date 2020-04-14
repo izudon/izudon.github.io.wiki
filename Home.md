@@ -16,7 +16,13 @@
 * [[GeoJSON]]
 * [[TopoJSON]]
 
-## 勉強
+
+## 経営
+
+* [[OKR]]
+
+
+## ＩＴ
 
 * [[GitHub Pages]] / [[Jekyll]] / [[Markdown]]
 * [[Docker]]
