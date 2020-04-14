@@ -18,8 +18,7 @@
 
 ## 勉強
 
-* [[GitHub Pages]]
-* [[Markdown]]
-* [[Redmine]]
+* [[GitHub Pages]] / [[Jekyll]] / [[Markdown]]
 * [[Docker]]
+* [[Redmine]]
 * [ウィキペディアタウンの歩き方（１） - Qiita](https://qiita.com/Unimoi/items/6bb881533e746b6e7394) の要約。
