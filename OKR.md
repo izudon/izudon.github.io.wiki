@@ -1,3 +1,5 @@
+OK牧場じゃないよ。OKRだよ。
+
 # 情報源
 
 * [潜入！グーグル経営道場 | ダイヤモンド・オンライン](https://diamond.jp/list/feature/p-googledojo)
