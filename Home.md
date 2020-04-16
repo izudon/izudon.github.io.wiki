@@ -24,6 +24,7 @@
 
 ## ＩＴ
 
+* [[機械学習]]
 * [[GitHub Pages]] / [[Jekyll]] / [[Markdown]]
 * [[Docker]]
 * [[Redmine]]
