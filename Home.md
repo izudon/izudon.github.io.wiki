@@ -24,7 +24,7 @@
 
 ## ＩＴ
 
-* [[機械学習]]
+* [[機械学習]] / [[Deep Learning]]
 * [[GitHub Pages]] / [[Jekyll]] / [[Markdown]]
 * [[Docker]]
 * [[Redmine]]
