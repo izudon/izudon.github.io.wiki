@@ -25,7 +25,7 @@
 ## ＩＴ
 
 * [[機械学習]] / [[Deep Learning]]
-* [[GitHub Pages]] / [[Jekyll]] / [[Markdown]]
+* [[GitHub Pages]] / [[Jekyll]] / [[Markdown]] / [[全角スペース]]
 * [[Docker]]
 * [[Redmine]]
 * [ウィキペディアタウンの歩き方（１） - Qiita](https://qiita.com/Unimoi/items/6bb881533e746b6e7394) の要約。
