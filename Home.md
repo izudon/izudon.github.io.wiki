@@ -13,6 +13,11 @@
 / [大阪メトロ](https://www.google.co.jp/search?tbm=nws&q=%E5%A4%A7%E9%98%AA%E3%83%A1%E3%83%88%E3%83%AD)
 / [東京メトロ](https://www.google.co.jp/search?tbm=nws&q=%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD)
 / [東急](https://www.google.co.jp/search?tbm=nws&q=%E6%9D%B1%E6%80%A5)
+* [大成建設](https://www.google.co.jp/search?tbm=nws&q=%E5%A4%A7%E6%88%90%E5%BB%BA%E8%A8%AD)
+/ [鹿島建設](https://www.google.co.jp/search?tbm=nws&q=%E9%B9%BF%E5%B3%B6%E5%BB%BA%E8%A8%AD)
+/ [清水建設](https://www.google.co.jp/search?tbm=nws&q=%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD)
+/ [大林組](https://www.google.co.jp/search?tbm=nws&q=%E5%A4%A7%E6%9E%97%E7%B5%84)
+/ [竹中工務店](https://www.google.co.jp/search?tbm=nws&q=%E7%AB%B9%E4%B8%AD%E5%B7%A5%E5%8B%99%E5%BA%97)
 * [万博](https://www.google.co.jp/search?tbm=nws&q=%e4%b8%87%e5%8d%9a)
 / [その他](https://a1.izudon.net/fswiki/wiki.cgi?page=%A5%CB%A5%E5%A1%BC%A5%B9%A5%B9%A5%BF%A5%F3%A5%C9)
 
