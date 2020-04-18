@@ -15,6 +15,7 @@
 / [東急](https://www.google.co.jp/search?tbm=nws&q=%E6%9D%B1%E6%80%A5)
 * [地理院](https://www.google.co.jp/search?tbm=nws&q=%E5%9C%B0%E7%90%86%E9%99%A2)
 / [地理空間情報](https://www.google.co.jp/search?tbm=nws&q=%E5%9C%B0%E7%90%86%E7%A9%BA%E9%96%93%E6%83%85%E5%A0%B1)
+/ [ベクトルタイル](https://www.google.co.jp/search?tbm=nws&q=%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%AB)
 / [OpenStreetMap](https://www.google.co.jp/search?tbm=nws&q=OpenStreetMap)
 / [Mapbox](https://www.google.co.jp/search?tbm=nws&q=Mapbox)
 / [ジオパーク](https://www.google.co.jp/search?tbm=nws&q=%E3%82%B8%E3%82%AA%E3%83%91%E3%83%BC%E3%82%AF)
