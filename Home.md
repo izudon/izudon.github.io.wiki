@@ -17,13 +17,10 @@
 * [[TopoJSON]]
 
 
-## 経営
-
-* [[Google]] / [[OKR]]
-
-
 ## ＩＴ
 
+* [[Google]] / [[OKR]]
+* [[レスポンシブデザイン]] / [[ウェブフォント]]
 * [[機械学習]] / [[Deep Learning]]
 * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[全角スペース]]
 * [[Emacs]]
