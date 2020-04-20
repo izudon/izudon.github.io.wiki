@@ -1,5 +1,14 @@
 * [Jekyll • Simple, blog-aware, static sites | Transform your plain text into static websites and blogs](https://jekyllrb.com/)
 
+# 2nd step
+
+* `$ jekyll new my-awesome-site` をしたあと、各フォルダの意味合いやなんかを・・・
+* [Step by Step Tutorial](https://jekyllrb.com/docs/step-by-step/01-setup/) を読んで理解するのが最も理にかなった学び方かと思う。
+* [[gem と bundler|gem]] についても一定の理解があった方が良い。
+* `$ bundle exec jekyll serve --host=0.0.0.0` ああこれについても言いたいのだけれど。
+* あともう少し踏み込んで描きたいけどちょっと先を急ぐ。
+
+
 # 1st step
 
 公式サイトの手軽さ満載の以下３コマンドを苦労して実行する。
