@@ -71,7 +71,7 @@
 * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]]
 * [[機械学習]] / [[Deep Learning]] / [[Pillow]]
 * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[全角スペース]]
-* [[gem と bundler|gem]] / [[Redmine]]
+* [[gem]] / [[bundler]] / [[Redmine]]
 * [[Matplotlib]]
 * [[Emacs]]
 * [[Docker]]
