@@ -6,7 +6,10 @@
 ## 解
 
 * ズバリ `plt.show()` のかわりにに `plt.savefig('<filename>')` を呼び出す。
-* ただし `matplotlib.pylab` を `import` する前段で `matplotlib.use('Agg')` しておく必要があるらしい。
+* ただし `matplotlib.pylab` を `import` する前段で `matplotlib.use('Agg')` しておく。
+  * なんでもこれは「バックエンドの指定」をしているらしく、  
+    バックエンドの指定は `matplotlib.pylab` が `import` される前にやらないと  
+    後だと既に指定されてしまっているとのことだ（エラーメッセージによれば）。
 
 ```python
 import numpy as np
