@@ -69,7 +69,7 @@
 
 * [[Google]] / [[OKR]] / [[凡人のための地域再生入門]]
 * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]]
-* [[機械学習]] / [[Deep Learning]]
+* [[機械学習]] / [[Deep Learning]] / [[Pillow]]
 * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[全角スペース]]
 * [[gem と bundler|gem]] / [[Redmine]]
 * [[Matplotlib]]
