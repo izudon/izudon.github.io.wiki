@@ -30,7 +30,7 @@ plt.savefig( 'a.svg' ) #-- ここでファイルに吐かれる
   解像度などをオプションで指定できる。
   * -> [matplotlib.pyplot.savefig — Matplotlib 3.1.2 documentation](https://matplotlib.org/3.1.1/api/_as_gen/matplotlib.pyplot.savefig.html) 公式Doc
 
-![](https://izudon.github.io/images/b.svg)
+![](https://izudon.github.io/assets/images/deep-learning-from-scratch/b.svg)
 
 ```python
 plt.plot(y)

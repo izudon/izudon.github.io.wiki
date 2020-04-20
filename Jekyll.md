@@ -58,7 +58,7 @@ $ bundle exec jekyll serve --host=0.0.0.0
   情報元：[ruby - Connect to a locally built Jekyll Server using mobile devices in the LAN - Stack Overflow](https://stackoverflow.com/questions/16608466/connect-to-a-locally-built-jekyll-server-using-mobile-devices-in-the-lan)
 * CentOS の場合、ファイアウォールをオフることも必要。
 
-![こんなのができた](https://izudon.github.io/images/my-awesome-site.png)
+![こんなのができた](https://izudon.github.io/assets/images/for-github-wiki/my-awesome-site.png)
 
 
 # 参考
