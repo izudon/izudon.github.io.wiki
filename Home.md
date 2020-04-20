@@ -51,6 +51,7 @@
 * [万博](https://www.google.co.jp/search?tbm=nws&q=%e4%b8%87%e5%8d%9a)
 / [国連](https://www.google.co.jp/search?tbm=nws&q=%E5%9B%BD%E9%80%A3)
 / [[ニュースリンクの作り方]]
+/ [-> ホームページへ](https://izudon.github.io/)
 
 ## 地図
 
