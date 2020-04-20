@@ -15,3 +15,15 @@
   解像度などをオプションで指定できる。
 
 ![](https://izudon.github.io/images/b.svg)
+
+```python
+plt.plot(y)
+plt.savefig('out_graph.png', dpi=300, orientation='portrait', transparent=False, pad_inches=0.0)
+plt.savefig('out_graph2.pdf', orientation='portrait', transparent=False, bbox_inches=None, frameon=None)
+plt.show()
+```
+
+# 参考
+
+* [matplotlibで作成したプロットを画像ファイルに保存する方法 - Qiita](https://qiita.com/koichifukushima/items/e63e642431db92178188)
+* [python グラフプロットとファイル保存 - Qiita](https://qiita.com/taiko1/items/85dec473dcfe75cd1a07)
