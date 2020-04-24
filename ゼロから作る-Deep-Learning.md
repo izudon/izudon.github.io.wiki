@@ -2,6 +2,31 @@
 
 まとめとかないと忘れる・・・
 
+# ６章 畳み込みニューラルネットワーク
+
+畳み込みニューラルネットワーク ( convolutional neural network : CNN ) とは・・・
+
+Affine 演算を行う Affine レイヤに替えて
+
+* 畳み込み演算を行う「**Convlution レイヤ（畳み込み層）**」
+* プーリング演算を行う「**Pooling レイヤ（プーリング層）**」
+
+を実装したニューラルネットワーク。
+
+これまでのニューラルネットワーク
+
+* 入力値 -- Affine - ReLU - Affine - Relu -- Affine - Softmax - 出力値
+
+畳み込みニューラルネットワーク（CNN）
+
+* 入力値 -- **Conv** - ReLU - **Pool** -- **Conv** - ReLU - **Pool** -- **Conv** - ReLU -- Affine - ReLU -- Affine - Softmax - 出力値
+
+> * これまでのニューラルネットワーク
+>    * 隣接層ですべてのノードがすべてのノードと結合
+>       * -> **全結合（fully-connected）** という
+> * 畳み込みニューラルネットワーク（CNN）は全結合ではない。
+
+
 # ５章 誤差逆伝搬法
 
 ### 偏微分（再び）
