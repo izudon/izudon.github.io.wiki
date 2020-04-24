@@ -70,12 +70,12 @@ Affine 演算を行う Affine レイヤに替えて
 |-|-|
 |N|バッチ処理１単位のデータ数|
 
-```python
->>> import numpy as np
->>> x = np.random.rand( 10, 1, 28, 28 )
->>> x.shape
-(10, 1, 28, 28)
-```
+> ```python
+> >>> import numpy as np
+> >>> x = np.random.rand( 10, 1, 28, 28 )
+> >>> x.shape
+> (10, 1, 28, 28)
+> ```
 
 ＾ こういうこと（実装で入力が４次元配列になる）
 
