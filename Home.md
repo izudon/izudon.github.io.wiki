@@ -73,5 +73,5 @@
 * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[全角スペース]]
 * [[gem]] / [[bundler]] / [[Rake]] / [[Redmine]]
 * [[Matplotlib]]
-* [[Ubuntu 20.04 LTS]] / [[Emacs]] / [[Docker]]
+* [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]]
 * [ウィキペディアタウンの歩き方（１） - Qiita](https://qiita.com/Unimoi/items/6bb881533e746b6e7394) の要約。
