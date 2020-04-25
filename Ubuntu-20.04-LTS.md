@@ -2,9 +2,30 @@
 
 # 2020-04-25 Sat.
 
-## 3) 基本的な初期設定
+## 4) ツール類のインストール
 
-* :
+* 開発ツールのインストール
+  * `$ sudo apt install build-essential`
+
+## 3) 日本／日本語環境にする
+
+```sh
+#-- 日本語ランゲージパックのインストール
+#   >>> ls や date など基本的なコマンドの出力やエラーメッセージの日本語のもの
+$ sudo apt -y install language-pack-ja
+
+#-- デフォルトロケールを日本語にする
+#   >>> ロケールを日本語に設定すれば出力やエラーメッセージなどが日本語になる
+$ sudo update-locale LANG=ja_JP.UTF8
+
+#-- 日本語manページのインストール
+#   >>> $ man ls などが日本語で読める manpages-ja-dev : man stdio など
+$ sudo apt -y install manpages-ja manpages-ja-dev
+
+#-- タイムゾーンを日本（Asia/Tokyo）にする
+#   >>> GUI もあるらしい sudo dpkg-reconfigure tzdata
+$ sudo timedatectl set-timezone Asia/Tokyo
+```
 
 ## 2) ISO イメージよりインストール
 
