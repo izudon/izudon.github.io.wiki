@@ -41,3 +41,8 @@ git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
    * システム全体としてインストールしてある gem を一部参照してしまったり  
      ということなく、バージョンを含めて解決済みの依存関係のもと、  
      ゴキゲンにコマンドが働いてくれる。
+
+
+# 参考
+
+* [bundler、bundle execについて　※自分用メモ - Qiita](https://qiita.com/dawn_628/items/1821d4eef22b9f45eea8?fbclid=IwAR3ys4ECqOSM6ms2q1oipd_HWmAjSmlVNd4Xy6QSOlL95qrLvm0NC9K0WtA#-bundler%E3%82%92%E4%BD%BF%E3%81%86%E5%A0%B4%E5%90%88%E3%81%AF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E5%85%88%E9%A0%AD%E3%81%ABbundle-exec%E3%82%92%E4%BB%98%E3%81%91%E3%82%8B%E3%81%93%E3%82%8C%E3%82%92%E3%82%84%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%81%B4%E3%81%AEgem%E3%82%92%E6%8C%87%E5%AE%9A%E3%81%97%E3%81%9F%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%85%B1%E9%80%9A%E3%81%AE%E5%A0%B4%E6%89%80%E3%82%92%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%81%AB%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%8C%E5%AE%9F%E8%A1%8C%E3%81%95%E3%82%8C%E3%82%8B)
