@@ -2,6 +2,12 @@
 
 # 2020-04-25 Sat.
 
+## 5) Ruby, Jekyll 関係
+
+* `sudo apt install zlib1g-dev`
+  * nokogiri に必要
+
+
 ## 4) ツール類のインストール
 
 * 開発ツールのインストール
