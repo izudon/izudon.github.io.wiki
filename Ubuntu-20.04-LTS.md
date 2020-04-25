@@ -6,6 +6,8 @@
 
 * 開発ツールのインストール
   * `$ sudo apt install build-essential`
+* その他諸々
+  * `$ sudo apt install emacs bundler imagemagick zip unzip curl wget`
 
 ## 3) 日本／日本語環境にする
 
