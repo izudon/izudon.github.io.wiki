@@ -6,7 +6,7 @@
 * Rails 内の ActiveRecord という機能が Ruby を SQL に自動翻訳する。  
 * -> いわゆる O/R マッパーである。
 * Rails で用いられている（MVCフレームワークにおける）モデル（M）（≒データ型）に  
-  変更のがある時、差分を SQL に翻訳して出力するコマンドがある。
+  変更がある時、差分を SQL に翻訳して出力するコマンドがある。
    * 例 `$ rails g model Blog` -- Blog というモデルについて出力する場合
 * 新規に生成するコマンドもある
    * 例 `$ rails g migration CreateBlogs` -- Blog というモデルについて出力する場合
