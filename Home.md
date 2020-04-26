@@ -68,7 +68,8 @@
 ## ＩＴ
 
 * [[Google]] / [[OKR]] / [[凡人のための地域再生入門]]
-* [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]] / [[rsvg-convert]]
+* [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]] / [[rsvg-convert]]  
+  [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]]
 * [[機械学習|scikit learn と TensorFlow による実践機械学習]] / [[ゼロから作る Deep Learning]] / [[Pillow]]
 * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[全角スペース]]
 * [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]]
