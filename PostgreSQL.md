@@ -10,3 +10,4 @@ $ pg_dump <DB_name> > backup.sql
 # 参考
 
 * [Redmineのバックアップとリストア - Redmineガイド](http://guide.redmine.jp/RedmineBackupRestore/)
+* [オープンソースデータベース標準教科書](https://oss-db.jp/ossdbtext)
