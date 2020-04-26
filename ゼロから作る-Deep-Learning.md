@@ -39,7 +39,7 @@
   * 収束を早く、精度を高く：
      * SGD -> Momentum, AdaGrad, Adam 
   * 重みの初期値：
-     * シグモイド関数 -> ReLU
+     * シグモイド関数 -> Xavier の初期値
      * ReLU -> He の初期値、がベストプラクティス。
   * Batch Normalization
      * 初期値を程よく分散させる計算をレイヤとして差し込む方法。
