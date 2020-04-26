@@ -196,7 +196,7 @@ Affine 演算を行う Affine レイヤに替えて
 
 これまでのニューラルネットワーク
 
-* 入力値 -- Affine - ReLU - Affine - Relu -- Affine - Softmax - 出力値
+* 入力値 -- Affine - ReLU —- Affine - Relu -- Affine - Softmax - 出力値
 
 畳み込みニューラルネットワーク（CNN）
 
