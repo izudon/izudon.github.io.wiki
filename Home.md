@@ -71,7 +71,7 @@
 * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]] / [[rsvg-convert]]
 * [[機械学習|scikit learn と TensorFlow による実践機械学習]] / [[ゼロから作る Deep Learning]] / [[Pillow]]
 * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[全角スペース]]
-* [[gem]] / [[bundler]] / [[Rake]] / [[Redmine]] / [[PostgreSQL]]
+* [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]]
 * [[Matplotlib]]
 * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]]
 * [ウィキペディアタウンの歩き方（１） - Qiita](https://qiita.com/Unimoi/items/6bb881533e746b6e7394) の要約。
