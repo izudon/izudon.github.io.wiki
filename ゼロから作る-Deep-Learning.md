@@ -343,7 +343,7 @@ MNIST で検証
 
 ### Adam
 
-* Momentum の慣性と AraGrad の適応的減衰を  
+* Momentum の慣性と AdaGrad の適応的減衰を  
   いいとこ取りしたようなアルゴリズム（詳細省略）。
 
 ### MNIST で検証
