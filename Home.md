@@ -67,12 +67,16 @@
 
 ## ＩＴ
 
-* [[Google]] / [[OKR]] / [[凡人のための地域再生入門]]
-* [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]] / [[rsvg-convert]]  
-  [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]]
-* [[機械学習|scikit learn と TensorFlow による実践機械学習]] / [[ゼロから作る Deep Learning]] / [[Pillow]]
+* [[Google]] / [[OKR]] / 書籍
+  * 『 [[凡人のための地域再生入門]] 』
+* [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]] / 書籍
+  * 『 [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]] 』
+* [[機械学習]] / 書籍
+  * 『 [[scikit learn と TensorFlow による実践機械学習]] 』
+  * 『 [[ゼロから作る Deep Learning]] 』 / [[Pillow]] / [[Matplotlib]]
+* [[Node]] / [[npm]] / 書籍
+  * 『 [[Node クックブック]] 』
 * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[全角スペース]]
 * [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]]
-* [[Matplotlib]]
-* [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]]
+* [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]]
 * [ウィキペディアタウンの歩き方（１） - Qiita](https://qiita.com/Unimoi/items/6bb881533e746b6e7394) の要約。

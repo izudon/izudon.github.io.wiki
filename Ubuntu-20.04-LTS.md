@@ -1,5 +1,19 @@
 インストールしてから何をしたかを淡々と記録していくページ。
 
+# 2020-04-27 Mon.
+
+## 2) Emacs のモード
+
+* `$ sudo apt install elpa-markdown-mode js2-mode`
+  * Markdown, JavaScript の編集で着色してくれる環境。
+  * 拡張子を見て自動的にやってくれる（~/.emacs 編集の必要なし）
+
+## 1) Node.js 関係
+
+* `$ sudo apt install npm`
+* `$ sudo npm -g install hotnode`
+
+
 # 2020-04-25 Sat.
 
 ## 5) Ruby, Jekyll 関係
