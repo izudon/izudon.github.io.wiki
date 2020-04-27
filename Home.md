@@ -60,9 +60,6 @@
 * [[ベクトルタイル]]
 * [[オープンデータ]]
 * [[例えば新大阪駅付近で１ｍは経緯度何度に相当するか]]
-* [[Leaflet]] / [[D3 plus Leaflet]] / [[D3]]
-* [[GeoJSON]]
-* [[TopoJSON]]
 
 
 ## ＩＴ
@@ -71,11 +68,13 @@
   * 『 [[凡人のための地域再生入門]] 』
 * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]] / 書籍
   * 『 [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]] 』
-* [[機械学習]] / 書籍
+* [[機械学習]] / [[Pillow]] / [[Matplotlib]] / 書籍
   * 『 [[scikit learn と TensorFlow による実践機械学習]] 』
-  * 『 [[ゼロから作る Deep Learning]] 』 / [[Pillow]] / [[Matplotlib]]
+  * 『 [[ゼロから作る Deep Learning]] 』
 * [[Node]] / [[npm]] / 書籍
   * 『 [[Node クックブック]] 』
+* [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / 書籍
+  * 『 [[インタラクティブ・データビジュアライゼーション]] 』
 * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[全角スペース]]
 * [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]]
 * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]]
