@@ -2,6 +2,34 @@
 
 そうですこの本を読んで、20年前の古いウェブ知識から更新しなければならない部分を抜書きしていこうと思う。
 
+# レイアウトの新知識
+
+## "Flexbox"
+
+## "CSS グリッド"
+
+# 豆知識
+
+## 背景指定
+
+* `background-size: cover` で「幅一杯」、  
+  `background-size: contain` で「高さ一杯」に引き延ばされる（pp.124-125）
+* `background-position: top center` で範囲上部中央位置からになり、  
+  `background-position: 30px 80px` で +30+80 位置からになる（pp.126-127）
+
+## ブロック要素
+
+* `<div>` 以外にも様々なブロック要素のタグがある（pp.83-85）
+  * `<header>` - ヘッダ部
+  * `<nav>` - ナビゲーションメニュー
+  * `<section>` - まとまり
+  * `<main>` - メインコンテンツ
+  * `<aside>` - サイドメニュー
+  * `<footer>` - フッタ部
+  * `<div>` - 特に意味を付与しない「まとまり」
+
+## その他
+
 * IDを使ってページ内リンクを作成できる（p.151）
   ```html
   <div id="section01"></div> <- <a href="#section01">section01</a> -- こういうのが可能。
@@ -14,15 +42,3 @@
   ```html
   <p style="line-height: 1.2"></p> -- 行高の1.2倍が行送り。
   ```
-* `background-size: cover` で「幅一杯」、  
-  `background-size: contain` で「高さ一杯」に引き延ばされる（pp.124-125）
-* `background-position: top center` で範囲上部中央位置からになり、  
-  `background-position: 30px 80px` で +30+80 位置からになる（pp.126-127）
-* `<div>` 以外にも様々なブロック要素のタグがある（pp.83-85）
-  * `<header>` - ヘッダ部
-  * `<nav>` - ナビゲーションメニュー
-  * `<section>` - まとまり
-  * `<main>` - メインコンテンツ
-  * `<aside>` - サイドメニュー
-  * `<footer>` - フッタ部
-  * `<div>` - 特に意味を付与しない「まとまり」
