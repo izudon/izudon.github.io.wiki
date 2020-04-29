@@ -6,6 +6,13 @@
 
 ## "Flexbox"
 
+```html
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+```
+
 ## "CSS グリッド"
 
 # 豆知識
