@@ -16,6 +16,21 @@
   `background-size: contain` で「高さ一杯」に引き延ばされる（pp.124-125）
 * `background-position: top center` で範囲上部中央位置からになり、  
   `background-position: 30px 80px` で +30+80 位置からになる（pp.126-127）
+* 背景画像に色を重ねられる（乗算、スクリーン、オーバレイなど方式指定できる）  
+  ```html
+  background-color: #0bd ;
+  background-blend-mode: overlay ;
+  ```
+* 背景色を（線形または円形）グラデーションにできる。
+  ```html
+  background-image: linear-gradient(#c9ffbf, #ffafbd);
+  ```
+* 背景色をグラデーションにして背景画像に重ねられる。
+  ```html
+  background-image: url(../images/main-bg.jpg), linear-gradiend(#c9ffbf, #ffafbd);
+  background-blend-mode: luminosity;
+  ```
+
 
 ## ブロック要素
 
