@@ -28,6 +28,16 @@
   * `<footer>` - フッタ部
   * `<div>` - 特に意味を付与しない「まとまり」
 
+## リセットCSS
+
+* [filipelinhares/ress: 🚿 A modern CSS reset](https://github.com/filipelinhares/ress) - [unpkg.com](https://unpkg.com/ress/dist/ress.min.css)
+* [Eric meyer's Reset CSS](https://meyerweb.com/eric/tools/css/reset/)
+* [Normalize.css by Necolas](https://necolas.github.io/normalize.css/)
+
+ブラウザ毎に異なるデフォルトのCSSを一旦リセットするためのCSS。  
+全部リセットするものや基本的な設定は残すものなど様々な種類がある。
+
+
 ## その他
 
 * IDを使ってページ内リンクを作成できる（p.151）
