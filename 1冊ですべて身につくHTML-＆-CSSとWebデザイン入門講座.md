@@ -68,6 +68,10 @@
   * `<aside>` - サイドメニュー
   * `<footer>` - フッタ部
   * `<div>` - 特に意味を付与しない「まとまり」
+* `border-radius:` で角丸にできる。
+  * `border-radius: 5px` ４隅に５ピクセルの角丸。
+  * `border-radius: 50%` 円形のブロックになる。
+
 
 ## リセットCSS
 
