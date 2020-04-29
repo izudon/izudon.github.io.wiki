@@ -6,7 +6,7 @@
 
 ## "Flexbox"
 
-```html
+```css
 .container{
     display: flex;
     justify-content: space-between;
@@ -18,13 +18,13 @@
 ## 絶対位置指定
 
 * 親要素
-  ```html
+  ```css
   .parent{
       position: relative;  /* 前フリとして相対位置を指定 */
   }
   ```
 * 子要素
-  ```html
+  ```css
   .child {
       position: absolute;  /* 絶対位置 */
       top: 0;
@@ -43,17 +43,17 @@
 * `background-position: top center` で範囲上部中央位置からになり、  
   `background-position: 30px 80px` で +30+80 位置からになる（pp.126-127）
 * 背景画像に色を重ねられる（乗算、スクリーン、オーバレイなど方式指定できる）  
-  ```html
+  ```css
   background-color: #0bd ;
   background-blend-mode: overlay ;
   ```
 * 背景色を（線形または円形）グラデーションにできる。
-  ```html
+  ```css
   background-image: linear-gradient(#c9ffbf, #ffafbd);
   ```
 * 背景色をグラデーションにして背景画像に重ねられる。
-  ```html
-  background-image: url(../images/main-bg.jpg), linear-gradiend(#c9ffbf, #ffafbd);
+  ```css
+  background-image: url(/images/main-bg.jpg), linear-gradiend(#c9ffbf, #ffafbd);
   background-blend-mode: luminosity;
   ```
 
@@ -86,7 +86,7 @@
 ## その他
 
 * 色を半透明指定にできる（p.210）
-  ```html
+  ```css
   border-top: 1px, rgba(255,255,255,.5) solod;
   ```
 * IDを使ってページ内リンクを作成できる（p.151）
