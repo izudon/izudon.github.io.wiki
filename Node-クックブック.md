@@ -1,15 +1,86 @@
 [![Node クックブック](https://images-na.ssl-images-amazon.com/images/P/4873116066.09._PC__.jpg)](https://amazon.jp/dp/4873116066)
 
 
+# 本書で使われるモジュール
+
+* ６章 Express で開発をスピードアップ
+  * `express`
+* ５章 Websocket を使って Ajax を超える
+  * `websocket`
+  * `socket.io` サーバからクライアントの（またはその逆）メソッドを呼び出せる。
+    * 'コールバック' という。
+  * `now` Nowjs コールバックを一段と簡単にした。
+  * `socket.io-client`
+* ４章 データベース接続
+  * `ya-csv` CSVファイル
+  * `mysql` MySQL
+  * `mongodb` MongoDB
+  * `mongoskin` `mongodb` のスーパーセット
+  * `cradle` CouchDB - ACID をサポート。
+     * CouchDB は REST API 準拠なので http.request で全部できなくもない。
+     * MongoDB も 4.0 からトランザクション（ACID　特性）をサポートした。
+  * `redis` Redis - メモリ内に収まる程度のデータの場合、最適な選択肢。
+  * `hiredis` Cで書いた `redis`。Redis 提供。`redis` よりも高速。
+* ３章 データのシリアル化
+  * JSON は `JSON.dtringify()` `JSON.parse()` がビルトインされている。
+  * `xml2js` XMLファイル・データを扱う
+  * `colors` 色をつけやすくする
+* ２章 HTTPオブジェクトをより深く
+  * `connect`
+  * `formidable`
+* １章 Webサーバを立てる
+  * `http` - HTTP サーバや HTTP 接続を構築したりする場合
+  * `path` - パスのベースネームを取得したりする場合など
+  * `fs` - ファイルシステムのファイルを利用する場合
+  * `url` - クエリストリングを取り出す場合など
+  * `querystring` - ポストデータを連想記憶配列化する場合など
+
+
 # ２章 HTTP オブジェクトをより深く
+
+## 2.2 アップロードファイルを受信する
+
+```shell
+$ sudo npm install -g formidable
+```
+
+```html
+<form method="post" enntype="multipart/form-data">
+	<input type="file" name="userfile1"><br>
+	<input type="file" name="userfile1"><br>
+	<input type="submit">
+</form>
+```
+
 
 ## 2.1 POST データを処理する
 
 * PHP では `$_POST['fieldname']` を使える。
   * POST データを `$_POST[]` に格納するまでブロッキングされているため。
 * Node ではどうやるかはすべて開発者に委ねられている。
+* `querystring` モジュール
+  * `querystring.parse( postData )` でポストデータを連想記憶配列化できる。
+* `util` モジュール
+  * `util.inspect(postDataObject)` で、オブジェクトをJSON形式で出力。
 
+### 2.1.1 connect.bodyParser を使う。
 
+```shell
+$ sudo npm install -g connect
+```
+
+* `connect` モジュールによるサーバの生成
+  * メソッドチェーンで様々な設定をつなぎ、  
+    最後にコールバック関数をチェーンする。
+
+```javascript
+var app = connect()
+	.use( connect.bodyParser() )
+	.use( connect.limit('64kb') )
+	.use( function( req, res ){
+		;
+	}
+```
 
 # １章 Webサーバを立てる
 

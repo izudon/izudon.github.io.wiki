@@ -9,7 +9,7 @@
 
 pip でインストールする。
 
-```sh
+```shell
 $ pip install pillow
 ```
 

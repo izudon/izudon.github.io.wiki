@@ -17,7 +17,7 @@
 * 作成するには以下の方法がある。
    1. `createuser` OS コマンドを実行する。  
       `-P` オプションをつければパスワードがコマンドに残らない。  
-      ```sh
+      ```shell
       $ createuser -P <user_name>
       新しい􏰂ロール􏰀のためのパスワード:
       もう一度入力してください:
@@ -38,7 +38,7 @@
      ```
 * ユーザの削除
    1. `removeuser` OS コマンドを実行する。  
-      ```sh
+      ```shell
       $ removeuser <user_name>
       ```
    1. `psql` から `DROP USER` コマンドを実行する。
@@ -60,7 +60,7 @@
 
 * データベースの作成
    1. `createdb` OS コマンドを叩く。
-      ```sh
+      ```shell
       $ createdb <db_name>
       ```
    1. `psql` から `CREATE DATABASE` コマンドを叩く
@@ -69,7 +69,7 @@
       ```
 * データベースの削除
    1. `dropdb` OS コマンドを叩く。
-      ```sh
+      ```shell
       $ dropdb <db_name>
       ```
    1. `psql` から `DROP DATABASE` コマンドを叩く
@@ -82,7 +82,7 @@
 
 ## バックアップ
 
-```sh
+```shell
 $ pg_dump <DB_name> > backup.sql
 ```
 
@@ -90,7 +90,7 @@ $ pg_dump <DB_name> > backup.sql
 
 ## リストア
 
-```sh
+```shell
 $ psql <DB_name> < backup.sql
 ```
 

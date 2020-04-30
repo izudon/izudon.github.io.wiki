@@ -1,5 +1,89 @@
 インストールしてから何をしたかを淡々と記録していくページ。
 
+
+# 2020-04-28 Tue.
+
+## 3) Jupyter notebook VM 外からも操作可能にする
+
+* [jupyter notebook で外部からの接続を許可する - Qiita](https://qiita.com/ciela/items/0e0392f600c92b93d7c6)
+
+ありがたやありがたや。
+
+```shell
+$ jupyter notebook --generate-config
+Writing default config to: /home/<username>/.jupyter/jupyter_notebook_config.py
+$ emacs /home/<username>/.jupyter/jupyter_notebook_config.py
+```
+
+VM 外からもつながるように。
+
+```python
+## The IP address the notebook server will listen on.
+#c.NotebookApp.ip = 'localhost'
+c.NotebookApp.ip = '0.0.0.0'
+```
+
+ブラウザが立ち上がるのがうざいので。
+
+```python
+## Whether to open in a browser after starting. The specific browser used is
+#  platform dependent and determined by the python standard library `webbrowser`
+#  module, unless it is overridden using the --browser (NotebookApp.browser)
+#  configuration option.
+#c.NotebookApp.open_browser = True
+c.NotebookApp.open_browser = False
+```
+
+ありがちなポート番号を避ける。
+
+```python
+## The port the notebook server will listen on.
+#c.NotebookApp.port = 8888
+c.NotebookApp.port = 8088
+```
+
+
+## 2) 動作確認用テキストブラウザ
+
+```shell
+$ sudo apt install lynx
+```
+
+* jupyter notebook にネットワーク越しでつながらない。
+* localhost ならつながるのか確認のため lynx を導入。
+* jupyter notebook は起動時自動的にブラウザを立ち上げるものらしく、  
+  ほかにブラウザがないので lynx が勝手に立ち上がって動作確認できた。
+* -> あとはネットワーク越しに見られる方法を・・・。
+
+
+## 1) Python3 数値計算関係のライブラリ
+
+* NumPy
+* Pandas
+* Matplotlib
+* scikit-learn
+* Jupyter-notebook
+
+```shell
+$ sudo apt install \
+    python3-numpy \
+    python3-pandas \
+	python3-matplotlib \
+	python3-sklearn \
+	python3-notebook
+```
+
+ちゃんとインストールできているか確認。
+
+```shell
+$ python3 -c "import jupyter, matplotlib, numpy, pandas, scipy, sklearn"
+```
+
+* これらライブラリを実際に import する python プログラムを  
+  コマンドラインから実行した。
+* -> 何もエラー出ない。OK。
+
+
 # 2020-04-27 Mon.
 
 ## 2) Emacs のモード
@@ -31,7 +115,7 @@
 
 ## 3) 日本／日本語環境にする
 
-```sh
+```shell
 #-- 日本語ランゲージパックのインストール
 #   >>> ls や date など基本的なコマンドの出力やエラーメッセージの日本語のもの
 $ sudo apt -y install language-pack-ja
