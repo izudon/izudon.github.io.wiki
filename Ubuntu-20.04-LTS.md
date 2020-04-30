@@ -9,7 +9,7 @@
 
 ありがたやありがたや。
 
-```shell
+```console
 $ jupyter notebook --generate-config
 Writing default config to: /home/<username>/.jupyter/jupyter_notebook_config.py
 $ emacs /home/<username>/.jupyter/jupyter_notebook_config.py
@@ -45,7 +45,7 @@ c.NotebookApp.port = 8088
 
 ## 2) 動作確認用テキストブラウザ
 
-```shell
+```console
 $ sudo apt install lynx
 ```
 
@@ -64,7 +64,7 @@ $ sudo apt install lynx
 * scikit-learn
 * Jupyter-notebook
 
-```shell
+```console
 $ sudo apt install \
     python3-numpy \
     python3-pandas \
@@ -75,7 +75,7 @@ $ sudo apt install \
 
 ちゃんとインストールできているか確認。
 
-```shell
+```console
 $ python3 -c "import jupyter, matplotlib, numpy, pandas, scipy, sklearn"
 ```
 
@@ -115,7 +115,7 @@ $ python3 -c "import jupyter, matplotlib, numpy, pandas, scipy, sklearn"
 
 ## 3) 日本／日本語環境にする
 
-```shell
+```console
 #-- 日本語ランゲージパックのインストール
 #   >>> ls や date など基本的なコマンドの出力やエラーメッセージの日本語のもの
 $ sudo apt -y install language-pack-ja

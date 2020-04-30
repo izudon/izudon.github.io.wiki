@@ -29,7 +29,7 @@
   冒頭に `sudo` コマンドが必要である。
 * 結果的に、マイグレーションを実行するコマンドは以下のようになる。
 
-```shell
+```console
 $ sudo -u <db_user> RAILS_ENV=<exec_mode> bundle exec rake db:migrate
 ```
 
@@ -40,7 +40,7 @@ $ sudo -u <db_user> RAILS_ENV=<exec_mode> bundle exec rake db:migrate
 
 # Rails の実行モード
 
-```shell
+```console
 $ RAILS_ENV=production bundle exec rake db:migrate
 ```
 
@@ -58,7 +58,7 @@ $ RAILS_ENV=production bundle exec rake db:migrate
 * 実行モードはシステムの（OSの／シェルの）環境変数  
   RAILS_ENV で指定する。
 
-```shell
+```console
 $ RAILS_ENV=production bundle exec rake db:migrate
 ```
 

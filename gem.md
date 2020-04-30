@@ -6,7 +6,7 @@
 
 ## コマンドライン（サブコマンド）初級編
 
-```shell
+```console
 $ sudo gem install <gemname>
 $ sudo gem uninstall <gemname>
 $ sudo gem cleanup
