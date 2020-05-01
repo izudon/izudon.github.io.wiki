@@ -2,6 +2,9 @@
 
 * [[ゼロから作る Deep Learning]] の [練習用コード](https://github.com/oreilly-japan/deep-learning-from-scratch) から理解できる範囲のことをまとめてみた。
 
+
+## 2Dプロット
+
 基本の流れ：
 
 1. x に配列、y に対応する値の配列を格納（y は複数種類でも良い）
@@ -29,6 +32,19 @@ plt.title('sin & cos') # 標題
 plt.legend() # 凡例
 plt.show()
 ```
+
+
+## 3D描画
+
+* [matplotlibで3Dグラフを描画する - white wheelsのメモ](https://white-wheels.hatenadiary.org/entry/20100327/p3) が参考になる。
+* てかこんな大事なこと [コードの隅](https://github.com/oreilly-japan/deep-learning-from-scratch/blob/master/ch04/gradient_2d.py) なんかにさらっと書かんでくれ。
+
+
+## 2Dベクトル描画
+
+* [これ](https://github.com/oreilly-japan/deep-learning-from-scratch/blob/master/ch04/gradient_2d.py) よく読む。
+
+
 
 # 出力をファイルに保存する
 
