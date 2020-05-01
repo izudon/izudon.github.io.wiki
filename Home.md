@@ -53,6 +53,29 @@
 / [[ニュースリンクの作り方]]
 / [-> ホームページへ](https://izudon.github.io/)
 
+
+# まとめとか勉強とか
+
+* ウェブデザイン
+  * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]]
+  * [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]]
+* 経営・会社
+  * [[Google]] / [[OKR]]
+  * [[凡人のための地域再生入門]]
+* [[機械学習]]
+  * [[Pillow]] / [[Matplotlib]]
+  * [[scikit-learn と TensorFlow による実践機械学習]]
+  * [[ゼロから作る Deep Learning]] 』
+* その他
+  * [[Node]] / [[npm]]
+  * [[Node クックブック]]
+  * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]]
+  * [[インタラクティブ・データビジュアライゼーション]]
+  * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]]
+  * [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]]
+  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]]
+
+
 ## 地図
 
 * [[地理院地図パートナーネットワーク会議]]
@@ -61,21 +84,6 @@
 * [[オープンデータ]]
 * [[例えば新大阪駅付近で１ｍは経緯度何度に相当するか]]
 
+----
 
-## ＩＴ
-
-* [[Google]] / [[OKR]] / 書籍
-  * 『 [[凡人のための地域再生入門]] 』
-* [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]] / 書籍
-  * 『 [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]] 』
-* [[機械学習]] / [[Pillow]] / [[Matplotlib]] / 書籍
-  * 『 [[scikit learn と TensorFlow による実践機械学習]] 』
-  * 『 [[ゼロから作る Deep Learning]] 』
-* [[Node]] / [[npm]] / 書籍
-  * 『 [[Node クックブック]] 』
-* [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / 書籍
-  * 『 [[インタラクティブ・データビジュアライゼーション]] 』
-* [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[全角スペース]]
-* [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]]
-* [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]]
 * [ウィキペディアタウンの歩き方（１） - Qiita](https://qiita.com/Unimoi/items/6bb881533e746b6e7394) の要約。
