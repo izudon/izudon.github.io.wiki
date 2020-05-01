@@ -54,7 +54,7 @@
 / [-> ホームページへ](https://izudon.github.io/)
 
 
-# まとめとか勉強とか
+----
 
 * ウェブデザイン
   * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]]
@@ -75,8 +75,7 @@
   * [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]]
   * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]]
 
-
-## 地図
+----
 
 * [[地理院地図パートナーネットワーク会議]]
 * [[地理院地図]]
