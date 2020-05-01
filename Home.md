@@ -1,3 +1,25 @@
+
+* ウェブデザイン
+  * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]]
+  * [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]]
+* 経営・会社
+  * [[Google]] / [[OKR]]
+  * [[凡人のための地域再生入門]]
+* [[機械学習]]
+  * [[Pillow]] / [[Matplotlib]]
+  * [[scikit-learn と TensorFlow による実践機械学習]]
+  * [[ゼロから作る Deep Learning]] 』
+* その他
+  * [[Node]] / [[npm]]
+  * [[Node クックブック]]
+  * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]]
+  * [[インタラクティブ・データビジュアライゼーション]]
+  * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]]
+  * [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]]
+  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]]
+
+----
+
 * [JR西](https://www.google.co.jp/search?tbm=nws&q=JR%E8%A5%BF)
   [報](https://www.westjr.co.jp/press/)
   [技](https://www.westjr.co.jp/company/action/technology/technical/)
@@ -52,28 +74,6 @@
 / [国連](https://www.google.co.jp/search?tbm=nws&q=%E5%9B%BD%E9%80%A3)
 / [[ニュースリンクの作り方]]
 / [-> ホームページへ](https://izudon.github.io/)
-
-
-----
-
-* ウェブデザイン
-  * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]]
-  * [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]]
-* 経営・会社
-  * [[Google]] / [[OKR]]
-  * [[凡人のための地域再生入門]]
-* [[機械学習]]
-  * [[Pillow]] / [[Matplotlib]]
-  * [[scikit-learn と TensorFlow による実践機械学習]]
-  * [[ゼロから作る Deep Learning]] 』
-* その他
-  * [[Node]] / [[npm]]
-  * [[Node クックブック]]
-  * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]]
-  * [[インタラクティブ・データビジュアライゼーション]]
-  * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]]
-  * [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]]
-  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]]
 
 ----
 
