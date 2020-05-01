@@ -1,3 +1,35 @@
+# 基本的な使い方
+
+* [[ゼロから作る Deep Learning]] の [練習用コード](https://github.com/oreilly-japan/deep-learning-from-scratch) から理解できる範囲のことをまとめてみた。
+
+基本の流れ：
+
+1. x に配列、y に対応する値の配列を格納（y は複数種類でも良い）
+1. plot 命令（同時に、ラインスタイル（実線・破線等）、ラベルなどの指定）
+1. 軸、軸ラベル、標題、凡例などの指定
+1. 描画（画面またはファイルへの出力）
+
+```python
+# coding: utf-8
+import numpy as np
+import matplotlib.pyplot as plt
+
+# データの作成
+x = np.arange(0, 6, 0.1) # 0から6まで0.1刻みで生成
+y1 = np.sin(x)
+y2 = np.cos(x)
+
+# グラフの描画
+plt.plot(x, y1, label="sin") # label -> 凡例などで拾われる
+plt.plot(x, y2, linestyle = "--", label="cos") # 破線
+plt.xlabel("x") # x軸のラベル
+plt.ylabel("y") # y軸のラベル
+plt.ylim( -1.1, 1.1 ) # y軸の描画範囲
+plt.title('sin & cos') # 標題
+plt.legend() # 凡例
+plt.show()
+```
+
 # 出力をファイルに保存する
 
 * 仮想サーバなどで Matplotlib を動かしていて画面には出せない場合などに。
