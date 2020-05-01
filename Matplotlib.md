@@ -3,7 +3,7 @@
 * [[ゼロから作る Deep Learning]] の [練習用コード](https://github.com/oreilly-japan/deep-learning-from-scratch) から理解できる範囲のことをまとめてみた。
 
 
-## 2Dプロット
+## 2D描画
 
 基本の流れ：
 
@@ -33,6 +33,8 @@ plt.legend() # 凡例
 plt.show()
 ```
 
+![](https://izudon.github.io/assets/images/deep-learning-from-scratch/b.svg)
+
 
 ## 3D描画
 
@@ -48,7 +50,7 @@ plt.show()
    x を 行ベクトルとみて縦方向に y の要素数分並べた（だけの）行列 X と  
    y を 列ベクトルとみて横方向に x の要素数分並べた（だけの）行列 Y 。  
    NumPy はベクトル演算を基本「要素毎」に処理するので、    
-   定義域の (x, y) をメッシュ状に全種類用意できるように。
+   定義域の (x, y) を全種類用意できるよう縦横に展開する。
    ```python
    X, Y = np.meshgrid(x, y)
    ```
