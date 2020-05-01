@@ -7,7 +7,7 @@
 
 基本の流れ：
 
-1. x に配列、y に対応する値の配列を格納（y は複数種類でも良い）
+1. x（定義域）に配列、y に「取った値」の配列を格納（y は複数種類でも良い）
 1. plot 命令（同時に、ラインスタイル（実線・破線等）、ラベルなどの指定）
 1. 軸、軸ラベル、標題、凡例などの指定
 1. 描画（画面またはファイルへの出力）
@@ -38,6 +38,47 @@ plt.show()
 
 * [matplotlibで3Dグラフを描画する - white wheelsのメモ](https://white-wheels.hatenadiary.org/entry/20100327/p3) が参考になる。
 * てかこんな大事なこと [コードの隅](https://github.com/oreilly-japan/deep-learning-from-scratch/blob/master/ch04/gradient_2d.py) なんかにさらっと書かんでくれ。
+
+1. x と y（定義域）を配列で用意する。
+   ```python
+   x = np.arange(-3, 3, 0.25)
+   y = np.arange(-3, 3, 0.25)
+   ```
+1. 定義域配列を行列に変換する。  
+   x を 行ベクトルとみて縦方向に y の要素数分並べた（だけの）行列 X と  
+   y を 列ベクトルとみて横方向に x の要素数分並べた（だけの）行列 Y 。  
+   NumPy はベクトル演算を基本「要素毎」に処理するので、    
+   定義域の (x, y) をメッシュ状に全種類用意できるように。
+   ```python
+   X, Y = np.meshgrid(x, y)
+   ```
+1. 取った値を格納する。２次元配列である。
+   ```python
+   Z = np.sin(X)+ np.cos(Y)
+   ```
+1. あとはプロット。
+   ```python
+   fig = plt.figure()
+   ax = Axes3D(fig)
+   ax.plot_wireframe(X,Y,Z)
+   ```
+
+```python
+from mpl_toolkits.mplot3d import Axes3D
+import matplotlib.pyplot as plt
+import numpy as np
+
+x = np.arange(-3, 3, 0.25)
+y = np.arange(-3, 3, 0.25)
+X, Y = np.meshgrid(x, y)
+Z = np.sin(X)+ np.cos(Y)
+
+fig = plt.figure()
+ax = Axes3D(fig)
+ax.plot_wireframe(X,Y,Z) #<---ここでplot
+
+plt.show()
+```
 
 
 ## 2Dベクトル描画
