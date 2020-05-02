@@ -9,6 +9,7 @@
   * [[Pillow]] / [[Matplotlib]]
   * [[scikit-learn と TensorFlow による実践機械学習]]
   * [[ゼロから作る Deep Learning]]
+  * [[ゼロから作る Deep Learning 2]]
 * その他
   * [[Node]] / [[npm]]
   * [[Node クックブック]]
