@@ -82,11 +82,14 @@ ax.plot_wireframe(X,Y,Z) #<---ここでplot
 plt.show()
 ```
 
+![](https://izudon.github.io/assets/images/deep-learning-from-scratch/plot3d.svg)
+
 
 ## 2Dベクトル描画
 
 * [これ](https://github.com/oreilly-japan/deep-learning-from-scratch/blob/master/ch04/gradient_2d.py) よく読む。
-
+* [`plt.quiver(X,Y,U,V,**kw)`](https://matplotlib.org/3.1.0/api/_as_gen/matplotlib.pyplot.quiver.html)
+  がベクトル場を描画する関数。
 
 ```python
 x0 = np.arange(-2, 2.5, 0.25)
@@ -99,7 +102,7 @@ Y = Y.flatten()
 grad = numerical_gradient(function_2, np.array([X, Y]).T).T
 
 plt.figure()
-plt.quiver(X, Y, -grad[0], -grad[1],  angles="xy",color="#666666")
+plt.quiver(X, Y, -grad[0], -grad[1], angles="xy", color="#666666")
 plt.xlim([-2, 2])
 plt.ylim([-2, 2])
 plt.xlabel('x0')
@@ -109,6 +112,7 @@ plt.draw()
 plt.show()
 ```
 
+![](https://izudon.github.io/assets/images/deep-learning-from-scratch/plot2dvector.svg)
 
 
 # 出力をファイルに保存する
