@@ -12,11 +12,18 @@
   :
   <policy domain="resource" name="memory" value="256MiB"/>
   <policy domain="resource" name="map" value="512MiB"/>
-  <policy domain="resource" name="width" value="16KP"/>
-  <policy domain="resource" name="height" value="16KP"/>
+  <policy domain="resource" name="width" value="33KP"/> <!-- was 16KP -->
+  <policy domain="resource" name="height" value="33KP"/> <!-- was 16KP -->
+  <!-- <policy domain="resource" name="list-length" value="128"/> -->
+  <policy domain="resource" name="area" value="128MB"/>
+  <policy domain="resource" name="disk" value="4GiB"/> <!-- was 1GiB -->
   :
 </policymap>
 ```
+
+自分の場合、効いていたのはメモリではなくてディスクへのキャッシュサイズだったようで、  
+これを１Ｇから４Ｇに変更したところ、エラーは出なくなりました。
+
 
 * 参考： [ImageMagickのconvertコマンドで「cache resources exhausted」エラーの解消方法 – myaNOTE](https://blog.myanote.com/post/529)
 
