@@ -17,7 +17,7 @@
   * [[インタラクティブ・データビジュアライゼーション]]
   * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]]
   * [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]] / [[Redis]]
-  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]]
+  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]]
 
 ----
 
