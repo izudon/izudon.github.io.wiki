@@ -1,5 +1,15 @@
 インストールしてから何をしたかを淡々と記録していくページ。
 
+# 2020-05-06 Wed.
+
+URLエンコーディングがコマンドライン でしたかったので nkf を入れる。
+
+```console
+$ sudo apt install nkf
+```
+
+* [urlエンコード（コマンドライン／シェルスクリプト） - QIita](https://qiita.com/kkdd/items/d5a32b5981ed4b41d384)
+
 
 # 2020-04-28 Tue.
 
