@@ -15,6 +15,7 @@ $ sudo apt install woff-tools fonttools
   * [Pythonでフォントをサブセット化する方法【フォント軽量化】 | クソざこCoding](https://www.zacoding.com/post/python-fonttools-subset/)
   * [subset — fontTools 3.30 documentation](https://rsms.me/fonttools-docs/subset.html)
   * [fonttools/fonttools: A library to manipulate font files from Python.](https://github.com/fonttools/fonttools)
+* [【2019年版】Linuxでも使えるフリーフォント集](http://note.kurodigi.com/free-font2019/)
 
 
 ## 1) 地図関係
