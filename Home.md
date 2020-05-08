@@ -12,7 +12,7 @@
   * [[ゼロから作る Deep Learning 2]]
 * その他
   * [[JavaScript]] / [[Node]] / [[npm]] / [[Node クックブック]]
-  * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]]
+  * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
   * [[インタラクティブ・データビジュアライゼーション]]
   * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]]
   * [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[PostgreSQL]] / [[Redis]]
