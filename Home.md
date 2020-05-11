@@ -10,6 +10,10 @@
   * [[scikit-learn と TensorFlow による実践機械学習]]
   * [[ゼロから作る Deep Learning]]
   * [[ゼロから作る Deep Learning 2]]
+* 地図
+  * [[地理院地図パートナーネットワーク会議]] / [[地理院地図]] / [[オープンデータ]]
+  * [[ベクトルタイル]] / [[Overpass QL]]
+  * [[例えば新大阪駅付近で１ｍは経緯度何度に相当するか]]
 * その他
   * [[JavaScript]] / [[Node]] / [[npm]] / [[Node クックブック]]
   * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
@@ -74,14 +78,6 @@
 / [国連](https://www.google.co.jp/search?tbm=nws&q=%E5%9B%BD%E9%80%A3)
 / [[ニュースリンクの作り方]]
 / [-> ホームページへ](https://izudon.github.io/)
-
-----
-
-* [[地理院地図パートナーネットワーク会議]]
-* [[地理院地図]]
-* [[ベクトルタイル]]
-* [[オープンデータ]]
-* [[例えば新大阪駅付近で１ｍは経緯度何度に相当するか]]
 
 ----
 
