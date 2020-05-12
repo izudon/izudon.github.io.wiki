@@ -1,5 +1,17 @@
 インストールしてから何をしたかを淡々と記録していくページ。
 
+# 2020-05-12 Tue.
+
+[`tippecane`](https://github.com/mapbox/tippecanoe) をインストール。
+
+```console
+$ sudo apt install libsqlite3-dev
+$ git clone https://github.com/mapbox/tippecanoe.git
+$ cd tippecanoe
+$ make -j
+$ sudo make install
+```
+
 # 2020-05-07 Thu.
 
 ## 2) フォント関係
