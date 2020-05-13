@@ -4,7 +4,7 @@
 
 [`tippecane`](https://github.com/mapbox/tippecanoe) をインストール。
 
-```console
+```shell
 $ sudo apt install libsqlite3-dev
 $ git clone https://github.com/mapbox/tippecanoe.git
 $ cd tippecanoe
@@ -16,14 +16,14 @@ $ sudo make install
 
 ## 2) フォント関係
 
-```console
+```shell
 $ sudo apt install woff-tools fonttools
 ```
 
 
 ## 1) 地図関係
 
-```console
+```shell
 $ sudo apt install gdal-bin osmium
 ```
 
@@ -32,7 +32,7 @@ $ sudo apt install gdal-bin osmium
 
 URLエンコーディングがコマンドライン でしたかったので nkf を入れる。
 
-```console
+```shell
 $ sudo apt install nkf
 ```
 
@@ -47,7 +47,7 @@ $ sudo apt install nkf
 
 ありがたやありがたや。
 
-```console
+```shell
 $ jupyter notebook --generate-config
 Writing default config to: /home/<username>/.jupyter/jupyter_notebook_config.py
 $ emacs /home/<username>/.jupyter/jupyter_notebook_config.py
@@ -83,7 +83,7 @@ c.NotebookApp.port = 8088
 
 ## 2) 動作確認用テキストブラウザ
 
-```console
+```shell
 $ sudo apt install lynx
 ```
 
@@ -102,7 +102,7 @@ $ sudo apt install lynx
 * scikit-learn
 * Jupyter-notebook
 
-```console
+```shell
 $ sudo apt install \
     python3-numpy \
     python3-pandas \
@@ -113,7 +113,7 @@ $ sudo apt install \
 
 ちゃんとインストールできているか確認。
 
-```console
+```shell
 $ python3 -c "import jupyter, matplotlib, numpy, pandas, scipy, sklearn"
 ```
 
@@ -153,7 +153,7 @@ $ python3 -c "import jupyter, matplotlib, numpy, pandas, scipy, sklearn"
 
 ## 3) 日本／日本語環境にする
 
-```console
+```shell
 #-- 日本語ランゲージパックのインストール
 #   >>> ls や date など基本的なコマンドの出力やエラーメッセージの日本語のもの
 $ sudo apt -y install language-pack-ja

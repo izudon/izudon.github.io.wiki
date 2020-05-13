@@ -40,7 +40,7 @@
 
 ## 2.2 アップロードファイルを受信する
 
-```console
+```shell
 $ sudo npm install -g formidable
 ```
 
@@ -65,7 +65,7 @@ $ sudo npm install -g formidable
 
 ### 2.1.1 connect.bodyParser を使う。
 
-```console
+```shell
 $ sudo npm install -g connect
 ```
 

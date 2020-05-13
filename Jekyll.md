@@ -13,7 +13,7 @@
 
 公式サイトの手軽さ満載の以下３コマンドを苦労して実行する。
 
-```console
+```shell
 ~ $ gem install bundler jekyll
 ~ $ jekyll new my-awesome-site
 ~ $ cd my-awesome-site
@@ -37,7 +37,7 @@
 
 ## 1-2. サイト作成
 
-```console
+```shell
 $ jekyll new my-awesome-site
 $ cd my-awesome-site
 ```
@@ -49,7 +49,7 @@ $ cd my-awesome-site
 
 ## 1-3. プレビュー
 
-```console
+```shell
 $ bundle exec jekyll serve --host=0.0.0.0
 ```
 
