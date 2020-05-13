@@ -20,6 +20,24 @@
 * sum => repeat
 * repeat => sum
 * MatMul => 相手方の grad を掛ける。テンソルに拡張されただけで本質は同じ。
+* Sigmoid => y(1-y) シグモイド関数の微分は y だけで書ける（そのように設計した）。
+* Softmax with Loss (Cross Entropy Error) => y-t （t は教師データ）  
+  これも、このように綺麗に書けるように設計したもの。
+
+## 学習のさせ方
+
+1. ミニバッチ
+2. 勾配の算出
+3. パラメータの更新
+4. （繰り返し）
+
+### 勾配降下法
+
+＝ GD（Gradient Descent）。
+
+* SGD (Stochastic Gradient Descent）: 確率的勾配降下法 ＝ 原始的
+* 他に Adagrad, Adam など ＝ 効率良
+
 
 ## クラスとしての実装上の工夫（レイヤ視点）
 
