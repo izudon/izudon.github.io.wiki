@@ -54,7 +54,7 @@
 ### まとめレイヤ
 
 * 単純レイヤをいくつかまとめてまとめレイヤを作れる。
-* 本章では実際に `TwoLayersNet` をこのアプローチで作成。  
+* 本章では実際に `TwoLayerNet` をこのアプローチで作成。  
   `TwoLayersNet`: Affine -> Sigmoid -> Affine
 * `forward()` も `backword()` も各要素レイヤのそれを使いながら実装。
 * `params` は、各要素レイヤの `params` をまとめて保持している。
@@ -70,3 +70,8 @@
 * 各要素レイヤで `backword()` が実行されるときには、  
   `params` や `grad` に「深いコピー」をおこなう。
 * まとめレイヤの `params` はそのしくみで自動更新される。
+
+
+## 実際に解いてみよう
+
+* 渦巻問題を `TwoLayerNet` で実際に解く。
