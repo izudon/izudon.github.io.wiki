@@ -6,7 +6,7 @@
   * [[Google]] / [[OKR]]
   * [[凡人のための地域再生入門]]
 * [[機械学習]]
-  * [[Python]] / [[Pillow]] / [[Matplotlib]]
+  * [[Python]] / [[Pillow]] / [[Matplotlib]] / [[NumPy]]
   * [[scikit-learn と TensorFlow による実践機械学習]]
   * [[ゼロから作る Deep Learning]]
   * [[ゼロから作る Deep Learning 2]]
