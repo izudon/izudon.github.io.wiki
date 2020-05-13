@@ -103,3 +103,22 @@ array([[ 9, 12, 15],
        [19, 26, 33],
        [29, 40, 51]])
 ```
+
+## `repeat` と `sum`
+
+* 軸を指定して `sum`
+  * => その軸に沿って総和（まとめちゃう）。
+  * => 次元が一つ減る。
+* `keepdims=True` で、次元減らさず。
+  * => .shape が元と変わらないＮ次元配列になる。
+  * => 但しその軸の要素数は１となる。
+
+```python
+>>> import numpy as np
+>>> D, N = 8, 7
+>>> x = np.random.randn( 1, D )
+>>> y = np.random.randn( x, N, axis=0 )
+
+>>> dy = np.random.randn( N, D )
+>>> dx = np.sum( dy, axis=0, keepdims=True )
+```
