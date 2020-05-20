@@ -122,9 +122,9 @@
   * `Feature` の `id` として採用する `Propterties` の `name`。
   * [Undefined ID using `promoteId` with GeoJSON · Issue #9119 · mapbox/mapbox-gl-js](https://github.com/mapbox/mapbox-gl-js/issues/9119)  
     > promoteId should directly point to the feature attribute name:
-      ```json
-	  "promoteId": "filename"
-	  ```
+    > ```json
+    > "promoteId": "filename"
+    > ```
 
 ### `raster` `raster-dem`
 
@@ -183,9 +183,9 @@
   * `Feature` の `id` として採用する `Propterties` の `name`。
   * [Undefined ID using `promoteId` with GeoJSON · Issue #9119 · mapbox/mapbox-gl-js](https://github.com/mapbox/mapbox-gl-js/issues/9119)  
     > promoteId should directly point to the feature attribute name:
-      ```json
-	  "promoteId": "filename"
-	  ```
+    > ```json
+    > "promoteId": "filename"
+    > ```
 * `tolerance`
 
 ### クラスタ機能
