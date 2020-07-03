@@ -6,6 +6,12 @@
 
 ## JUMAN / JUMAN++
 
+### PyKNP
+
+```shell
+$ sudo pip3 install pyknp
+```
+
 ### pip
 
 ```shell
