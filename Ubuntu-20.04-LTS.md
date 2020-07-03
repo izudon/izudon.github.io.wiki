@@ -6,12 +6,22 @@
 
 ## JUMAN / JUMAN++
 
+### pip
+
+```shell
+$ sudo apt install python3-pip
+```
+
+### JUMAN
+
 ```shell
 $ sudo apt install juman juman-dic
 ```
 
 
 ## MeCab
+
+### MeCab and its Dictionaries
 
 ```shell
 $ sudo apt install `apt search mecab | grep ^mecab | cut -d / -f 1`
@@ -26,14 +36,11 @@ $ sudo apt install `apt search mecab | grep ^mecab | cut -d / -f 1`
 * mecab-naist-jdic-eucjp
 * mecab-utils
 
-辞書も含めてインストール
+### MeCab Python Bindings
 
 ```shell
 $ sudo apt install python3-mecab
 ```
-
-Python バインド。
-
 
 
 # 2020-05-12 Tue.
