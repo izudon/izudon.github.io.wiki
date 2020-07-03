@@ -1,5 +1,32 @@
 インストールしてから何をしたかを淡々と記録していくページ。
 
+# 2020-07-03 Fri.
+
+## MeCab
+
+```shell
+$ sudo apt install `apt search mecab | grep ^mecab | cut -d / -f 1`
+```
+
+* mecab
+* mecab-ipadic
+* mecab-ipadic-utf8
+* mecab-jumandic
+* mecab-jumandic-utf8
+* mecab-naist-jdic
+* mecab-naist-jdic-eucjp
+* mecab-utils
+
+辞書も含めてインストール
+
+```shell
+$ sudo apt install python3-mecab
+```
+
+Python バインド。
+
+
+
 # 2020-05-12 Tue.
 
 [`tippecane`](https://github.com/mapbox/tippecanoe) をインストール。
