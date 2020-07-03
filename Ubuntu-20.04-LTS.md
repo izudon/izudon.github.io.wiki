@@ -2,6 +2,15 @@
 
 # 2020-07-03 Fri.
 
+自然言語処理関係を一式。
+
+## JUMAN / JUMAN++
+
+```shell
+$ sudo apt install juman juman-dic
+```
+
+
 ## MeCab
 
 ```shell
