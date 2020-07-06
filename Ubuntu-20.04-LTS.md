@@ -4,6 +4,7 @@
 
 ```shell
 $ sudo pip3 install Janome
+$ sudo pip3 install torch torchvision
 ```
 
 
