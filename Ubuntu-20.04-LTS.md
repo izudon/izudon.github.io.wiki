@@ -2,12 +2,26 @@
 
 # 2020-07-08 Wed.
 
+
+## 2) [Huggingface / Transformers](https://github.com/huggingface/transformers) のインストール
+
+```shell
+$ git clone https://github.com/huggingface/transformers
+$ cd transformers
+$ pip3 install .
+$ pip3 install -r ./examples/requirements.txt
+$ pip3 install -e ".[testing]"
+$ make test
+$ make test-examples
+```
+
+## 1) 必要そうなライブラリのインストール
+
 ```shell
 $ sudo pip3 install transformers
 $ sudo pip3 install tensorflow
 $ sudo apt install python3-keras
 ```
-
 
 # 2020-07-06 Mon.
 
