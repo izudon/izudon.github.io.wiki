@@ -12,7 +12,8 @@
      * 従来アルゴリズム（SVM: サポートベクトルマシン）と比較して  
        精度は高く出るか低く出るか？
    * 独自のソースコードを書いてテスト。
-   * モデル内部の適当な層を取り出して embedding としている。
+     * モデル内部の適当な層を取り出して embeddings とし、
+     * embeddings を[SVN](https://github.com/cjlin1/liblinear)に与えて分類予測を行なっている。
 4. [BERTの日本語事前学習済みモデルでテキスト埋め込みをやってみる | Developers.IO](https://dev.classmethod.jp/articles/bert-text-embedding/)
    * `1.` の参考先。
    * tokenization.py 中身の書き換え
