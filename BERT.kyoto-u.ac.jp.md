@@ -6,6 +6,10 @@
    * **GOAL:**
      * extract_features.py 特徴量抽出
 2. [pytorchでBERTの日本語学習済みモデルを利用する - 文章埋め込み編 - Out-of-the-box](https://yag-ays.github.io/project/pytorch_bert_japanese/)
+   * **GOAL:**
+     * 文章埋め込み（文章の分散表現）の取得。
+       * モデルの中身を覗いて最終層の一つ手前の重みを取り出す。
+       * ソースコードは独自に書く。
    * BertWithJumanModel というクラスを[独自に作成](https://github.com/yagays/pytorch_bert_japanese)。
      1. JUMAN++ によるトークナイズ（形態素分割）
      1. モデルへの入力（引数で京大モデルを指定する）
