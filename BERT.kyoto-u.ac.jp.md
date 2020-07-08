@@ -1,4 +1,20 @@
-[BERT日本語Pretrainedモデル - KUROHASHI-MURAWAKI LAB](http://nlp.ist.i.kyoto-u.ac.jp/index.php?BERT%E6%97%A5%E6%9C%AC%E8%AA%9EPretrained%E3%83%A2%E3%83%87%E3%83%AB)
+* [BERT日本語Pretrainedモデル - KUROHASHI-MURAWAKI LAB](http://nlp.ist.i.kyoto-u.ac.jp/index.php?BERT%E6%97%A5%E6%9C%AC%E8%AA%9EPretrained%E3%83%A2%E3%83%87%E3%83%AB)
+
+----
+
+解かせている問題の種類は以下の３つ
+
+  1. マスク予測（Masked Language Model を解かせる）
+  1. 文章分散表現の取得（文章埋め込み）（モデルの中を除きレイヤのパラメタを取得）
+  1. 文書分類
+     * run_classifier.py を利用
+     * 分散表現を SVM（サポートベクトルマシン）に与え回帰分析
+
+ファインチューニング
+
+  * `5.` さんだけが実施（同梱プログラムを利用）
+
+----
 
 1. [BERT導入手順おさらい個人メモ - Qiita](https://qiita.com/takahashi_yukou/items/b81319b8ef6cee13cb1b)
    * 京大モデルを解凍した中身
