@@ -30,3 +30,11 @@
      * extract_features.py 特徴量抽出。
      * [Embedding projector](http://projector.tensorflow.org/) による次元削減＆可視化。
      * 意味的に近い文章が近い位置にあることを確認。
+5. [自然言語処理で注目のBERT ~取り敢えず動かしてみる編~ - Qiita](https://qiita.com/neonsk/items/27424d6122e00fe632b0)
+   * Step by Step
+   * **GOAL:**
+     * 発言小町の文書分類
+     * run_classifier.py を利用
+   * **GOAL:**
+     * 追加学習（ファインチューニング）
+     * create_pretraining_data.py -> run_pretraining.py を利用
