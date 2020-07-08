@@ -10,6 +10,7 @@
      1. JUMAN++ によるトークナイズ（形態素分割）
      1. モデルへの入力（引数で京大モデルを指定する）
      1. 分散表現の取得（モデルの中を覗きレイヤを取得する）
+   * `3.` の参考先はおそらくこれ。
 3. [BERTによる文書分類 | CCT blog](https://blog2.cct-inc.co.jp/blog/machine-learning/bert/)
    * **GOAL**
      * livedoor ニュースコーパスで文書分類のテスト。
