@@ -58,4 +58,4 @@
        * 最終レイヤを取って書き出す。
 8. [BERTについて解説！日本語モデルを使って予測をしてみようー！｜スタビジ](https://toukei-lab.com/bert#BERT-3)
    * マスク予測（Masked Lanuguage Model を解かせる）
-   * Google colaboratoryで実装
+   * Google Colaboratory 上で実装
