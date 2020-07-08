@@ -1,5 +1,12 @@
 インストールしてから何をしたかを淡々と記録していくページ。
 
+# 2020-07-08 Wed.
+
+```shell
+$ sudo pip3 install transformers
+```
+
+
 # 2020-07-06 Mon.
 
 ```shell
