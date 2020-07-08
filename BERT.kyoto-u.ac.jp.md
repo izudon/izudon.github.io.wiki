@@ -7,12 +7,14 @@
      * extract_features.py 特徴量抽出
 2. [pytorchでBERTの日本語学習済みモデルを利用する - 文章埋め込み編 - Out-of-the-box](https://yag-ays.github.io/project/pytorch_bert_japanese/)
 3. [BERTによる文書分類 | CCT blog](https://blog2.cct-inc.co.jp/blog/machine-learning/bert/)
-   * livedoor ニュースコーパスのタイトルと本文をモデルに食わせ  
-     内部の適当な層を取り出して embedding とする（独自プログラム）。
-   * これにより分類問題を解かせる。
-   * SVM（サポートベクトルマシン）よりも正解率が高く出た？
+   * **GOAL**
+     * livedoor ニュースコーパスで文書分類のテスト。
+     * 従来アルゴリズム（SVM: サポートベクトルマシン）と比較して  
+       精度は高く出るか低く出るか？
+   * 独自のソースコードを書いてテスト。
+   * モデル内部の適当な層を取り出して embedding としている。
 4. [BERTの日本語事前学習済みモデルでテキスト埋め込みをやってみる | Developers.IO](https://dev.classmethod.jp/articles/bert-text-embedding/)
-   * 1. の参照先。
+   * `1.` の参考先。
    * tokenization.py 中身の書き換え
    * **GOAL:**
      * extract_features.py 特徴量抽出。
