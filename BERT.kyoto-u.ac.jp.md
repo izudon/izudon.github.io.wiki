@@ -14,6 +14,12 @@
 
   * `5.` さんだけが実施（同梱プログラムを利用）
 
+環境
+
+  * 完全ローカル
+  * Docker
+  * Google Colaboratory
+
 ----
 
 1. [BERT導入手順おさらい個人メモ - Qiita](https://qiita.com/takahashi_yukou/items/b81319b8ef6cee13cb1b)
