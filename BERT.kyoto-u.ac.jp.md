@@ -38,3 +38,8 @@
    * **GOAL:**
      * 追加学習（ファインチューニング）
      * create_pretraining_data.py -> run_pretraining.py を利用
+6. [pytorch-transformersを触ってみる② - 機械学習・自然言語処理の勉強メモ](http://kento1109.hatenablog.com/entry/2019/08/21/155810)
+   * PyTorch から利用。
+   * **GOAL:**
+     * Masked Lanuguage Model を解かせる。
+     * 僕が友達とやりたがっていることは何なのか？
