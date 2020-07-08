@@ -6,14 +6,18 @@
    * **GOAL:**
      * extract_features.py 特徴量抽出
 2. [pytorchでBERTの日本語学習済みモデルを利用する - 文章埋め込み編 - Out-of-the-box](https://yag-ays.github.io/project/pytorch_bert_japanese/)
+   * BertWithJumanModel というクラスを[独自に作成](https://github.com/yagays/pytorch_bert_japanese)。
+     1. JUMAN++ によるトークナイズ（形態素分割）
+     1. モデルへの入力（引数で京大モデルを指定する）
+     1. 分散表現の取得（モデルの中を覗きレイヤを取得する）
 3. [BERTによる文書分類 | CCT blog](https://blog2.cct-inc.co.jp/blog/machine-learning/bert/)
    * **GOAL**
      * livedoor ニュースコーパスで文書分類のテスト。
      * 従来アルゴリズム（SVM: サポートベクトルマシン）と比較して  
        精度は高く出るか低く出るか？
    * 独自のソースコードを書いてテスト。
-     * モデル内部の適当な層を取り出して embeddings とし、
-     * embeddings を[SVN](https://github.com/cjlin1/liblinear)に与えて分類予測を行なっている。
+     * モデル内部の適当な層を取り出して 分散表現 とし、
+     * 分散表現 を[SVN](https://github.com/cjlin1/liblinear)に与えて分類予測を行なっている。
 4. [BERTの日本語事前学習済みモデルでテキスト埋め込みをやってみる | Developers.IO](https://dev.classmethod.jp/articles/bert-text-embedding/)
    * `1.` の参考先。
    * tokenization.py 中身の書き換え
