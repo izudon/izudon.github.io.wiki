@@ -57,5 +57,6 @@
        * 形態素解析器は JUMAN++
        * 最終レイヤを取って書き出す。
 8. [BERTについて解説！日本語モデルを使って予測をしてみようー！｜スタビジ](https://toukei-lab.com/bert)
-   * マスク予測（Masked Lanuguage Model を解かせる）
-   * Google Colaboratory 上で実装
+   * **GOAL:**
+     * マスク予測（Masked Lanuguage Model を解かせる）
+     * Google Colaboratory 上で実装
