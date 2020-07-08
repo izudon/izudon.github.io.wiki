@@ -5,6 +5,7 @@
 ```shell
 $ sudo pip3 install transformers
 $ sudo pip3 install tensorflow
+$ sudo apt install python3-keras
 ```
 
 
