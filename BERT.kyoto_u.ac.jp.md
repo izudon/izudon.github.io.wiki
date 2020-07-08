@@ -65,7 +65,7 @@
    * **GOAL:**
      * Masked Lanuguage Model を解かせる。
      * 僕が友達とやりたがっていることは何なのか？
-       * -> `['話', '仕事', 'キス', '会話', 'セックス']`
+       * -> `['話', '仕事', 'キス', 'ゲーム', 'サッカー']`
 7. [すぐに試せる日本語BERTのDocker Imageを作ってみた - 機械学習 Memo φ(・ω・ )](https://yukoishizaki.hatenablog.com/entry/2019/11/27/151018)
    * **GOAL:**
      * マスク予測（Masked Lanuguage Model を解かせる）
