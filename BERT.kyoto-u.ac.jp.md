@@ -43,3 +43,16 @@
    * **GOAL:**
      * Masked Lanuguage Model を解かせる。
      * 僕が友達とやりたがっていることは何なのか？
+       * -> `['話', '仕事', 'キス', '会話', 'セックス']`
+7. [すぐに試せる日本語BERTのDocker Imageを作ってみた - 機械学習 Memo φ(・ω・ )](https://yukoishizaki.hatenablog.com/entry/2019/11/27/151018)
+   * **GOAL:**
+     * マスク予測（Masked Lanuguage Model を解かせる）
+     * どんなに勉強しても全然良くならないものは一体何か？
+       * -> `['成績', '頭', '気持ち', '方', '態度']` by 京大モデル（JUMAN++）
+       * -> `['愛', '心', '気', '方', '日']` by Google デフォルト（SentencePiece）
+     * 形態素解析器はやはり重要だという・・・
+   * **GOAL:**
+     * 文章埋め込み（文章の分散表現の取得）
+       * Transformers 利用。
+       * 形態素解析器は JUMAN++
+       * 最終レイヤを取って書き出す。
