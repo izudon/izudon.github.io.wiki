@@ -1,5 +1,14 @@
 インストールしてから何をしたかを淡々と記録していくページ。
 
+# 2020-07-17 Fri.
+
+```shell
+$ sudo pip3 install logzero
+```
+
+* [cl-tohoku](https://github.com/cl-tohoku/) / [bert-japanese](https://github.com/cl-tohoku/bert-japanese) の実行に必要だったため。
+
+
 # 2020-07-09 Thu.
 
 ```shell
