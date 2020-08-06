@@ -4,9 +4,11 @@
 
 ```shell
 $ sudo apt install r-base
+$ sudo apt install r-cran-devtools
 ```
 
-* GNU R 統計計算・グラフィックスシステム
+* GNU R 統計計算・グラフィックスシステム。
+* およびその devtools（CPAN ならぬ CRAN からパッケージダウンロードしてきて追加できる）。
 
 
 # 2020-07-17 Fri.
