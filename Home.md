@@ -4,7 +4,7 @@
   * [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]]
 * 経営・会社
   * [[Google]] / [[OKR]]
-  * [[凡人のための地域再生入門]]
+  * [[凡人のための地域再生入門]] / [[あいりん改革]]
 * [[機械学習]]
   * [[Python]] / [[Pillow]] / [[Matplotlib]] / [[NumPy]]
   * [[scikit-learn と TensorFlow による実践機械学習]]
