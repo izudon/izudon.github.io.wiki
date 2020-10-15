@@ -1,0 +1,1 @@
+[![初めてのRuby](https://images-na.ssl-images-amazon.com/images/P/4873113679.09._PC__.jpg)](https://amazon.jp/dp/4873113679)
