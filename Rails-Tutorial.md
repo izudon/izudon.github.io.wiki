@@ -16,7 +16,7 @@
   * 10.2 認可
     * フレンドリーフォワーディング
   * 10.3 ページネーション（pagenation）  
-    * Faker gem
+    * Faker gem / db/seeds.rb / $ rails db:seed
 * 第９章
   * **cookie** に持たせる 【主テーマ】
 * 第８章
