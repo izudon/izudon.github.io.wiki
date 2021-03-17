@@ -17,6 +17,7 @@
     * フレンドリーフォワーディング
   * 10.3 ページネーション（pagenation）  
     * Faker gem / db/seeds.rb / $ rails db:seed
+    * will_paginate gem / bootstrap-will_paginate gem
 * 第９章
   * **cookie** に持たせる 【主テーマ】
 * 第８章
