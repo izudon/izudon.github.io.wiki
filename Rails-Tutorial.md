@@ -26,6 +26,7 @@
 * 第８章
   * **session** に持たせる 【主テーマ】
   * url: と scope: 指定による form_with ヘルパ。
+  * flash.now
 * 第７章
   * **データの登録**【主テーマ】
   * flash
