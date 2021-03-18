@@ -27,6 +27,7 @@
   * **session** に持たせる 【主テーマ】
   * url: と scope: 指定による form_with ヘルパ。
   * flash.now
+  * find（例外発生）と find_by（nil 返す）。
 * 第７章
   * **データの登録**【主テーマ】
   * flash
