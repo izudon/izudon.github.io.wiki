@@ -30,6 +30,9 @@
   * find（例外発生）と find_by（nil 返す）。
   * ``||=``
   * ``$ yarn add jquery@3.4.1 bootstrap@3.4.1``
+  * テストデータ用に手動でのハッシュ化。  
+    ``BCrypt::Password.create(string, cost: cost)``  
+    ``cost = ActiveModel::SecurePassword.min_cost``
 * 第７章
   * **データの登録**【主テーマ】
   * flash
