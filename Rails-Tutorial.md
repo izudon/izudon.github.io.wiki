@@ -28,8 +28,8 @@
   * url: と scope: 指定による form_with ヘルパ。
   * flash.now
   * find（例外発生）と find_by（nil 返す）。
-  * ||=
-  * $ yarn add jquery@3.4.1 bootstrap@3.4.1
+  * ``||=``
+  * ``$ yarn add jquery@3.4.1 bootstrap@3.4.1``
 * 第７章
   * **データの登録**【主テーマ】
   * flash
