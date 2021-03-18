@@ -23,11 +23,12 @@
   * 10.4 ユーザの削除
 * 第９章
   * **cookie** に持たせる 【主テーマ】
+  * ``SecureRandom.urlsafe_base64``
 * 第８章
   * **session** に持たせる 【主テーマ】
-  * url: と scope: 指定による form_with ヘルパ。
-  * flash.now
-  * find（例外発生）と find_by（nil 返す）。
+  * ``url:`` と ``scope:`` 指定による ``form_with`` ヘルパ。
+  * ``flash.now``
+  * ``find``（例外発生）と ``find_by``（nil 返す）。
   * ``||=`` / ``&.`` safe navigation 演算子（ぼっち演算子）
   * ``$ yarn add jquery@3.4.1 bootstrap@3.4.1``
   * テストデータ用に手動でのハッシュ化。  
