@@ -28,7 +28,7 @@
   * url: と scope: 指定による form_with ヘルパ。
   * flash.now
   * find（例外発生）と find_by（nil 返す）。
-  * ``||=``
+  * ``||=`` / ``&.`` safe navigation 演算子（ぼっち演算子）
   * ``$ yarn add jquery@3.4.1 bootstrap@3.4.1``
   * テストデータ用に手動でのハッシュ化。  
     ``BCrypt::Password.create(string, cost: cost)``  
