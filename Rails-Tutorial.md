@@ -24,7 +24,7 @@
 * 第９章
   * **cookie** に持たせる 【主テーマ】
   * ``SecureRandom.urlsafe_base64``
-  * 囲む ``&lt;label&gt;〜&lt;/label&gt;`` 。
+  * 囲む ``<label>〜</label>`` 。
   * 単体でも統合でも使える ``log_in_as`` メソッド。
   * ``assigns(:symbol)`` による、テストからコントローラのインスタンス変数へのアクセス。
   * 分岐の中に ``raise`` を仕込み、当該分岐がテストされているかいないかを調べるテクニック。
