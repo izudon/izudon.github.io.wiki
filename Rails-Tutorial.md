@@ -45,6 +45,7 @@
     ``cost = ActiveModel::SecurePassword.min_cost``
 * 第７章
   * **データの登録**【主テーマ】
+  * 7.3.2 Strong Parameters 特定のキー以外取り込まないセキュリティ手法
   * flash
 * 第６章
   * 6.1 **モデルの作成** 【主テーマ】
