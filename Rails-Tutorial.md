@@ -24,7 +24,7 @@
 * 第９章
   * **cookie** に持たせる 【主テーマ】
   * ``SecureRandom.urlsafe_base64``
-  * 囲む &lt;label&gt;〜&lt;/label&gt
+  * 囲む &lt;label&gt;〜&lt;/label&gt; 。
   * 単体でも統合でも使える log_in_as メソッド。
 * 第８章
   * **session** に持たせる 【主テーマ】
