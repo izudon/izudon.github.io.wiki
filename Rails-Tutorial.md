@@ -13,6 +13,8 @@
 * 第10章
   * 10.1 **データの更新** 【主テーマ】
     * ``model.new_record?`` で POST か PATCH か自動判別する ``form_with`` 。
+    * ``a`` タグ ``rel`` 属性 ``noopener`` で、  
+      オープン元を JavaScript で 参照できない（セキュリティレベルの向上）。
     * ``has_secure_password`` データ「更新時」の振る舞い。
   * 10.2 認可
     * フレンドリーフォワーディング
