@@ -45,7 +45,7 @@
     ``cost = ActiveModel::SecurePassword.min_cost``
 * 第７章
   * **データの登録**【主テーマ】
-  * 7.3.2 Strong Parameters マスアサインメント防止 　
+  * 7.3.2 Strong Parameters -- マスアサインメント防止手段  
     （特定のキー以外取り込まないセキュリティ強化手法）
   * flash
 * 第６章
