@@ -12,7 +12,7 @@
   * 11.2 **メールの送り方（Action Mailer）**【主テーマ】
 * 第10章
   * 10.1 **データの更新** 【主テーマ】
-    * ``model.new_record?`` で POST か PATCH かを区別する ``form_with`` 。
+    * ``model.new_record?`` で POST か PATCH か自動判別する ``form_with`` 。
     * ``has_secure_password`` データ「更新時」の振る舞い。
   * 10.2 認可
     * フレンドリーフォワーディング
