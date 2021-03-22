@@ -18,10 +18,13 @@
         ``hidden`` を使って ``_method=patch`` で送る。
       * ``form_with`` の引数はいずれも ``@user`` で構わない。  
         ``new_record?`` で新規か更新かが自動的に判断。
+    * ``has_secure_password`` データ更新時「パスワード変更なし」。
+      * ``password`` ``password_confirm`` 双方空欄ならパスワード変更なし。  
+        ２箇所に同内容が入っていればパスワードも更新したいとの意に取ることにする。
+      * ``allow: nil`` 。  
+        ``new`` 時は空欄なら ``has_secure_password`` 側で必須チェックがかかる。
     * ``a`` タグ ``rel`` 属性 ``noopener`` で、  
       オープン元を JavaScript で 参照できない（セキュリティレベルの向上）。
-    * ``has_secure_password`` データ更新時「パスワード変更なし」の意味に。  
-      ただし ``allow: nil`` 。
   * 10.2 認可
     * フレンドリーフォワーディング
   * 10.3 ページネーション（pagenation）  
