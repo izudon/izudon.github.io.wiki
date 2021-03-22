@@ -12,7 +12,12 @@
   * 11.2 **メールの送り方（Action Mailer）**【主テーマ】
 * 第10章
   * 10.1 **データの更新** 【主テーマ】
-    * ``model.new_record?`` で POST か PATCH か自動判別する ``form_with`` 。
+    * ``new`` と ``edit`` のフォームはほぼ同じ。
+      * パーシャル ``_user.html.erb`` を使って共通化する。
+      * ``method`` はともに ``POST`` になる。  
+        ``hidden`` を使って ``_method=patch`` で送る。
+      * ``form_with`` の引数はいずれも ``@user`` で構わない。  
+        ``new_record?`` で新規か更新かが自動的に判断。
     * ``a`` タグ ``rel`` 属性 ``noopener`` で、  
       オープン元を JavaScript で 参照できない（セキュリティレベルの向上）。
     * ``has_secure_password`` データ更新時「パスワード変更なし」の意味に。  
