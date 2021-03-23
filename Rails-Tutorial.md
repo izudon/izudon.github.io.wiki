@@ -12,11 +12,11 @@
     * Controller には action が書かれているように、  
       Mailer にも action が書かれている。
     * Controller の action はブラウザからルータ経由などで呼び出されるものだが、 　
-      Mailer の action は普通に Ruby から呼び出されるものであるため引数を取れる。 　
+      Mailer の action は Ruby から呼び出されるものであるため引数を取れる。 　
     * Mailer の action はメールオブジェクトを返す。  
-      返されたメールオブジェクトは .deliver などとすることで送信ができる。  
-    * ``render``, ``redirect_to`` のかわりに ``mail`` ``to:`` となる。  
-      ``mail`` によりメールオブジェクトが生まれこれが戻り値となる。
+      返されたメールオブジェクトは .deliver などとすることで送信ができる。
+    * ``mail`` によりメールオブジェクトが生まれこれが戻り値となる。  
+      ``render``, ``redirect_to`` のかわりに ``mail`` ``to:`` となる。
 * 第10章
   * 10.1 **データの更新** 【主テーマ】
     * ``new`` と ``edit`` のフォームはほぼ同じ。
