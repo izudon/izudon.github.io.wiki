@@ -10,9 +10,9 @@
 * 第11章
   * **メールの送り方（Action Mailer）**【主テーマ】
     * ``render``, ``redirect_to`` のかわりに ``mail`` ``to:`` 。
-    * Controller には action が書かれているが、  
-      Mailer にはメールメソッドが書かれている（引数を取れる）。 　
-    * メールメソッドはメールオブジェクトを返す。  
+    * Controller は action が書かれているように、  
+      Mailer にも action が書かれていおりこれは引数を取れる。 　
+    * Mailer の action はメールオブジェクトを返す。  
       返されたメールオブジェクトは .deliver などとすることで送信ができる。
 * 第10章
   * 10.1 **データの更新** 【主テーマ】
