@@ -3,9 +3,11 @@
   * 14.2 Follow ボタン
 * 第13章
   * 13.1-3 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
+    * ``$ rails generate model Micropost content:text user:references``
   * 13.4 画像投稿の実装
 * 第12章
   * 12.1 パスワード再発行の実装
+    * ``$ rails generate controller PasswordResets new edit --no-test-framework ``
   * 12.2 メールの送り方
 * 第11章
   * **メールの送り方（Action Mailer）**【主テーマ】
