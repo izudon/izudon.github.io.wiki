@@ -6,6 +6,7 @@
     * ``$ rails generate model Micropost content:text user:references``
     * 複合キーインデックス（Multiple Key Index）
     * default scope
+    * 子側の fixture の書き方
   * 13.4 画像投稿の実装
 * 第12章
   * 12.1 パスワード再発行の実装
