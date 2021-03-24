@@ -5,7 +5,7 @@
   * 13.1-3 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
     * ``$ rails generate model Micropost content:text user:references``
     * 複合キーインデックス（Multiple Key Index）
-    * default scope
+    * default scope / ``->`` ラムダ式, lambda式, 無名関数, Proc オブジェクト。
     * 子側の fixture の書き方
   * 13.4 画像投稿の実装
 * 第12章
