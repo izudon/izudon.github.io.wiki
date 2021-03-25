@@ -11,7 +11,7 @@
   * 13.2 マイクロポストの表示
     * ``$ rails generate controller Microposts``  
       使うのはコントローラではなくビューだけでも。
-    * ``time_ago_in_words`` ヘルパは Rails コンソールから、  
+    * ``time_ago_in_words`` などヘルパメソッドは、Rails コンソールから、  
       ``helper`` オブジェクトを通して呼出可能。
   * 13.4 画像投稿の実装
 * 第12章
