@@ -2,7 +2,7 @@
   * 14.1,3 **モデルの関連付け**（「自己参照の向き」の実装）【主テーマ】
   * 14.2 Follow ボタン
 * 第13章
-  * 13.1-2 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
+  * 13.1 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
     * ``$ rails generate model Micropost content:text user:references``
     * ``belongs_to``, ``has_many``, ``dependent: :destroy``
     * ``default_scope`` ``->`` ラムダ式, lambda式, 無名関数, Proc オブジェクト。
