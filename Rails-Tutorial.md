@@ -8,6 +8,8 @@
     * ``default_scope`` ``->`` ラムダ式, lambda式, 無名関数, Proc オブジェクト。
     * 複合キーインデックス（Multiple Key Index）
     * 子側の fixture の書き方（シンボルで書く）
+    * ``$ rails generate controller Microposts``  
+      使うのはコントローラではなくビューだけでも。
   * 13.4 画像投稿の実装
 * 第12章
   * 12.1 パスワード再発行の実装
