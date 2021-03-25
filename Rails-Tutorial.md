@@ -2,14 +2,17 @@
   * 14.1,3 **モデルの関連付け**（「自己参照の向き」の実装）【主テーマ】
   * 14.2 Follow ボタン
 * 第13章
-  * 13.1-3 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
+  * 13.1-2 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
     * ``$ rails generate model Micropost content:text user:references``
     * ``belongs_to``, ``has_many``, ``dependent: :destroy``
     * ``default_scope`` ``->`` ラムダ式, lambda式, 無名関数, Proc オブジェクト。
     * 複合キーインデックス（Multiple Key Index）
     * 子側の fixture の書き方（シンボルで書く）
+  * 13.2 マイクロポストの表示
     * ``$ rails generate controller Microposts``  
       使うのはコントローラではなくビューだけでも。
+    * ``time_ago_in_words`` ヘルパは Rails コンソールから、  
+      ``helper`` オブジェクトを通して呼出可能。
   * 13.4 画像投稿の実装
 * 第12章
   * 12.1 パスワード再発行の実装
