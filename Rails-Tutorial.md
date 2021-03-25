@@ -14,6 +14,8 @@
     * ``time_ago_in_words`` などヘルパメソッドは、Rails コンソールから、  
       ``helper`` オブジェクトを通して呼出可能。
     * ``User.order(:created_at).take(6)``
+  * 13.3 マイクロポストの操作
+    * ログインのチェックを ApplicationController に移す。
   * 13.4 画像投稿の実装
 * 第12章
   * 12.1 パスワード再発行の実装
