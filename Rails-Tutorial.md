@@ -23,6 +23,8 @@
   * 13.4 画像投稿の実装
     * ``$ rails active_storage:install``  
       ``$ rails db:migrate``
+    * バリデーション
+    * jQuery によるファイルサイズの事前チェック
 * 第12章
   * 12.1 パスワード再発行の実装
     * ``$ rails generate controller PasswordResets new edit --no-test-framework ``
