@@ -29,7 +29,7 @@
   * **メールの送り方（Action Mailer）**【主テーマ】
     * Controller には action が書かれているように、  
       Mailer にも action が書かれている。
-    * Controller の action はブラウザからルータ経由などで呼び出されるものだが、 　
+    * Controller の action はブラウザからルータ経由などで呼び出されるものだが、  
       Mailer の action は Ruby から呼び出されるものであるため引数を取れる。 　
     * Mailer の action はメールオブジェクトを返す。  
       返されたメールオブジェクトは .deliver などとすることで送信ができる。
