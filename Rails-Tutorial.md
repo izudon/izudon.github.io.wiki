@@ -21,6 +21,8 @@
       => エラーメッセージなどのパーシャルがアプリ全体へと汎用化できる。
     * ``Model.where()`` SQLインジェクション対策のプレースホルダ。
   * 13.4 画像投稿の実装
+    * ``$ rails active_storage:install``  
+      ``$ rails db:migrate``
 * 第12章
   * 12.1 パスワード再発行の実装
     * ``$ rails generate controller PasswordResets new edit --no-test-framework ``
