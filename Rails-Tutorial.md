@@ -3,6 +3,7 @@
     * ``has_many`` ``classname:`` ``foreign_key:`` ``dependent:``  
       ``:active_relationships``, ``:passive_relationships``  
       （同一クラスへの複数リレーション）
+    * ``has_many`` ``through:``
   * 14.2 Follow ボタン
     * ``routers.rb`` での ``member`` メソッド ``collection`` メソッド。
 * 第13章
