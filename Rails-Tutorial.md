@@ -9,6 +9,7 @@
     * ``local: true`` -> ``remote: true`` フォームのサブミットが Ajax に。  
       ``(create|destroy).js.erb`` JavaScript の中で ERB が使える。  
       （サブミット後にこいつが実行される）
+    * ``post`` メソッドに ``, xhr: true`` をつければ、テストが Ajax になる。
 * 第13章
   * 13.1 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
     * ``$ rails generate model Micropost content:text user:references``
