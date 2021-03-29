@@ -1,5 +1,6 @@
 * 第14章
   * 14.1,3 **モデルの関連付け**（「自己参照の向き」の実装）【主テーマ】
+    * ``has_many`` ``classname:`` ``foreign_key:`` ``dependent:``
   * 14.2 Follow ボタン
     * ``routers.rb`` での ``member`` メソッド ``collection`` メソッド。
 * 第13章
