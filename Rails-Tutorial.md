@@ -7,6 +7,7 @@
   * 14.2 Follow ボタン
     * ``routers.rb`` での ``member`` メソッド ``collection`` メソッド。
     * ``local: true`` -> ``remote: true`` フォームのサブミットが Ajax に。  
+      （ちなみに ``remote: true`` がデフォルト）  
       ``(create|destroy).js.erb`` JavaScript の中で ERB が使える。  
       （サブミット後にこいつが実行される）
     * ``post`` メソッドに ``, xhr: true`` をつければ、テストが Ajax になる。
