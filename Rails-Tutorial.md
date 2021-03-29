@@ -6,7 +6,9 @@
     * ``has_many`` ``through:`` ``source:``
   * 14.2 Follow ボタン
     * ``routers.rb`` での ``member`` メソッド ``collection`` メソッド。
-    * ``local: true`` -> ``remote: true`` フォームのサブミットが Ajax に。
+    * ``local: true`` -> ``remote: true`` フォームのサブミットが Ajax に。  
+      ``(create|destroy).js.erb`` JavaScript の中で ERB が使える。  
+      （サブミット後にこいつが実行される）
 * 第13章
   * 13.1 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
     * ``$ rails generate model Micropost content:text user:references``
