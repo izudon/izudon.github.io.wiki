@@ -18,6 +18,7 @@
       配列が自動的にカンマ区切りの数列で挿入され DBMS の違いまで吸収。
     * Active Record で ``xxx_ids`` とすれば、IDの配列が返ってくる機能。  
       （擬似プロパティというかプロパティのように見えるメソッド）
+    * ``IN`` 句 -> 副問合せ -> INNER JOIN
 * 第13章
   * 13.1 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
     * ``$ rails generate model Micropost content:text user:references``
