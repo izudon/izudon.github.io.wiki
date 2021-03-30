@@ -19,7 +19,7 @@
     * Active Record で ``xxx_ids`` とすれば、IDの配列が返ってくる機能。  
       （擬似プロパティというかプロパティのように見えるメソッド）
     * ``IN`` 句 -> 副問合せ -> INNER JOIN
-    * `.map(&:xxx)`
+    * ``.map(&:xxx)``
 * 第13章
   * 13.1 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
     * ``$ rails generate model Micropost content:text user:references``
