@@ -13,6 +13,11 @@
     * ``(create|destroy).js.erb`` JavaScript の中で ERB が使える。  
       （サブミット後にこいつが実行される）
     * ``post`` メソッドに ``, xhr: true`` をつければ、テストが Ajax になる。
+  * 14.3 ステータスフィード
+    * SQL文の ``IN`` 句にプレースホルダを使い ``"...IN (?)...", array`` で、  
+      配列が自動的にカンマ区切りの数列で挿入され DBMS の違いまで吸収。
+    * Active Record で ``xxx_ids`` とすれば、IDの配列が返ってくる機能。  
+      （擬似プロパティというかプロパティのように見えるメソッド）
 * 第13章
   * 13.1 **モデルの関連付け**（マイクロポストの実装を例に）【主テーマ】
     * ``$ rails generate model Micropost content:text user:references``
