@@ -18,7 +18,7 @@
   * [[JavaScript]] / [[Node]] / [[npm]] / [[Node クックブック]]
   * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
   * [[インタラクティブ・データビジュアライゼーション]]
-  * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]]
+  * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
   * [[Ruby]] / [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Rails Tutorial]] / [[Redmine]] / [[PostgreSQL]] / [[Redis]]
   * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]]
 
