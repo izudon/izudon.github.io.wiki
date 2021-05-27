@@ -258,7 +258,7 @@ $ python3 -c "import jupyter, matplotlib, numpy, pandas, scipy, sklearn"
 
 ## 5) Ruby, Jekyll 関係
 
-* `sudo apt install zlib1g-dev`
+* `sudo apt install bundler zlib1g-dev`
   * nokogiri に必要
 
 
@@ -267,7 +267,7 @@ $ python3 -c "import jupyter, matplotlib, numpy, pandas, scipy, sklearn"
 * 開発ツールのインストール
   * `$ sudo apt install build-essential`
 * その他諸々
-  * `$ sudo apt install emacs bundler imagemagick zip unzip curl wget`
+  * `$ sudo apt install emacs imagemagick zip unzip curl wget`
 
 ## 3) 日本／日本語環境にする
 
