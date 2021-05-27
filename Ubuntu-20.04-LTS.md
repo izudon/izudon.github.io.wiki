@@ -244,7 +244,7 @@ $ python3 -c "import jupyter, matplotlib, numpy, pandas, scipy, sklearn"
 
 ## 2) Emacs のモード
 
-* `$ sudo apt install elpa-markdown-mode js2-mode`
+* `$ sudo apt install elpa-markdown-mode elpa-yaml-mode js2-mode`
   * Markdown, JavaScript の編集で着色してくれる環境。
   * 拡張子を見て自動的にやってくれる（~/.emacs 編集の必要なし）
 
