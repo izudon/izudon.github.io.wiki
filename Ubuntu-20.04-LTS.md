@@ -17,16 +17,16 @@ reboot   system boot  5.4.0-81-generic Wed Aug 18 11:01   still running
   [こちら](https://yoshinorin.net/2017/11/27/linux-inspect-reboot/)
   のサイトを発見。
 * ``/var/log`` から ``auth.log`` などに痕跡がある可能性があるとの情報で、  
-  当該時点付近を見あたるとなんと「power key pressed」と書き出されていた。
+  当該時点付近を探るとなんと「power key pressed」と書き出されていた。
 
 ```
-Aug 18 10:49:47 tk2-404-43342 systemd-logind[714]: Power key pressed.
-Aug 18 10:49:47 tk2-404-43342 systemd-logind[714]: Powering Off...
-Aug 18 10:49:48 tk2-404-43342 systemd-logind[714]: System is powering down.
-Aug 18 11:01:25 tk2-404-43342 sshd[766]: Server listening on 160.xxx.xxx.xxx port xxx.
-Aug 18 11:01:25 tk2-404-43342 systemd-logind[721]: New seat seat0.
-Aug 18 11:01:25 tk2-404-43342 systemd-logind[721]: Watching system buttons on /dev/input/event0 (Power Button)
-Aug 18 11:01:25 tk2-404-43342 systemd-logind[721]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+Aug 18 10:49:47 tk2-404-xxxxx systemd-logind[714]: Power key pressed.
+Aug 18 10:49:47 tk2-404-xxxxx systemd-logind[714]: Powering Off...
+Aug 18 10:49:48 tk2-404-xxxxx systemd-logind[714]: System is powering down.
+Aug 18 11:01:25 tk2-404-xxxxx sshd[766]: Server listening on 160.xxx.xxx.xxx port xxx.
+Aug 18 11:01:25 tk2-404-xxxxx systemd-logind[721]: New seat seat0.
+Aug 18 11:01:25 tk2-404-xxxxx systemd-logind[721]: Watching system buttons on /dev/input/event0 (Power Button)
+Aug 18 11:01:25 tk2-404-xxxxx systemd-logind[721]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
 ```
 
 * 仮想サーバに power key があるとは思えないので、何者かがそういう信号を、  
@@ -34,7 +34,7 @@ Aug 18 11:01:25 tk2-404-43342 systemd-logind[721]: Watching system buttons on /d
 * 「power key pressed」で検索しこちらの記事を発見。
   * [Unexpected shutdown with a "Power key pressed." log](https://unix.stackexchange.com/questions/454329/unexpected-shutdown-with-a-power-key-pressed-log)
 * 可能性としては不慮の事故で誰かが電源キーに触れてしまったか、  
-  同等の電気信号がマシンが認識してしまったものと考えられると。
+  同等の電気信号をマシンが認識してしまったものと考えられると。
 * いずれにしても電源キーの押下を無効化するオプションが OS 側にあるらしい。  
   イタズラで再起動されてはたまらないからこれを有効化しておくことにした。
 
