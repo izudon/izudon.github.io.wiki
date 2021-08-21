@@ -1,5 +1,56 @@
 インストールしてから何をしたかを淡々と記録していくページ。
 
+# 2021-08-22
+
+サーバが「いつの間にか」リブートがかかっていたので対処した。
+
+```
+izui     pts/0        133.xxx.xxx.xxx  Sun Aug 22 07:30   still logged in
+reboot   system boot  5.4.0-81-generic Wed Aug 18 11:01   still running
+```
+
+８月１８日の昼に何があったんだ・・・。
+
+（原因を探る）
+
+* 「ubuntu なぜか reboot」で検索し
+  [こちら](https://yoshinorin.net/2017/11/27/linux-inspect-reboot/)
+  のサイトを発見。
+* ``/var/log`` から ``auth.log`` などに痕跡がある可能性があるとの情報で、  
+  当該時点付近を見あたるとなんと「power key pressed」と書き出されていた。
+
+```
+Aug 18 10:49:47 tk2-404-43342 systemd-logind[714]: Power key pressed.
+Aug 18 10:49:47 tk2-404-43342 systemd-logind[714]: Powering Off...
+Aug 18 10:49:48 tk2-404-43342 systemd-logind[714]: System is powering down.
+Aug 18 11:01:25 tk2-404-43342 sshd[766]: Server listening on 160.xxx.xxx.xxx port xxx.
+Aug 18 11:01:25 tk2-404-43342 systemd-logind[721]: New seat seat0.
+Aug 18 11:01:25 tk2-404-43342 systemd-logind[721]: Watching system buttons on /dev/input/event0 (Power Button)
+Aug 18 11:01:25 tk2-404-43342 systemd-logind[721]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+```
+
+* 仮想サーバに power key があるとは思えないので、何者かがそういう信号を、  
+  管理画面から送ったに違いないと思われるが一応 google で検索してみる。
+* 「power key pressed」で検索しこちらの記事を発見。
+  * [Unexpected shutdown with a "Power key pressed." log](https://unix.stackexchange.com/questions/454329/unexpected-shutdown-with-a-power-key-pressed-log)
+* 可能性としては不慮の事故で誰かが電源キーに触れてしまったか、  
+  同等の電気信号がマシンが認識してしまったものと考えられると。
+* いずれにしても電源キーの押下を無効化するオプションが OS 側にあるらしい。  
+  イタズラで再起動されてはたまらないからこれを有効化しておくことにした。
+
+```shell
+$ sudo vi /etc/systemd/logind.conf
+```
+
+```
+#HandlePowerKey=poweroff
+HandlePowerKey=ignore
+```
+
+```shell
+$ sudo systemctl restart systemd-logind
+```
+
 
 # 2021-03-30
 
