@@ -1,12 +1,14 @@
-Rails の場合
+## その他制約等の書き方
 
-* Rails も基本的には使えないが：   
-  「　そのための gem を導入する　」  
-  「　SQL 文を書いてできるようにする　」  
-  といった道が残されている模様。
-* 参考サイト
-  * [Railsで複合主キーのテーブルを扱う | RE:ENGINES](https://re-engines.com/2018/06/14/rails-composite-primary-key/)
-  * [[Rails]複合主キーを持つテーブルのレコードを更新する(*非常用) - Qiita](https://qiita.com/tommy_aka_jps/items/8fcd7acdd86b42f834de)
+* 非ヌル制約
+  ```
+  t.string :name, null: false
+  ```
+* 外部キー
+* 参考サイト：
+  * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
+
+
 
 # 作成
 
@@ -125,4 +127,33 @@ Rails の場合
 * [FAQ: データベースとモデル | Django ドキュメント | Django](https://docs.djangoproject.com/ja/3.2/faq/models/#do-django-models-support-multiple-column-primary-keys)
 * [Django 複合主キー – 技術情報のメモ書](https://gijutsu.com/2021/01/19/django-composite-primary-key/)
 * [複合主キーは使えない｜ヤス｜note](https://note.com/biz_yasu/n/nbbee332dace7)
+
+Rails の場合
+
+* Rails も基本的には使えないが：   
+  「　そのための gem を導入する　」  
+  「　SQL 文を書いてできるようにする　」  
+  といった道が残されている模様。
+* 参考サイト
+  * [Railsで複合主キーのテーブルを扱う | RE:ENGINES](https://re-engines.com/2018/06/14/rails-composite-primary-key/)
+  * [[Rails]複合主キーを持つテーブルのレコードを更新する(*非常用) - Qiita](https://qiita.com/tommy_aka_jps/items/8fcd7acdd86b42f834de)
+
+## 一意性制約
+
+* 基本的な書き方
+  * ``create_table`` で書く方法は存在しない。
+  * ``create_table`` のあと ``add_index`` によりインデックスをつける。  
+    そのついでに、一意性制約を定義する。
+  * ```ruby
+    class AddEmailToUsers < ActiveRecord::Migration
+      def change
+        add_column :users, :email, :string
+        add_index :users, :email, unique: true
+      end
+    end
+    ```
+* 複数カラムの組み合わせで一意性制約をつける
+  ```ruby
+  add_index :users, [:block, :seat], unique: true
+  ```
 
