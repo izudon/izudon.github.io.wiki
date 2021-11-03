@@ -66,3 +66,34 @@
   ```shell
   $ rails d migration ...（同上）
   ```
+
+
+# マイグレーション
+
+* マイグレーションの実行（最後まで実行）
+  ```shell
+  $ rails db:migrate
+  ```
+* マイグレーションを１つ戻す
+  ```shell
+  $ rails db:rollback
+  ```
+* マイグレーションをいくつか戻す
+  ```shell
+  $ rails db:rollback STEP=<N>
+  ```
+* マイグレーションがどこまで実行されたかを確認
+  ```shell
+  $ rails db:version
+  ```
+* マイグレーションをあるバージョンまで進ませる。
+  ```shell
+  $ rails db:migrate VERSION=<version>
+  ```
+* マイグレーションを３つ戻し３つ再実行する
+  ```shell
+  $ rails db:migrate:redo STEP=3
+  ```
+* 参考サイト：
+  * [Active Record マイグレーション - Railsガイド](https://railsguides.jp/active_record_migrations.html#%E3%83%9E%E3%82%A4%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B)
+  * [【Rails】$rails db:rollbackしたい時の間違えない手順 - Qiita](https://qiita.com/s_tatsuki/items/3e1f119c91e21b8f0c33)
