@@ -10,7 +10,7 @@
   ```
 * [ユーザの一覧](https://www.dbonline.jp/mariadb/user/index2.html)
   ```
-  SELECT user, host FROM mysql.user ;
+  SELECT host, user FROM mysql.user ;
   ```
 
 # DDL
