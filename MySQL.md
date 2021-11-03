@@ -16,7 +16,7 @@
 # DDL
 
 * [ユーザーの作成](https://www.dbonline.jp/mysql/user/index1.html)
-  （ユーザ名は ```'username'@'hostname'``` 形式）
+  （ユーザ名は ``'username'@'hostname'`` 形式）
   ```
   CREATE USER user IDENTIFIED BY 'auth_string' ;
   ```
