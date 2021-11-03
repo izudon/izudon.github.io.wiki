@@ -9,6 +9,7 @@
   $ rails d model something
   ```
 * 作成されるもの
+  * モデル（中身は空）
   * マイグレーション
     * ``create_table`` を呼び出す ``change`` メソッドが定義されている。
     * ``timestamps``（作成日時と更新日時のカラム）が自動で追加されている。
@@ -39,7 +40,6 @@
         * [Railsで主キーをid以外に設定し、ほかのテーブルとアソシエーションを結ぶ - Qiita](https://qiita.com/tanutanu/items/6c53b5290eaa9bf905d3#%E5%8F%82%E7%85%A7%E5%85%88%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AE%E8%A8%AD%E5%AE%9A)
         * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
         * [ActiveRecord::ConnectionAdapters::SchemaStatements](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-create_table)
-  * モデル
   * ```
     invoke  active_record
     create    db/migrate/20211103035716_create_somethings.rb
