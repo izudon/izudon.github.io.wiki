@@ -1,3 +1,13 @@
+Rails の場合
+
+* Rails も基本的には使えないが：   
+  「　そのための gem を導入する　」  
+  「　SQL 文を書いてできるようにする　」  
+  といった道が残されている模様。
+* 参考サイト
+  * [Railsで複合主キーのテーブルを扱う | RE:ENGINES](https://re-engines.com/2018/06/14/rails-composite-primary-key/)
+  * [[Rails]複合主キーを持つテーブルのレコードを更新する(*非常用) - Qiita](https://qiita.com/tommy_aka_jps/items/8fcd7acdd86b42f834de)
+
 # 作成
 
 * モデルの作成
@@ -14,32 +24,7 @@
     * ``create_table`` を呼び出す ``change`` メソッドが定義されている。
     * ``timestamps``（作成日時と更新日時のカラム）が自動で追加されている。
     * ``id``（主キー）はファイル内に定義されていないが暗黙に追加される。
-      * 暗黙に追加されたくない場合：
-        * ``create_table`` の引数に ``id: false`` 追加。
-          ```
-          create_table id: false do |t|
-              :
-          ```
-      * ``id`` という名前以外のものを主キーにしたい場合：
-        * ``create_table`` の引数に ``primary_key: '何々'`` 追加。  
-          （``id: false`` としてしまうと本オプションは無視される仕様のため書かない）
-          ```
-          create_table primary_key: "office_code" do |t|
-            t.string :office_code, null: false, limit: 4
-              :
-          ```
-        * カラムの引数に ``primary_key: true`` 追加。  
-          （公式ドキュメントによればこれは違うのだが Qiita 記事にそう書いたものがある）
-          ```
-          create_table do |t|
-            t.integer :office_code, null: false, primary_key: true
-              :
-          ```
-      * 参考サイト：
-        * [Active Record マイグレーション - Railsガイド](https://railsguides.jp/active_record_migrations.html#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)
-        * [Railsで主キーをid以外に設定し、ほかのテーブルとアソシエーションを結ぶ - Qiita](https://qiita.com/tanutanu/items/6c53b5290eaa9bf905d3#%E5%8F%82%E7%85%A7%E5%85%88%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AE%E8%A8%AD%E5%AE%9A)
-        * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
-        * [ActiveRecord::ConnectionAdapters::SchemaStatements](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-create_table)
+      （下記「主キー」の項も参照）
   * ```
     invoke  active_record
     create    db/migrate/20211103035716_create_somethings.rb
@@ -97,3 +82,47 @@
 * 参考サイト：
   * [Active Record マイグレーション - Railsガイド](https://railsguides.jp/active_record_migrations.html#%E3%83%9E%E3%82%A4%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B)
   * [【Rails】$rails db:rollbackしたい時の間違えない手順 - Qiita](https://qiita.com/s_tatsuki/items/3e1f119c91e21b8f0c33)
+
+
+# カラムオプション
+
+## 主キー
+
+### 暗黙追加のカラム ``id`` をやめる・変更する
+
+* ``id`` という名前以外のものを主キーにしたい場合：
+  * ``create_table`` の引数に ``primary_key: '何々'`` 追加。  
+    （ 本記述だけで暗黙のカラム ``id`` は生成されなくなる ）  
+    （``id: false`` としてしまうと本オプションが無視されてしまう）  
+    ```
+    create_table primary_key: "office_code" do |t|
+      t.string :office_code, null: false, limit: 4
+        :
+    ```
+  * カラムの引数に ``primary_key: true`` 追加。  
+    （公式ドキュメントによればこれは違うのだが Qiita 記事にそう書いたものがある）
+    ```
+    create_table do |t|
+      t.integer :office_code, null: false, primary_key: true
+        :
+    ```
+* 暗黙に追加されたくない場合：
+  * ``create_table`` の引数に ``id: false`` 追加。
+    ```
+    create_table id: false do |t|
+        :
+    ```
+* 参考サイト：
+  * [Active Record マイグレーション - Railsガイド](https://railsguides.jp/active_record_migrations.html#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)
+  * [Railsで主キーをid以外に設定し、ほかのテーブルとアソシエーションを結ぶ - Qiita](https://qiita.com/tanutanu/items/6c53b5290eaa9bf905d3#%E5%8F%82%E7%85%A7%E5%85%88%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AE%E8%A8%AD%E5%AE%9A)
+  * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
+  * [ActiveRecord::ConnectionAdapters::SchemaStatements](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-create_table)
+
+### 複合主キー（複数のカラムで主キーを構成）にする
+
+参考：django は複合主キーをサポートしないらしい。
+
+* [FAQ: データベースとモデル | Django ドキュメント | Django](https://docs.djangoproject.com/ja/3.2/faq/models/#do-django-models-support-multiple-column-primary-keys)
+* [Django 複合主キー – 技術情報のメモ書](https://gijutsu.com/2021/01/19/django-composite-primary-key/)
+* [複合主キーは使えない｜ヤス｜note](https://note.com/biz_yasu/n/nbbee332dace7)
+
