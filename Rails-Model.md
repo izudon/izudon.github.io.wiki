@@ -20,15 +20,25 @@
               :
           ```
       * ``id`` という名前以外のものを主キーにしたい場合：
-        * カラムの引数に ``primary_key: true`` 追加。
+        * ``create_table`` の引数に ``primary_key: '何々'`` 追加。  
+          （``id: false`` としてしまうと本オプションは無視される仕様のため書かない）
           ```
-          create_table id: false do |t|
+          create_table primary_key: "office_code" do |t|
+            t.string :office_code, null: false, limit: 4
+              :
+          ```
+        * カラムの引数に ``primary_key: true`` 追加。  
+          （公式ドキュメントによればこれは違うのだが Qiita 記事にそう書いたものがある）
+          ```
+          create_table do |t|
             t.integer :office_code, null: false, primary_key: true
               :
           ```
       * 参考サイト：
         * [Active Record マイグレーション - Railsガイド](https://railsguides.jp/active_record_migrations.html#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)
         * [Railsで主キーをid以外に設定し、ほかのテーブルとアソシエーションを結ぶ - Qiita](https://qiita.com/tanutanu/items/6c53b5290eaa9bf905d3#%E5%8F%82%E7%85%A7%E5%85%88%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AE%E8%A8%AD%E5%AE%9A)
+        * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
+        * [ActiveRecord::ConnectionAdapters::SchemaStatements](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-create_table)
   * モデル
   * ```
     invoke  active_record
