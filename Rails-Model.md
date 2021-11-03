@@ -1,4 +1,4 @@
-
+# 作成
 
 * モデルの作成
   ```shell
@@ -13,6 +13,22 @@
     * ``create_table`` を呼び出す ``change`` メソッドが定義されている。
     * ``timestamps``（作成日時と更新日時のカラム）が自動で追加されている。
     * ``id``（主キー）はファイル内に定義されていないが暗黙に追加される。
+      * 暗黙に追加されたくない場合：
+        * ``create_table`` の引数に ``id: false`` 追加。
+          ```
+          create_table id: false do |t|
+              :
+          ```
+      * ``id`` という名前以外のものを主キーにしたい場合：
+        * カラムの引数に ``primary_key: true`` 追加。
+          ```
+          create_table id: false do |t|
+            t.integer :office_code, null: false, primary_key: true
+              :
+          ```
+      * 参考サイト：
+        * [Active Record マイグレーション - Railsガイド](https://railsguides.jp/active_record_migrations.html#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)
+        * [Railsで主キーをid以外に設定し、ほかのテーブルとアソシエーションを結ぶ - Qiita](https://qiita.com/tanutanu/items/6c53b5290eaa9bf905d3#%E5%8F%82%E7%85%A7%E5%85%88%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AE%E8%A8%AD%E5%AE%9A)
   * モデル
   * ```
     invoke  active_record
@@ -22,6 +38,10 @@
     create      test/models/something_test.rb
     create      test/fixtures/somethings.yml
     ```
+
+
+# 変更
+
 * カラム追加のマイグレーションの作成
   ```shell
   $ rails g migration AddPriceToSomethings price:integer
@@ -32,7 +52,7 @@
   $ rails g migration RemovePriceFromSomethings price:integer
   ```
   ``remove_column`` を呼び出す ``change`` メソッドが定義されている。
-* 作成の取消
+* マイグレーションの作成の取消
   ```shell
   $ rails d migration ...（同上）
   ```
