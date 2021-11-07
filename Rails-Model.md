@@ -90,30 +90,49 @@
 
 ## 主キー
 
-### 暗黙追加のカラム ``id`` をやめる・変更する
+### 主キーのないテーブルにする
 
-* ``id`` という名前以外のものを主キーにしたい場合：
-  * ``create_table`` の引数に ``primary_key: '何々'`` 追加。  
-    （ 本記述だけで暗黙のカラム ``id`` は生成されなくなる ）  
-    （``id: false`` としてしまうと本オプションが無視されてしまう）  
-    ```
-    create_table primary_key: "office_code" do |t|
-      t.string :office_code, null: false, limit: 4
-        :
-    ```
-  * カラムの引数に ``primary_key: true`` 追加。  
-    （公式ドキュメントによればこれは違うのだが Qiita 記事にそう書いたものがある）
-    ```
-    create_table do |t|
-      t.integer :office_code, null: false, primary_key: true
-        :
-    ```
-* 暗黙に追加されたくない場合：
-  * ``create_table`` の引数に ``id: false`` 追加。
-    ```
+* ``id: false`` を ``create_table`` の引数に指定する。  
+  * 主キーのないテーブルになる。
+    * ``id`` 列は生成されない。
+    * 後述の ``primary_key: xxx`` の指定も無視される。
+  * ```ruby
     create_table id: false do |t|
-        :
+          :
+    end
     ```
+
+### 主キーをもう少し柔軟に指定する
+
+* デフォルトでは：  
+  　＊　整数型で  
+  　＊　自動カウントアップ（オートインクリメント）される  
+  　＊　``id`` という名前の  
+  列が、自動で生成され、主キーとなるが、そうではなく、  
+  　＊　別の型だったり  
+  　＊　自動カウントアップ（オートインクリメント）ではない  
+  　＊　``id`` という名前ではない  
+  列を、主キーにしたい場合には以下のような方法がある。
+
+1. ``create_table`` の引数に ``primary_key: '主キーにしたい列の名'`` 追加。
+   * ``id`` 列は生成されなくなる。
+   * ``id: false`` と重ねて指定した場合は本オプションは無視され、  
+     単に「主キーのないテーブル」になる。
+   * ```ruby
+     create_table primary_key: "office_code" do |t|
+       t.string :office_code, null: false, limit: 4
+         :
+     end
+     ```
+1. カラムの引数に ``primary_key: true`` 追加。  
+   * 公式ドキュメントにはないが Qiita 記事にそう書いたものがある。
+   * ```ruby
+     create_table do |t|
+       t.integer :office_code, null: false, primary_key: true
+         :
+     end
+     ```
+
 * 参考サイト：
   * [Active Record マイグレーション - Railsガイド](https://railsguides.jp/active_record_migrations.html#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)
   * [Railsで主キーをid以外に設定し、ほかのテーブルとアソシエーションを結ぶ - Qiita](https://qiita.com/tanutanu/items/6c53b5290eaa9bf905d3#%E5%8F%82%E7%85%A7%E5%85%88%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AE%E8%A8%AD%E5%AE%9A)
