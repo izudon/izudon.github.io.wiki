@@ -1,49 +1,3 @@
-## 外部キー
-
-* 【基本】``t.references`` と ``foreign_key: true`` を使う。
-  * ```ruby
-    create_table :followers do |t|
-      t.references :user, foreign_key: true
-      t.references :follower, foreign_key: true
-      t.timestamps
-    end
-    ```
-  * ``t.references`` の効果として、列名が（勝手に）、  
-    　＊　``:user`` から ``user_id`` に  
-    　＊　``:follower`` から ``follower_id`` に  
-    なる。
-  * ``foreign_key: true`` の効果として、  
-    　＊　外部キー制約  
-    　＊　インデックス  
-    が勝手に張られる。
-    （ ``t.references`` でなければ効果はない ）  
-    .
-* 【応用】同じテーブルから２以上のカラムに外部キーが入る場合
-  * ``t.references`` の第一引数は「カラム名」として定義し、  
-    ``foreign_key:`` の値を（真偽値ではなく）ハッシュにして、  
-    ``to_table:`` に 参照先テーブル名を指定する。
-    ```ruby
-    create_table :followers do |t|
-      t.references :user, foreign_key: { to_table: :users }
-      t.references :follower, foreign_key: { to_table: :users }
-      t.timestamps
-    end
-    ```
-* 参考サイト：
-  * [【Rails5】外部キーの設定メモ - Qiita](https://qiita.com/Ryoga_aoym/items/763982c750ba88c6b3c6)
-  * [Railsの外部キー制約とreference型について - Qiita](https://qiita.com/ryouzi/items/2682e7e8a86fd2b1ae47)
-  * [[Rails]referencesを使用した外部キー設定で沼った - Qiita](https://qiita.com/Jwataru/items/7b840be38d4279224245)
-
-## 非ヌル制約
-
-* ```
-  t.string :name, null: false
-  ```
-* 参考サイト：
-  * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
-
-
-
 # 作成
 
 * モデルの作成
@@ -229,4 +183,49 @@ Rails の場合
   ```ruby
   add_index :users, [:block, :seat], unique: true
   ```
+
+## 外部キー
+
+* 【基本】``t.references`` と ``foreign_key: true`` を使う。
+  * ```ruby
+    create_table :followers do |t|
+      t.references :user, foreign_key: true
+      t.references :follower, foreign_key: true
+      t.timestamps
+    end
+    ```
+  * ``t.references`` の効果として、列名が（勝手に）、  
+    　＊　``:user`` から ``user_id`` に  
+    　＊　``:follower`` から ``follower_id`` に  
+    なる。
+  * ``foreign_key: true`` の効果として、  
+    　＊　外部キー制約  
+    　＊　インデックス  
+    が勝手に張られる。
+    （ ``t.references`` でなければ効果はない ）  
+    .
+* 【応用】同じテーブルから２以上のカラムに外部キーが入る場合
+  * ``t.references`` の第一引数は「カラム名」として定義し、  
+    ``foreign_key:`` の値を（真偽値ではなく）ハッシュにして、  
+    ``to_table:`` に 参照先テーブル名を指定する。
+    ```ruby
+    create_table :followers do |t|
+      t.references :user, foreign_key: { to_table: :users }
+      t.references :follower, foreign_key: { to_table: :users }
+      t.timestamps
+    end
+    ```
+* 参考サイト：
+  * [【Rails5】外部キーの設定メモ - Qiita](https://qiita.com/Ryoga_aoym/items/763982c750ba88c6b3c6)
+  * [Railsの外部キー制約とreference型について - Qiita](https://qiita.com/ryouzi/items/2682e7e8a86fd2b1ae47)
+  * [[Rails]referencesを使用した外部キー設定で沼った - Qiita](https://qiita.com/Jwataru/items/7b840be38d4279224245)
+
+## 非ヌル制約
+
+* ```
+  t.string :name, null: false
+  ```
+* 参考サイト：
+  * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
+
 
