@@ -139,18 +139,6 @@
   * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
   * [ActiveRecord::ConnectionAdapters::SchemaStatements](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-create_table)
 
-### 主キーがないテーブルの扱い方
-
-* ``create`` ``find`` ``update`` ``destroy`` に工夫が必要になる。
-* こうする：
-  * ``create`` を呼ぶ前にキー属性にちゃんと値を入れる。
-  * ``find(主キー)`` のかわりに ``find_by(条件)`` あるいは ``where(条件)`` を使う。
-  * ``update`` のかわりに ``.where(条件).update_all`` 。
-  * ``destroy`` のかわりに ``.where(条件).destroy_all`` 。
-* 参考サイト
-  * [【Rails DB更新、該当するデータを全て更新するには】 - Qiita](https://qiita.com/clbcl226/items/27ab4625999b06849c34?utm_source=pocket_mylist)
-  * [[Rails]deleteメソッドとdestroyメソッドの違いについて！！[初心者] - Qiita](https://qiita.com/jackie0922youhei/items/588cd6f62cb1ff9e9809?utm_source=pocket_mylist)
-
 ### 複合主キー（複数のカラムで主キーを構成）にする
 
 参考：django は複合主キーをサポートしないらしい。
@@ -166,9 +154,25 @@ Rails の場合
   1. そのための gem を導入する。
   2. SQL 文を書いてできるようにする。
   3. 主キーのないテーブルとしつつ、キー属性セットに一意性制約を設定。
+* ただこれはやらない方が身のためかもしれない。
+  * ``create`` ``find`` ``update`` ``destroy`` といった、 　
+    操作用関数がいずれにせよ使いにくくなるため。
 * 参考サイト
   * [Railsで複合主キーのテーブルを扱う | RE:ENGINES](https://re-engines.com/2018/06/14/rails-composite-primary-key/)
   * [[Rails]複合主キーを持つテーブルのレコードを更新する(*非常用) - Qiita](https://qiita.com/tommy_aka_jps/items/8fcd7acdd86b42f834de)
+
+### 主キーがないテーブルの扱い方
+
+* ``create`` ``find`` ``update`` ``destroy`` に工夫が必要になる。
+* こうする：
+  * ``create`` を呼ぶ前にキー属性にちゃんと値を入れる。
+  * ``find(主キー)`` のかわりに ``find_by(条件)`` あるいは ``where(条件)`` を使う。
+  * ``update`` のかわりに ``.where(条件).update_all`` 。
+  * ``destroy`` のかわりに ``.where(条件).destroy_all`` 。
+* 参考サイト
+  * [【Rails DB更新、該当するデータを全て更新するには】 - Qiita](https://qiita.com/clbcl226/items/27ab4625999b06849c34?utm_source=pocket_mylist)
+  * [[Rails]deleteメソッドとdestroyメソッドの違いについて！！[初心者] - Qiita](https://qiita.com/jackie0922youhei/items/588cd6f62cb1ff9e9809?utm_source=pocket_mylist)
+
 
 ## 一意性制約
 
