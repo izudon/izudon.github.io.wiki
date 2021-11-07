@@ -155,7 +155,7 @@ Rails の場合
   2. SQL 文を書いてできるようにする。
   3. 主キーのないテーブルとしつつ、キー属性セットに一意性制約を設定。
 * ただこれはやらない方が身のためかもしれない。
-  * ``create`` ``find`` ``update`` ``destroy`` といった、 　
+  * ``create`` ``find`` ``update`` ``destroy`` といった、  
     操作用関数がいずれにせよ使いにくくなるため。
 * 参考サイト
   * [Railsで複合主キーのテーブルを扱う | RE:ENGINES](https://re-engines.com/2018/06/14/rails-composite-primary-key/)
