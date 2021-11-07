@@ -157,6 +157,9 @@ Rails の場合
 * ただこれはやらない方が身のためかもしれない。
   * ``create`` ``find`` ``update`` ``destroy`` といった、  
     操作用関数がいずれにせよ使いにくくなるため。
+  * **複合主キー** はフレームワークでは **対応しない（できない）** から、  
+    **サロゲートキー** となってしまっても、フレームワークによって、  
+    自動付与される ``id`` に任せた方が無難と覚えておくべきかもしれない。
 * 参考サイト
   * [Railsで複合主キーのテーブルを扱う | RE:ENGINES](https://re-engines.com/2018/06/14/rails-composite-primary-key/)
   * [[Rails]複合主キーを持つテーブルのレコードを更新する(*非常用) - Qiita](https://qiita.com/tommy_aka_jps/items/8fcd7acdd86b42f834de)
