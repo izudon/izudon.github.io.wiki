@@ -5,6 +5,7 @@
   * ``presense: true`` 非ヌル制約
   * ``uniqueness: true`` 一意性制約
 * 参考サイト：
+  * [Active Record バリデーション - Railsガイド](https://railsguides.jp/active_record_validations.html)
   * [Railsのバリデーションの種類と使い方 - Qiita](https://qiita.com/mzmz__02/items/8f4b90e98712c76a031e)
 
 
