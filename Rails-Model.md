@@ -1,6 +1,6 @@
 ## 外部キー
 
-* 基本：``t_references`` と ``foreign_key: true`` を使う。
+* 【基本】``t.references`` と ``foreign_key: true`` を使う。
   * ```ruby
     create_table :followers do |t|
       t.references :user, foreign_key: true
@@ -8,15 +8,20 @@
       t.timestamps
     end
     ```
-  * 列名が  
-    　＊　``user`` テーブルに対し ``user_id``  
-    　＊　``follower`` テーブルに対し ``follower_id``  
-    になる。
-  * ``foreign_key: true`` で外部キー制約が張られる。
-* 応用：同じテーブルから２以上のカラムに外部キーが入る場合
+  * ``t.references`` の効果として、列名が（勝手に）、  
+    　＊　``:user`` から ``user_id`` に  
+    　＊　``:follower`` から ``follower_id`` に  
+    なる。
+  * ``foreign_key: true`` の効果として、  
+    　＊　外部キー制約  
+    　＊　インデックス  
+    が勝手に張られる。
+    （ ``t.references`` でなければ効果はない ）  
+    .
+* 【応用】同じテーブルから２以上のカラムに外部キーが入る場合
   * ``t.references`` の第一引数は「カラム名」として定義し、  
-    ``foreign_key:`` の値を（真偽値ではなく）ハッシュにして、
-    ``totable:`` に 参照先テーブル名を指定する。
+    ``foreign_key:`` の値を（真偽値ではなく）ハッシュにして、  
+    ``to_table:`` に 参照先テーブル名を指定する。
     ```ruby
     create_table :followers do |t|
       t.references :user, foreign_key: { to_table: :users }
@@ -24,8 +29,6 @@
       t.timestamps
     end
     ```
-* ちなみに：
-  * 外部キー制約をつけた場合（``foreign_key: ...``）、インデックスは勝手につく。
 * 参考サイト：
   * [【Rails5】外部キーの設定メモ - Qiita](https://qiita.com/Ryoga_aoym/items/763982c750ba88c6b3c6)
   * [Railsの外部キー制約とreference型について - Qiita](https://qiita.com/ryouzi/items/2682e7e8a86fd2b1ae47)
