@@ -196,6 +196,15 @@ Rails の場合
   add_index :users, [:block, :seat], unique: true
   ```
 
+## 非ヌル制約
+
+* ```
+  t.string :name, null: false
+  ```
+* 参考サイト：
+  * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
+
+
 ## 外部キー
 
 * 【基本】``t.references`` と ``foreign_key: true`` を使う。
@@ -231,13 +240,5 @@ Rails の場合
   * [【Rails5】外部キーの設定メモ - Qiita](https://qiita.com/Ryoga_aoym/items/763982c750ba88c6b3c6)
   * [Railsの外部キー制約とreference型について - Qiita](https://qiita.com/ryouzi/items/2682e7e8a86fd2b1ae47)
   * [[Rails]referencesを使用した外部キー設定で沼った - Qiita](https://qiita.com/Jwataru/items/7b840be38d4279224245)
-
-## 非ヌル制約
-
-* ```
-  t.string :name, null: false
-  ```
-* 参考サイト：
-  * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
 
 
