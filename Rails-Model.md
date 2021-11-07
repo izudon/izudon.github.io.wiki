@@ -175,7 +175,7 @@ Rails の場合
 * 基本的な書き方
   * ``create_table`` で書く方法は存在しない。
   * ``create_table`` のあと ``add_index`` によりインデックスをつける。  
-    そのついでに、一意性制約を定義する。
+    そこに、一意性制約 ``unique: true`` をつける。
   * ```ruby
     class AddEmailToUsers < ActiveRecord::Migration
       def change
