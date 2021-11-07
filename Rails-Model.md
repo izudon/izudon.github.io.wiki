@@ -1,10 +1,40 @@
-## その他制約等の書き方
+## 外部キー
 
-* 非ヌル制約
-  ```
+* 基本：``t_references`` と ``foreign_key: true`` を使う。
+  * ```ruby
+    create_table :followers do |t|
+      t.references :user, foreign_key: true
+      t.references :follower, foreign_key: true
+      t.timestamps
+    end
+    ```
+  * 列名が  
+    　＊　``user`` テーブルに対し ``user_id``  
+    　＊　``follower`` テーブルに対し ``follower_id``  
+    になる。
+  * ``foreign_key: true`` で外部キー制約が張られる。
+* 応用：同じテーブルから２以上のカラムに外部キーが入る場合
+  * ``t.references`` の第一引数は「カラム名」として定義し、  
+    ``foreign_key:`` の値を（真偽値ではなく）ハッシュにして、
+    ``totable:`` に 参照先テーブル名を指定する。
+    ```ruby
+    create_table :followers do |t|
+      t.references :user, foreign_key: { to_table: :users }
+      t.references :follower, foreign_key: { to_table: :users }
+      t.timestamps
+    end
+    ```
+* ちなみに：
+  * 外部キー制約をつけた場合（``foreign_key: ...``）、インデックスは勝手につく。
+* 参考サイト：
+  * [【Rails5】外部キーの設定メモ - Qiita](https://qiita.com/Ryoga_aoym/items/763982c750ba88c6b3c6)
+  * [Railsの外部キー制約とreference型について - Qiita](https://qiita.com/ryouzi/items/2682e7e8a86fd2b1ae47)
+
+## 非ヌル制約
+
+* ```
   t.string :name, null: false
   ```
-* 外部キー
 * 参考サイト：
   * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
 
