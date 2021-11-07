@@ -139,6 +139,15 @@
   * [create_table | Railsドキュメント](https://railsdoc.com/page/create_table)
   * [ActiveRecord::ConnectionAdapters::SchemaStatements](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-create_table)
 
+### 主キーがないテーブルの扱い方
+
+* ``find(主キー)`` のかわりに ``where(条件)`` を使う。
+* ``update`` のかわりに ``.where(条件).update_all`` 。
+* ``destroy`` のかわりに ``.where(条件).destroy_all`` 。
+* 参考サイト
+  * [【Rails DB更新、該当するデータを全て更新するには】 - Qiita](https://qiita.com/clbcl226/items/27ab4625999b06849c34?utm_source=pocket_mylist)
+  * [[Rails]deleteメソッドとdestroyメソッドの違いについて！！[初心者] - Qiita](https://qiita.com/jackie0922youhei/items/588cd6f62cb1ff9e9809?utm_source=pocket_mylist)
+
 ### 複合主キー（複数のカラムで主キーを構成）にする
 
 参考：django は複合主キーをサポートしないらしい。
