@@ -17,7 +17,7 @@
 * その他
   * [[JavaScript]] / [[Node]] / [[npm]] / [[Node クックブック]]
   * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
-  * [[インタラクティブ・データビジュアライゼーション]]
+  * [[インタラクティブ・データビジュアライゼーション]] / [[投信]]
   * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
   * [[Ruby]] / [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Rails Model]] / [[Rails Tutorial]] / [[Redmine]]
   * [[MySQL]] / [[PostgreSQL]] / [[Redis]]
