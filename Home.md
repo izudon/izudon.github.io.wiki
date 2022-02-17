@@ -21,7 +21,8 @@
   * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
   * [[Ruby]] / [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Rails Model]] / [[Rails Tutorial]] / [[Redmine]]
   * [[MySQL]] / [[PostgreSQL]] / [[Redis]]
-  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]]
+  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Ubuntu 22.04 LTS]]
+  * [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]]
 
 ----
 
