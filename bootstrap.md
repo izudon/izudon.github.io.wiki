@@ -1,4 +1,4 @@
-# Getting started
+# [Getting started](https://getbootstrap.jp/docs/5.0/getting-started/)
 
 ## Introduction
 
