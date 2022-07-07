@@ -6,6 +6,8 @@
 1. 未アップグレードのパッケージを全て最新版にアップグレードする。
    * `$ sudo apt update`
    * `$ sudo apt upgrade`
+2. 再起動する
+   * パッケージのアップグレード後再起動しないと怒られる。
 2. その後、OS のアップグレードコマンドを２回叩く。
    * `$ sudo do-release-upgrade`
    * `$ sudo do-release-upgrade -d`
