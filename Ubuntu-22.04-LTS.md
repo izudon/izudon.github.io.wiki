@@ -13,7 +13,7 @@ Ubuntu Server AMD64 を選択 - [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://rel
   * Minimal は 人がログインしないクラウドなどの用途向けの OS とのこと。
 * ネットワーク
   * ホストオンリーアダプタ（enp0s8）を手動（Manual）で固定に設定。  
-    （インストール後にやるやり方がすこぶる難しくやり直した）
+    （インストール後にやろうとして難しくて諦めた以前の経験から）
      * Subnet: 192.168.56.0/24
      * Address: 192.168.56.xxx
      * Gateway: （空欄）
