@@ -1,3 +1,5 @@
+# 2022-07-07
+
 ## 2) ISO イメージよりインストール
 
 Ubuntu Server AMD64 を選択 - [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://releases.ubuntu.com/22.04/)
