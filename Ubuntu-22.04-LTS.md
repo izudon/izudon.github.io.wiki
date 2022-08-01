@@ -40,8 +40,10 @@ Ubuntu Server AMD64 を選択 - [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://rel
   * インストールする
   * SSH Key -- GitHub からインポートする
   * パスワード認証 -- させない
+* サードパーティ製ドライバの検索
+  * 終了を待たず ``[Continue]``
 * 追加のパッケージ
-  * 一切選択せず
+  * 何も選択せず
 
 
 ## 1) 仮想マシンの作成
