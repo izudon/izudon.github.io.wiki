@@ -6,6 +6,8 @@ Ubuntu Server AMD64 を選択 - [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://rel
 
 * 言語
   * Japanese がない - English を選択
+* インストーラのアップデート
+  * アップデートする を選択
 * キーボード
   * Japanese を選択
 * Minimal の選択別
