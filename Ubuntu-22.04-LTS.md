@@ -1,5 +1,11 @@
 # 2022-08-01 (2)
 
+## パッケージのインストール
+
+```shell
+$ sudo apt install jupyter-notebook
+```
+
 ## パッケージ自動更新の設定
 
 ```shell
