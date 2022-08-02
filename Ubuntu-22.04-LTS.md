@@ -1,12 +1,12 @@
-# 2022-08-01 (2)
-
-## パッケージのインストール
+# パッケージ
 
 ```shell
 $ sudo apt install jupyter-notebook r-base r-cran-irkernel
 ```
 
-## パッケージ自動更新の設定
+# 2022-08-01
+
+## 4) パッケージ自動更新の設定
 
 ```shell
 $ sudo crontab -e
@@ -18,8 +18,6 @@ $ sudo crontab -e
 05 3,15    * * * /usr/bin/apt update
 15 3,15    * * * /usr/bin/apt upgrade -y
 ```
-
-# 2022-08-01 (1)
 
 ## 3) 日本／日本語環境にする
 
