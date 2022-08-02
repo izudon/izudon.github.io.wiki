@@ -3,7 +3,7 @@
 ## パッケージのインストール
 
 ```shell
-$ sudo apt install jupyter-notebook
+$ sudo apt install jupyter-notebook r-base r-cran-irkernel
 ```
 
 ## パッケージ自動更新の設定
