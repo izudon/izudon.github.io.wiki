@@ -24,7 +24,9 @@
   * [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]]
   * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Ubuntu 22.04 LTS]]
 
-----
+```markdown
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/xxxxxxxxxxx/mqdefault.jpg)](https://youtu.be/xxxxxxxxxxx)
+```
 
 * [JR西](https://www.google.co.jp/search?tbm=nws&q=JR%E8%A5%BF)
   [報](https://www.westjr.co.jp/press/)
