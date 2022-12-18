@@ -265,3 +265,8 @@ Rails の場合
   * ``add_foreign_key`` 外部キー制約を作成する
   * ``remove_foreign_key`` 外部キー制約を削除する
 
+## ``rails db:`` コマンド
+
+* ``rails db:migrate``
+* ``rails db:migrate:status``
+* ``rails db:rollback``
