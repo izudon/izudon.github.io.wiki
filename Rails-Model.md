@@ -243,4 +243,25 @@ Rails の場合
   * [Railsの外部キー制約とreference型について - Qiita](https://qiita.com/ryouzi/items/2682e7e8a86fd2b1ae47)
   * [[Rails]referencesを使用した外部キー設定で沼った - Qiita](https://qiita.com/Jwataru/items/7b840be38d4279224245)
 
+----
+
+# refs
+
+* テーブルの追加・変更・削除
+  * ``create_table`` テーブルを作成する
+  * ``drop_table`` テーブルを削除する
+  * ``rename_table`` テーブル名を変更する
+* カラムの追加・変更・削除
+  * ``add_column`` カラムを追加する
+  * ``remove_column`` カラムを削除する
+  * ``remove_columns`` 複数のカラムを削除する
+  * ``rename_column`` カラムの名前を変更する
+  * ``change_column`` カラムの情報を変更する
+* インデックスや外部キーの追加・削除
+  * ``add_index`` インデックスを追加する
+  * ``remove_index`` インデックスを削除する
+  * ``add_reference`` 外部キーを作成する
+  * ``remove_reference`` 外部キーを削除する
+  * ``add_foreign_key`` 外部キー制約を作成する
+  * ``remove_foreign_key`` 外部キー制約を削除する
 
