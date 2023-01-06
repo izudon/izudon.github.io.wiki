@@ -1,3 +1,22 @@
+# pikawaka.com
+
+1. 基本
+1. マイグレ
+   * [【Rails】 マイグレーションファイルを徹底解説！ | Pikawaka](https://pikawaka.com//migration)
+1. Ｒ
+   * [【Rails】 モデルのスコープ機能(scope)の使い方を１から理解する | Pikawaka](https://pikawaka.com//scope?utm_source=pocket_saves)
+   * [【Rails】 JSON形式のデータを返却する方法とは？ | Pikawaka](https://pikawaka.com//json)
+   * [【Rails】 N+1問題とは？原因と対処法を徹底解説！ | Pikawaka](https://pikawaka.com//n1)
+   * [【Rails】 N+1問題をincludesメソッドで解決しよう！ | Pikawaka](https://pikawaka.com//includes)
+   * [【Rails】 豊富なサンプルコードでselectメソッドを理解する！ | Pikawaka](https://pikawaka.com//select)
+   * [【Rails】 whereメソッドを使って欲しいデータの取得をしよう！ | Pikawaka](https://pikawaka.com//where)
+1. ＣＵＤ
+1. アソシエ
+1. ヴァリデ
+   * [【Rails】 Railsのバリデーションの使い方をマスターしよう！ | Pikawaka](https://pikawaka.com//validation)
+1. コールバック
+
+
 # Rails の DBマイグレーション
 
 マイグレーションとは・・・
