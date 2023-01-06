@@ -1,6 +1,7 @@
 # pikawaka.com
 
 1. 基本
+   * [【Rails】 Pryを使ってデバッグをしてみよう！ | Pikawaka](https://pikawaka.com/rails/pry)
 1. マイグレ
    * [【Rails】 マイグレーションファイルを徹底解説！ | Pikawaka](https://pikawaka.com//migration)
 1. Ｒ
