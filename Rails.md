@@ -1,3 +1,6 @@
+* [[Rails Model]]
+* [[Rails Tutorial]]
+
 # pikawaka.com
 
 1. 基本
