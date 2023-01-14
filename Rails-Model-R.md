@@ -28,11 +28,6 @@
     （なのでこの結果を ``select_all`` や ``find_by_sql`` などに渡す）。
   * Rails 5.2 以降は ``Model.sanitize_sql_array()`` などとして利用可。
 
-【参考】
-
-* [RailsでSQLインジェクションの対策：whereやsanitize_sqlメソッド – 株式会社ルーター](https://rooter.jp/programming/ruby/rails_use_where_or_sanitize_sql_methods_to_avoid_sql_injection/)
-* [select_allで複雑なSELECT文を生SQLで取得 - Qiita](https://qiita.com/chocoken517/items/e46ab41a053afdf763cc)
-
 
 ## ``ActiveRecord::Relation``
 
