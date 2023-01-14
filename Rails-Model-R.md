@@ -29,16 +29,22 @@
   * Rails 5.2 以降は ``Model.sanitize_sql_array()`` などとして利用可。
 
 
-## ``ActiveRecord::Relation``
+## クラス
 
-### 遅延実行
+### ``ActiveRecord::Result``
+
+* [ActiveRecord::Result](https://api.rubyonrails.org/classes/ActiveRecord/Result.html)
+
+### ``ActiveRecord::Relation``
+
+#### 遅延実行
 
 * ``.select`` ``.where`` ``.group`` などで作成される参照系 SQL は、  
   ``ActiveRecord::Relation`` オブジェクトとしてまずはビルドされ、  
   結果が必要になったタイミング（ビューの中等）で発行されて値や配列になる。
-* ``.load`` とすればそのタイミングで発行される。
+* ``.load`` とすればそのタイミング（その場所）で発行される。
 
-### インスタンス変数
+#### インスタンス変数
 
 内部状態を管理するために以下のインスタンス変数を用いている。
 
