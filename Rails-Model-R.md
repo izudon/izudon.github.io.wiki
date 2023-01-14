@@ -1,5 +1,33 @@
 # あ
 
+## 生ＳＱＬ
+
+### ３つの方法
+
+Rails で 生ＳＱＬを発行する方法は３つある。
+
+1. ``.execute`` クエリの実行：UPDATE文などを実行そる目的であり結果取得には馴染まない。
+   * ``ActiveRecord::Base.connection.execute()``
+1. ``.select_all`` SELECT文の結果取得
+   * ``ActiveRecord::Base.connection.select_all()``
+1. ``.find_by_sql`` Model オブジェクトの結果配列として取得。
+   * ``Model.find_by_sql``
+
+【参考】
+
+* [Railsの生SQL概要：execute, select_all, find_by_sqlの使い方を覚える - Qiita](https://qiita.com/sobameshi0901/items/fd9854a0a5151fdc67f2)
+
+### プレースホルダの利用
+
+* [``sanitize_sql_array``](https://api.rubyonrails.org/v7.0.4/classes/ActiveRecord/Sanitization/ClassMethods.html#method-i-sanitize_sql_array) メソッドやその仲間たちを用いる。
+  * Rails 5.2 以降は ``Model.sanitize_sql_array()`` などとして利用可。
+
+【参考】
+
+* [RailsでSQLインジェクションの対策：whereやsanitize_sqlメソッド – 株式会社ルーター](https://rooter.jp/programming/ruby/rails_use_where_or_sanitize_sql_methods_to_avoid_sql_injection/)
+* [select_allで複雑なSELECT文を生SQLで取得 - Qiita](https://qiita.com/chocoken517/items/e46ab41a053afdf763cc)
+
+
 ## ``ActiveRecord::Relation``
 
 ### 遅延実行
@@ -7,6 +35,7 @@
 * ``.select`` ``.where`` ``.group`` などで作成される参照系 SQL は、  
   ``ActiveRecord::Relation`` オブジェクトとしてまずはビルドされ、  
   結果が必要になったタイミング（ビューの中等）で発行されて値や配列になる。
+* ``.load`` とすればそのタイミングで発行される。
 
 ### インスタンス変数
 
