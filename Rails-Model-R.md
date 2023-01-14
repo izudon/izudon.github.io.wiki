@@ -2,24 +2,30 @@
 
 ## 生ＳＱＬ
 
-### ３つの方法
+方法は３つある。
 
-Rails で 生ＳＱＬを発行する方法は３つある。
-
-1. ``.execute`` クエリの実行：UPDATE文などを実行そる目的であり結果取得には馴染まない。
+1. ``.execute`` クエリの実行
+   * UPDATE文などの実行目的。結果取得には馴染まない。
    * ``ActiveRecord::Base.connection.execute()``
 1. ``.select_all`` SELECT文の結果取得
    * ``ActiveRecord::Base.connection.select_all()``
+   * [``ActiveRecord::Result``](https://api.rubyonrails.org/classes/ActiveRecord/Result.html) クラスで返ってくる。
 1. ``.find_by_sql`` Model オブジェクトの結果配列として取得。
    * ``Model.find_by_sql``
+　　* 背後では上述の ``select_all`` を呼んでいる。
 
-【参考】
-
-* [Railsの生SQL概要：execute, select_all, find_by_sqlの使い方を覚える - Qiita](https://qiita.com/sobameshi0901/items/fd9854a0a5151fdc67f2)
+【参考】[Railsの生SQL概要：execute, select_all, find_by_sqlの使い方を覚える - Qiita](https://qiita.com/sobameshi0901/items/fd9854a0a5151fdc67f2)
 
 ### プレースホルダの利用
 
 * [``sanitize_sql_array``](https://api.rubyonrails.org/v7.0.4/classes/ActiveRecord/Sanitization/ClassMethods.html#method-i-sanitize_sql_array) メソッドやその仲間たちを用いる。
+  * [``ActiveRecord::Sanitization``](https://api.rubyonrails.org/classes/ActiveRecord/Sanitization.html)
+    クラスのクラスメソッドだが、  
+    [``ActiveRecord::Base``](https://api.rubyonrails.org/classes/ActiveRecord/Base.html)
+    クラスにインクルードされているので、  
+    ``ActiveRecord::Base.sanitize_sql_array()`` として用いることができる。
+  * プレースホルダに値がインされた **SQL文（文字列）が返る**（もよう）。  
+    （なのでこの結果を ``select_all`` や ``find_by_sql`` などに渡す）。
   * Rails 5.2 以降は ``Model.sanitize_sql_array()`` などとして利用可。
 
 【参考】
