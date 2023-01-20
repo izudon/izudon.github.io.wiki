@@ -16,3 +16,10 @@
   * [MySQL8.0 入門 ～インストール編 for Linux～](https://www.mysql.com/jp/why-mysql/presentations/mysql-80-for-beginners-install-linux-doc-jp)
 * 2019.07
   * 〇 [MySQL 8.0 入門（レプリケーション編）](https://www.mysql.com/jp/why-mysql/presentations/mysql-80-for-beginners-replication-doc-jp)
+
+
+## ブログ等
+
+* [MySQL入門 レプリケーション編 - Qiita](https://qiita.com/Tocyuki/items/c224cef57493f536a941)
+  * 上記資料の丸写しだと思われるもののウェブで読めて幸せ。
+
