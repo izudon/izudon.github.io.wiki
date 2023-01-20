@@ -25,6 +25,25 @@
 * [MySQL入門 レプリケーション編 - Qiita](https://qiita.com/Tocyuki/items/c224cef57493f536a941)
   * 上記資料の丸写しだと思われるもののウェブで読めて幸せ。
 
+### ``caching_sha2_password``
+
+* これでわかる人いたら神。
+  *  > MySQL 8.0 から、データベースユーザーのデフォルト認証方式が ``caching_sha2_password`` に変更されています  
+     > 本資料では、レプリケーションの設定方法に焦点を当てるために、便宜上MySQL 5.7までの認証方式を 使用している前提で解説しています
+     > 
+     > * ``default_authentication_plugin = mysql_native_password`` を設定している状態を想定
+* 翻訳
+  * MySQL のユーザ認証は認証方式ごとに「プラグイン」がありそれを使用している。
+  * デフォルトでどのプラグイン＝認証方式を使用するのかを設定する設定項目が、  
+    ``default_authentication_plugin`` である。
+  * MySQL 5.7 までのデフォルト値は ``mysql_native_password`` すなわち、  
+    「生のパスワード認証」だった。
+  * MySQL 8.0 からは ``caching_sha2_password`` すなわち、  
+    「SHA2 ハッシュ値をキャッシュする方式（と思われる）」に変わった。
+  * 資料では旧方式を前提に解説している。  
+    （［ツッコミ］おいおい前提にすな新方式を前提にしろ ）
+* [MySQL8.0で新たに追加されているレプリケーション接続オプション – スマートスタイル技術ブログ](https://blog.s-style.co.jp/2020/03/5861/)
+
 ### 準同期メイン
 
 * [第34回：MySQLレプリケーション方式（非同期・準同期）の仕組みと設定方法 - 株式会社システムエグゼ](https://www.system-exe.co.jp/dbexpert34/)
