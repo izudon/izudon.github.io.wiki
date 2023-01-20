@@ -20,6 +20,8 @@
 
 ## ブログ等
 
+* [【MySQL】リードレプリカのDB環境構築体験](https://zenn.dev/rsk_for_dev/articles/3c30597bd040ce)
+  * 実録！って感じの。``log-bin`` も ``gtid-mode=on`` を書かなくてもいいの？って感じで。
 * [MySQL入門 レプリケーション編 - Qiita](https://qiita.com/Tocyuki/items/c224cef57493f536a941)
   * 上記資料の丸写しだと思われるもののウェブで読めて幸せ。
 
