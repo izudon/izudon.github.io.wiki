@@ -43,6 +43,20 @@
   * 資料では旧方式を前提に解説している。  
     （［ツッコミ］おいおい前提にすな新方式を前提にしろ ）
 * [MySQL8.0で新たに追加されているレプリケーション接続オプション – スマートスタイル技術ブログ](https://blog.s-style.co.jp/2020/03/5861/)
+  * 対応策としては次の２つになると。
+    1. レプリケーション用ユーザーの認証プラグインを ``mysql_native_password`` にする。
+    1. レプリケーション用ユーザーの認証プラグインを ``caching_sha2_password`` のままとし、  
+       「安全な接続」または「RSAベースのパスワード交換」で接続する。
+
+#### 認証プラグインを変更する
+
+```
+ALTER USER user IDENTIFIED WITH auth_plugin BY 'password'
+```
+この ``auth_plugin`` に ``mysql_native_password`` を指定する。  
+（ ``CREATE USER`` 時にも同様に指定できる ）
+
+* [MySQL | 認証プラグインを指定してユーザーを作成する](https://www.javadrive.jp/mysql/user/index9.html#section3)
 
 ### 準同期メイン
 
