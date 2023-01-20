@@ -25,3 +25,13 @@
 * [MySQL入門 レプリケーション編 - Qiita](https://qiita.com/Tocyuki/items/c224cef57493f536a941)
   * 上記資料の丸写しだと思われるもののウェブで読めて幸せ。
 
+### 準同期メイン
+
+* [第34回：MySQLレプリケーション方式（非同期・準同期）の仕組みと設定方法 - 株式会社システムエグゼ](https://www.system-exe.co.jp/dbexpert34/)
+* [第66回　MySQL準同期レプリケーションについて | gihyo.jp](https://gihyo.jp/dev/serial/01/mysql-road-construction-news/0066)
+
+### GTID メイン（記事が古い）
+
+* 2012.04.22 [MySQL 5.6.5の新機能GTIDを試してみる | b.l0g.jp](https://b.l0g.jp/mysql/mysql565-gtid/)
+* 2014.12.15 [漢(オトコ)のコンピュータ道: MySQLレプリケーションの運用が劇的変化！！GTIDについて仕組みから理解する](http://nippondanji.blogspot.com/2014/12/mysqlgtid.html)
+
