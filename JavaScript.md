@@ -4,6 +4,7 @@
 
 * [JavaScript Primer - 迷わないための入門書 #jsprimer](https://jsprimer.net/)
 * [現代の JavaScript チュートリアル](https://ja.javascript.info/?utm_source=pocket_saves)
+* [はてな教科書 JavaScript 編 · GitBook](https://hatena.github.io/Hatena-Textbook-JavaScript/)
 
 
 # import 文
