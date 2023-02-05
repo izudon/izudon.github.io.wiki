@@ -15,6 +15,11 @@
 * [Pumaをsystemdで起動するメモ - Qiita](https://qiita.com/shouta-dev/items/2310220822caeeac4760)
 * [systemd のユニットファイルの作り方 | 晴耕雨読](https://tex2e.github.io/blog/linux/create-my-systemd-service)
 
+その他
+
+* [systemd - .socket 編 - インゲージ開発者ブログ](https://blog.ingage.jp/entry/2020/12/03/080000?utm_source=pocket_saves)
+* [【systemd】StandardOutput=fileはログをファイルに出力できるけど追記されない | 純規の暇人趣味ブログ](https://jyn.jp/systemd-log-to-file/?utm_source=pocket_saves)
+
 
 # ``.service`` ファイルの書き方
 
