@@ -20,7 +20,7 @@
   * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
   * [[インタラクティブ・データビジュアライゼーション]] / [[投信]]
   * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
-  * [[Ruby]] / [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Rails Tutorial]] / [[Redmine]] / [[systemd]]
+  * [[Ruby]] / [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[systemd]]
   * [[MySQL]] / [[PostgreSQL]] / [[Redis]]
   * [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]] / [[Let's Encrypt]]
   * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Ubuntu 22.04 LTS]]
