@@ -2,7 +2,7 @@
 
 1. [Let's Encrypt](https://letsencrypt.org/ja/) は **ACME というプロトコル**で、  
    自動更新の SSL 証明書を発行する無料サービスである。
-1. [Cetbot](https://certbot.eff.org) は **ACME クライアント** であり、  
+1. [Certbot](https://certbot.eff.org) は **ACME クライアント** であり、  
    Linux のディストリビューションにもパッケージとして含まれている。
 1. 従って、ディストリビューションのパッケージから Certbot をインストールし、  
    **証明書署名要求（CSR）** を作成して Certbot のコマンドを叩けば、  
