@@ -4,6 +4,40 @@
 1. バイナリログは必須（更新系ログがここに保存されてレプリカに転送されるため）
 1. レプリケーション用ユーザの認証方式に用心（パスワード使用の簡易式はデフォルトではない）
 
+ソース側
+```
+##### Getting Binary Logs 2023.01.26
+server-id               = 1
+log_bin                 = /var/log/mysql/mysql-bin.log
+binlog_expire_logs_seconds      = 2592000
+max_binlog_size   = 100M
+# binlog_do_db          = include_database_name
+# binlog_ignore_db      = include_database_name
+
+##### GTID mode 2023.01.26
+gtid-mode=on
+enforce-gtid-consistency=on
+log-slave-updates
+```
+
+レプリカ側
+```
+##### Getting Binary Logs 2023.01.26
+server-id               = 2
+log_bin                 = /var/log/mysql/mysql-bin.log
+binlog_expire_logs_seconds      = 2592000
+max_binlog_size   = 100M
+# binlog_do_db          = include_database_name
+# binlog_ignore_db      = include_database_name
+
+##### This is Replica 2023.01.26
+read_only
+
+##### GTID mode 2023.01.26
+gtid-mode=on
+enforce-gtid-consistency=on
+log-slave-updates
+```
 
 # 資料
 
