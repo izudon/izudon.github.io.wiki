@@ -27,6 +27,10 @@
 
 * ``Description``
   * そのサービスの（説明が気というよりも）名称。
+* ``User``
+  * そのサービスの起動ユーザ。
+  * Ubuntu なら ``www-data``、CentOS なら ``apache`` が良いのではないか。  
+    （``root`` は強すぎる懸念あり－＞ウェブサーバの権限が良いのではないかと）。
 * ``After``
   * ``=network.target`` としているものが多いためそれで良いと思われる。
   * 詳しくは [これを読もう](https://happy-nap.hatenablog.com/entry/2022/05/17/001357#3-networktarget-重要) 。
