@@ -10,9 +10,10 @@
 
 ### 良いサンプル
 
-* [Rails5のpumaをsystemdで起動するメモ - Qiita](https://qiita.com/AQeNku/items/81ddae388d8615125a24?utm_source=pocket_saves)
-* [Pumaをsystemdで起動するメモ - Qiita](https://qiita.com/shouta-dev/items/2310220822caeeac4760?utm_source=pocket_saves)
-* [systemd のユニットファイルの作り方 | 晴耕雨読](https://tex2e.github.io/blog/linux/create-my-systemd-service?utm_source=pocket_saves)
+* [Manage Puma with systemd and rbenv](https://gist.github.com/arteezy/5d53d99f6ee617fae1f0db0576fdd418) Thx a lot!
+* [Rails5のpumaをsystemdで起動するメモ - Qiita](https://qiita.com/AQeNku/items/81ddae388d8615125a24)
+* [Pumaをsystemdで起動するメモ - Qiita](https://qiita.com/shouta-dev/items/2310220822caeeac4760)
+* [systemd のユニットファイルの作り方 | 晴耕雨読](https://tex2e.github.io/blog/linux/create-my-systemd-service)
 
 
 # ``.service`` ファイルの書き方
