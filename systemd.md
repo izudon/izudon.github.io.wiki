@@ -28,7 +28,7 @@
 * ``Description``
   * そのサービスの（説明が気というよりも）名称。
 * ``After``
-  * ``=network.target`` としているものが多いためそれで良いと思われる。
+  * ``network.target`` としているものが多いためそれで良いと思われる。
   * 詳しくは [これを読もう](https://happy-nap.hatenablog.com/entry/2022/05/17/001357#3-networktarget-重要) 。
 
 ## ``[Service]`` セクション
@@ -75,4 +75,4 @@
 ## ``[Install]`` セクション
 
 * ``WantedBy``
-
+  * ``multi-user.target`` としているものが多いためそれで良いのではないか。
