@@ -27,16 +27,31 @@
 
 * ``Description``
 * ``After``
-
+  * ``=network.target`` としているものが多いためそれで良いと思われる。
+  * 詳しくは [これを読もう](https://happy-nap.hatenablog.com/entry/2022/05/17/001357#3-networktarget-重要) 。
 
 ## ``[Service]`` セクション
 
 * ``Type``
+  * ``=simple`` としているものが多いためそれで良いと思われる。
 * ``WorkingDirectory``
+  * プロセスのワーキングディレクトリを **フルパス** で書く。
 * ``Environment``
+  * 起動時の環境変数を指定できる、
+    * ``Environment="RAILS_ENV=production"``
+    * ``Environment="PORT=3000"``
+  * 但し ``rails`` コマンドはコマンドラインオプションで、  
+    ポートも（バインドアドレスも）起動モードも指定できるので、  
+    環境変数でなくコマンドラインオプションを使う選択もアリだ。
 * ``ExecStart``
+  * デーモンの起動コマンドを **フルパス** で書く。
+  * ``WorkingDirectory`` をしていてもフルパスでないとコケる時がある。
 * ``ExecStop``
+  * 設定しなければ単に ``ExecStart`` した時のプロセスが　``kill`` されるのみ。  
+    （プロセス番号は起動時にファイルシステム上にちゃんと記録されている）。
 * ``ExecReload``
+  * ``systemctl`` の ``reload``（プロセスを終了させないまま設定ファイルを再読込して  
+    起動し直す）に対応できる場合はその時のコマンドを **フルパス** で書く。
 * ``TimeoutSec``
 * ``Restart``
 
