@@ -73,6 +73,15 @@ $ sudo vi /etc/postfix/main.cf
 
 ## 4. 以上で普通に ``sendmail`` でメール送信できるようになる
 
+```shell
+$ sendmail someone@some.domain
+Subject: somesubject
+
+Hello.
+$
+```
+
+
 ## 資料
 
 [![](https://img.youtube.com/vi/uNss377DK88/mqdefault.jpg)](https://youtu.be/uNss377DK88)
