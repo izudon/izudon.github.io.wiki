@@ -15,6 +15,15 @@ Gmail を通じて（SMTP）メール送信できるように設定する方法�
 > * [email - Cannot send mail from command line, sasl authentication error - Ask Ubuntu](https://askubuntu.com/questions/1132353/cannot-send-mail-from-command-line-sasl-authentication-error)
 > * [Less secure app access](https://myaccount.google.com/lesssecureapps)
 > * [Less secure apps & your Google Account - Google Account Help](https://support.google.com/accounts/answer/6010255?hl=en&visit_id=638112827493428446-1825292928&p=less-secure-apps&rd=1)
+> 
+> ```
+> Feb  6 21:09:24 os3-373-19946 postfix/smtp[67248]: 4EC406642C: SASL authenticati
+> on failed; server smtp.gmail.com[64.233.189.109] said: 534-5.7.9 Application-spe
+> cific password required. Learn more at?534 5.7.9  https://support.google.com/mai
+> l/?p=InvalidSecondFactor cj23-20020a056a00299700b0058ba2ebee1bsm6927934pfb.213 -
+>  gsmtp
+> ```
+
 
 ## 1. ``Postfix`` をインストールする
 
