@@ -68,7 +68,7 @@ $ sudo vi /etc/postfix/main.cf
      OSプリインストールのおそらくルート証明書の束。
 1. Postfix 再起動  
    ```shell
-   $ sudo systemctl postfix
+   $ sudo systemctl restart postfix
    ```
 
 ## 4. 以上で普通に ``sendmail`` でメール送信できるようになる
