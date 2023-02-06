@@ -57,6 +57,7 @@ $ sudo vi /etc/postfix/main.cf
    ``relayhost = [smtp.gmail.com]:587`` のように追記。
 1. ファイル末尾に SASL 利用の設定を追記。  
    ```
+   # Enable SASL password
    smtp_sasl_auth_enable = yes
    smtp_sasl_security_options = noanonymous
    smtp_sasl_password_maps = hash:/etc/postfix/sasl/sasl_passwd
