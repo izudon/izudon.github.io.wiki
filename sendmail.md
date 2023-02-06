@@ -1,6 +1,3 @@
-
-
-
 # Gmail からメール送信できるようにする
 
 さくら VPN などのインターネット上に位置するサーバに、  
@@ -85,4 +82,6 @@ $
 ## 資料
 
 [![](https://img.youtube.com/vi/uNss377DK88/mqdefault.jpg)](https://youtu.be/uNss377DK88)
+
+[![](https://img.youtube.com/vi/mmnnV-hARj4/mqdefault.jpg)](https://youtu.be/mmnnV-hARj4)
 
