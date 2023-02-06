@@ -7,6 +7,15 @@ Gmail を通じて（SMTP）メール送信できるように設定する方法�
 
 * SASL に対応する必要がある。
 
+## ＊＊＊ 重要 ＊＊＊
+
+> 2022.05.30 より、ユーザ名とパスワードだけで Google アカウントを  
+> 利用しようとするアプリケーションは弾かれるようになった。
+>
+> * [email - Cannot send mail from command line, sasl authentication error - Ask Ubuntu](https://askubuntu.com/questions/1132353/cannot-send-mail-from-command-line-sasl-authentication-error)
+> * [Less secure app access](https://myaccount.google.com/lesssecureapps)
+> * [Less secure apps & your Google Account - Google Account Help](https://support.google.com/accounts/answer/6010255?hl=en&visit_id=638112827493428446-1825292928&p=less-secure-apps&rd=1)
+
 ## 1. ``Postfix`` をインストールする
 
 ```shell
