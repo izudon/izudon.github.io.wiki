@@ -78,6 +78,10 @@ Hello.
 $
 ```
 
+----
+```
+inet_interfaces = loopback-only
+```
 
 ## 資料
 
