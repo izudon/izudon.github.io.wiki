@@ -66,6 +66,10 @@ $ sudo vi /etc/postfix/main.cf
    ```
    * ``/etc/ssl/certs/ca-certificates.crt`` は、  
      OSプリインストールのおそらくルート証明書の束。
+1. Postfix 再起動  
+   ```shell
+   $ sudo systemctl postfix
+   ```
 
 ## 4. 以上で普通に ``sendmail`` でメール送信できるようになる
 
