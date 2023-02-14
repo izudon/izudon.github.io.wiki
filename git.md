@@ -2,6 +2,7 @@
 $ git clone ssh://git@github.com/izudon/izudon.github.io.wiki.git w.git
 $ git clone       git@github.com:izudon/izudon.github.io.wiki.git w.git
 # 双方同じ意味（ざっくりいうと）
+# 自分の GitHub アカウント名 ではなく 常に git@ となる点に注意。
 ```
 
 * ``2022.03.20``
