@@ -1,22 +1,23 @@
-1. 初期化系コマンド
+1. 「初期化系」コマンド
    * ``config`` ``init`` ``clone``
-1. ローカル系コマンド
+1. 「ローカル系」コマンド
    * ``commit`` ``add`` ``rm`` ``mv`` ``status``
    * ``reset`` ``revert`` ``clean``
-1. リモート系コマンド
+1. 「リモート系」コマンド
    * ``pull`` ``fetch`` ``push`` ``remote`` ``bundle``
-1. ブランチ系コマンド
+1. 「ブランチ系」コマンド
    * ``branch`` ``checkout`` ``tag``
    * ``worktree`` ``archive`` ``describe``
    * ``show-branch`` ``merge`` ``mergetool``
    * ``rebase`` ``cherry-pick``
-1. インフォ系コマンド
+1. 「インフォ系」コマンド
    * ``log`` ``diff`` ``show`` ``blame`` ``reflog``
    * ``grep`` ``notes``
-1. パッチの作成と適用
+1. 「パッチ系」コマンド（パッチの作成と適用）
    * ``format-patch`` ``apply`` ``am``
-1. メンテ等
+1. ヘルプ表示
    * ``help``
+1. 「メンテ系」コマンド
    * ``update-index`` ``submodule`` ``subtree`` ``svn``
    * ``gc`` ``fsck`` ``bisect``
 
