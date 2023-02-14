@@ -7,7 +7,7 @@
    * ``reset`` ``revert`` ``clean``
 1. 「リモート系」コマンド
    * ``pull`` ``fetch`` ``push`` ``remote`` ``bundle``
-1. [[「ブランチ系」コマンド|git - branch]]
+1. [[「ブランチ系」コマンド|git x branch]]
    * ``branch`` ``checkout`` ``tag``
    * ``worktree`` ``archive`` ``describe``
    * ``show-branch`` ``merge`` ``mergetool``
