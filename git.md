@@ -23,12 +23,34 @@
    * ``update-index`` ``submodule`` ``subtree`` ``svn``
    * ``gc`` ``fsck`` ``bisect``
 
+
+# 備忘
+
+* 競合（コンフリクト）の解消（``git status`` の出力もあわせて）
+* マージ後のブランチの削除
+* リモートブランチの削除
+* エイリアスの設定
+* 名前とメールアドレスの設定
+* ``git pull --rebase``
+  * ``pull`` は ``merge`` を含むから競合が起こり得る。  
+    （解消方法は別記事参照）
+* ``git log`` のオプション色々。
+
+
+
 # 名前とメールアドレスの設定
 
 ```shell
 $ git config --global user.name  "Hoge Huga"
 $ git config --global user.email "hoge@example.com"
 ```
+
+# エイリアスの設定
+
+```shell
+$ git config --global alias.nffmerge "merge --no-ff"
+```
+
 
 # GitHub を（更新可能で）クローンする
 
@@ -51,12 +73,6 @@ $ git clone       git@github.com:izudon/izudon.github.io.wiki.git w.git
 * [git pull と git pull –rebase の違いって？図を交えて説明します！ – KRAY Inc.](https://kray.jp/blog/git-pull-rebase/)
 * [【git】分かりやすく！mergeは「合流」、rebaseは「付け替え」! - NullNote](http://nullnote.com/web/git/merge_rebase/)
 
-
-# エイリアス機能
-
-```shell
-$ git config --global alias.nffmerge "merge --no-ff"
-```
 
 ----
 
