@@ -1,3 +1,25 @@
+1. 初期化系コマンド
+   * ``config`` ``init`` ``clone``
+1. ローカル系コマンド
+   * ``commit`` ``add`` ``rm`` ``mv`` ``status``
+   * ``reset`` ``revert`` ``clean``
+1. リモート系コマンド
+   * ``pull`` ``fetch`` ``push`` ``remote`` ``bundle``
+1. ブランチ系コマンド
+   * ``branch`` ``checkout`` ``tag``
+   * ``worktree`` ``archive`` ``describe``
+   * ``show-branch`` ``merge`` ``mergetool``
+   * ``rebase`` ``cherry-pick``
+1. インフォ系コマンド
+   * ``log`` ``diff`` ``show`` ``blame`` ``reflog``
+   * ``grep`` ``notes``
+1. パッチの作成と適用
+   * ``format-patch`` ``apply`` ``am``
+1. メンテ等
+   * ``help``
+   * ``update-index`` ``submodule`` ``subtree`` ``svn``
+   * ``gc`` ``fsck`` ``bisect``
+
 ```shell
 $ git clone ssh://git@github.com/izudon/izudon.github.io.wiki.git w.git
 $ git clone       git@github.com:izudon/izudon.github.io.wiki.git w.git
