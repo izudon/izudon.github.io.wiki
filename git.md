@@ -51,6 +51,13 @@ $ git clone       git@github.com:izudon/izudon.github.io.wiki.git w.git
 * [git pull と git pull –rebase の違いって？図を交えて説明します！ – KRAY Inc.](https://kray.jp/blog/git-pull-rebase/)
 * [【git】分かりやすく！mergeは「合流」、rebaseは「付け替え」! - NullNote](http://nullnote.com/web/git/merge_rebase/)
 
+
+# エイリアス機能
+
+```shell
+$ git config --global alias.nffmerge "merge --no-ff"
+```
+
 ----
 
 ```shell
