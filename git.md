@@ -6,9 +6,9 @@ $ git clone       git@github.com:izudon/izudon.github.io.wiki.git w.git
 ```
 
 * ``2022.03.20``
-  [GitHubがgit://を無効にした件 | something tech.](https://blog.web-apps.tech/github-disabled-git-protocol/)
+  [GitHub が git:// を無効にした件 | something tech.](https://blog.web-apps.tech/github-disabled-git-protocol/)
 * ``2021.09.10``
-  [GitHub、Gitプロトコルのセキュリティを向上するためのいくつかの変更を実施 | CodeZine（コードジン）](https://codezine.jp/article/detail/14839)
+  [GitHub Gitプロトコルのセキュリティ向上策（変更）を実施](https://codezine.jp/article/detail/14839)
 * [SSH を使用した GitHub への接続 - GitHub Docs](https://docs.github.com/ja/authentication/connecting-to-github-with-ssh)
 * [Git - 転送プロトコル](https://git-scm.com/book/ja/v2/Git%E3%81%AE%E5%86%85%E5%81%B4-%E8%BB%A2%E9%80%81%E3%83%97%E3%83%AD%E3%83%88%E3%82%B3%E3%83%AB)
 
