@@ -1,3 +1,5 @@
+# コマンド総覧
+
 1. 「初期化系」コマンド
    * ``config`` ``init`` ``clone``
 1. 「ローカル系」コマンド
@@ -20,6 +22,15 @@
 1. 「メンテ系」コマンド
    * ``update-index`` ``submodule`` ``subtree`` ``svn``
    * ``gc`` ``fsck`` ``bisect``
+
+# 名前とメールアドレスの設定
+
+```shell
+$ git config --global user.name  "Hoge Huga"
+$ git config --global user.email "hoge@example.com"
+```
+
+# GitHub を（更新可能で）クローンする
 
 ```shell
 $ git clone ssh://git@github.com/izudon/izudon.github.io.wiki.git w.git
