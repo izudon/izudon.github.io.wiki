@@ -39,20 +39,6 @@
   * これまでのコミットは「再作成」される（IDが全部変わる）。
   * FF（ファスト・フォワード）状態に（必然的に）なる。
 
-
-# 名前とメールアドレスの設定
-
-```shell
-$ git config --global user.name  "Hoge Huga"
-$ git config --global user.email "hoge@example.com"
-```
-
-# エイリアスの設定
-
-```shell
-$ git config --global alias.nffmerge "merge --no-ff"
-```
-
 ----
 
 ```shell
