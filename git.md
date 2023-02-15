@@ -1,6 +1,6 @@
 # コマンド総覧
 
-1. [[「設定・初期化系」コマンド|git x init]]
+1. [[「設定／初期化系」コマンド|git x init]]
    * ``config`` ``init`` ``clone``
 1. [[「ローカル系」コマンド|git x local]]
    * ``commit`` ``add`` ``rm`` ``mv`` ``status``
