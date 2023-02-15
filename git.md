@@ -5,7 +5,7 @@
 1. [[「ローカル系」コマンド|git x local]]
    * ``commit`` ``add`` ``rm`` ``mv`` ``status``
    * ``reset`` ``revert`` ``clean``
-1. [[「リモート・ブランチ系」コマンド|git x branch]]
+1. [[「リモート／ブランチ系」コマンド|git x branch]]
    * ``pull`` ``fetch`` ``push`` ``remote`` ``bundle``
    * ``branch`` ``checkout`` ``tag``
    * ``worktree`` ``archive`` ``describe``
@@ -14,11 +14,9 @@
 1. 「インフォ系」コマンド
    * ``log`` ``diff`` ``show`` ``blame`` ``reflog``
    * ``grep`` ``notes``
-1. 「パッチ系」コマンド（パッチの作成と適用）
+1. 「パッチ／ヘルプ／メンテ系」コマンド
    * ``format-patch`` ``apply`` ``am``
-1. ヘルプ表示
    * ``help``
-1. 「メンテ系」コマンド
    * ``update-index`` ``submodule`` ``subtree`` ``svn``
    * ``gc`` ``fsck`` ``bisect``
 
