@@ -5,9 +5,8 @@
 1. 「ローカル系」コマンド
    * ``commit`` ``add`` ``rm`` ``mv`` ``status``
    * ``reset`` ``revert`` ``clean``
-1. 「リモート系」コマンド
+1. [[「リモート・ブランチ系」コマンド|git x branch]]
    * ``pull`` ``fetch`` ``push`` ``remote`` ``bundle``
-1. [[「ブランチ系」コマンド|git x branch]]
    * ``branch`` ``checkout`` ``tag``
    * ``worktree`` ``archive`` ``describe``
    * ``show-branch`` ``merge`` ``mergetool``
