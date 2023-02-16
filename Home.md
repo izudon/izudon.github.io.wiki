@@ -18,7 +18,7 @@
 * その他
   * [[JavaScript]] / [[Node]] / [[npm]] / [[Node クックブック]] / [[React]] / [[Prettier]]
   * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
-  * [[インタラクティブ・データビジュアライゼーション]] / [[投信]]
+  * [[インタラクティブ・データビジュアライゼーション]] / [[投信]] / [[視力矯正]]
   * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
   * [[Ruby]] / [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[systemd]] / [[git]]
   * [[MySQL]] / [[PostgreSQL]] / [[Redis]]
