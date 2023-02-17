@@ -75,8 +75,10 @@ mysql> CHANGE REPLICATION SOURCE TO
 ## ４．レプリケーション開始コマンド
 
 ```
-mysql> START SLAVE;
+mysql> START REPLICA;
 ```
+* [MySQL :: START REPLICA ステートメント](https://dev.mysql.com/doc/refman/8.0/ja/start-replica.html)
+
 
 ## ５．レプリケーション状況確認
 
@@ -99,13 +101,13 @@ mysql> SHOW SLAVE STATUS\G
 # ソース ＜－＞ レプリカ
 
 * **レプリカ** を **ソース** に
-  1. ``mysql> STOP SLAVE ;``
+  1. ``mysql> STOP REPLICA ;``
   1. ``mysqld.conf`` から ``read_only`` あたりを外して、再起動。
 * **ソース** を **レプリカ** に
   1. ``mysqld.conf`` に ``read_only`` あたりを足して、再起動。
-  1. ``mysql> START SLAVE ;``  
-     （ ``CHANGE MASTER TO`` の設定はなされている前提 ）
-
+  1. ``mysql> START REPLICA ;``  
+     （ ``CHANGE REPLICATION SOURCE TO`` の設定はなされている前提 ）
+* [MySQL :: STOP REPLICA ステートメント](https://dev.mysql.com/doc/refman/8.0/ja/stop-replica.html)
 
 # 資料
 
