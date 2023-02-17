@@ -20,6 +20,14 @@
 * [systemd - .socket 編 - インゲージ開発者ブログ](https://blog.ingage.jp/entry/2020/12/03/080000?utm_source=pocket_saves)
 * [【systemd】StandardOutput=fileはログをファイルに出力できるけど追記されない | 純規の暇人趣味ブログ](https://jyn.jp/systemd-log-to-file/?utm_source=pocket_saves)
 
+## ``rails s`` コマンドのオプション
+
+* ``-d`` デーモンモードで起動
+* ``-e production``
+* ``-p portNo``
+* ``-b bindAddress``
+* ``--log-to-stdout``
+
 
 # ``.service`` ファイルの書き方
 
