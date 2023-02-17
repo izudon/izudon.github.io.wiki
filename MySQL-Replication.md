@@ -61,15 +61,16 @@ log-slave-updates
 
 ### 短い場合
 ```
-mysql> CHANGE MASTER TO
--> MASTER_HOST='192.168.1.2',
--> MASTER_USER='repl',
--> MASTER_PASSWORD='P@ssw0rd',
--> MASTER_AUTO_POSITION=1;
+mysql> CHANGE REPLICATION SOURCE TO
+-> SOURCE_HOST='192.168.1.2',
+-> SOURCE_USER='repl',
+-> SOURCE_PASSWORD='P@ssw0rd',
+-> SOURCE_AUTO_POSITION=1;
 ```
 
-* ポートがデフォルトでない場合は ``MASTER_PORT``
-* GTID 有効にしていない場合は ``MASTER_LOG_FILE`` ``MASTER_LOG_POS`` などが加わる。
+* ポートがデフォルトでない場合は ``SOURCE_PORT``
+* GTID 有効にしていない場合は ``SOURCE_LOG_FILE`` ``SOURCE_LOG_POS`` などが加わる。
+* [MySQL :: CHANGE REPLICATION SOURCE TO ステートメント](https://dev.mysql.com/doc/refman/8.0/ja/change-replication-source-to.html)
 
 ## ４．レプリケーション開始コマンド
 
