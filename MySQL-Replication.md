@@ -34,6 +34,7 @@ max_binlog_size   = 100M
 
 ##### This is Replica 2023.01.26
 read_only
+relay_log_recovery = ON
 
 ##### GTID mode 2023.01.26
 gtid-mode=on
