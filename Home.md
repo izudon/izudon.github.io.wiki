@@ -2,10 +2,11 @@
 * ウェブデザイン
   * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]] / [[シンタックスハイライティング]]
   * [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]]
-* 経営・会社
-  * [[Google]] / [[OKR]] / [[世界標準の経営理論]] / [[森岡毅]] / [[高瀬敦也]] / [[名張]] / [[短歌]]
+* 経営・会社・生活
+  * [[Google]] / [[OKR]] / [[世界標準の経営理論]] / [[森岡毅]] / [[高瀬敦也]] / [[投信]]
   * [[凡人のための地域再生入門]] / [[あいりん改革]] / [[国鉄改革]] / [[ひたちなか海浜鉄道]]
   * [[数学の塾]] / [[積分順序の変更]] / [[統計学]] / [[統計学の教材]] / [[推定量]] / [[検定]] / [[時系列解析]]
+  * [[短歌]] / [[名張]] / [[視力矯正]]
 * [[機械学習]]
   * [[Python]] / [[Pillow]] / [[Matplotlib]] / [[NumPy]]
   * [[scikit-learn と TensorFlow による実践機械学習]]
@@ -18,12 +19,12 @@
 * その他
   * [[JavaScript]] / [[Node]] / [[npm]] / [[Node クックブック]] / [[React]] / [[Prettier]]
   * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
-  * [[インタラクティブ・データビジュアライゼーション]] / [[投信]] / [[視力矯正]]
+  * [[インタラクティブ・データビジュアライゼーション]]
   * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
   * [[Ruby]] / [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[systemd]] / [[git]]
   * [[MySQL]] / [[PostgreSQL]] / [[Redis]]
   * [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]] / [[Let's Encrypt]] / [[sendmail]]
-  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Ubuntu 22.04 LTS]]
+  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[Ubuntu 22.04 LTS]] / [[apt]] / [[運用設計]]
 
 ```markdown
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/xxxxxxxxxxx/mqdefault.jpg)](https://youtu.be/xxxxxxxxxxx)
