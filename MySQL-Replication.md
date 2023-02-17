@@ -4,7 +4,9 @@
 1. バイナリログは必須（更新系ログがここに保存されてレプリカに転送されるため）
 1. レプリケーション用ユーザの認証方式に用心（パスワード使用の簡易式はデフォルトではない）
 
-ソース側
+## １．``/etc/mysql/mysql.conf.d/mysqld.conf``
+
+### ソース側
 ```
 ##### Getting Binary Logs 2023.01.26
 server-id               = 1
@@ -20,7 +22,7 @@ enforce-gtid-consistency=on
 log-slave-updates
 ```
 
-レプリカ側
+### レプリカ側
 ```
 ##### Getting Binary Logs 2023.01.26
 server-id               = 2
@@ -38,6 +40,57 @@ gtid-mode=on
 enforce-gtid-consistency=on
 log-slave-updates
 ```
+* そして再起動 ``ststemctl restart mysql``
+
+
+## ２．レプリケーション用のユーザの作成
+
+* 認証方式を簡易なパスワード方式とする。  
+  （代わりに内部ネットワーク側からしかつなげないようにして安全を担保）
+
+```
+mysql> CREATE USER 'repl'@'192.168.1.0/24' IDENTIFIED WITH auth_plugin BY 'P@ssw0rd' ;
+```
+
+
+## ３．ソース（参照）先の指定
+
+### 短い場合
+```
+mysql> CHANGE MASTER TO
+-> MASTER_HOST='192.168.1.2',
+-> MASTER_USER='repl',
+-> MASTER_PASSWORD='P@ssw0rd',
+-> MASTER_AUTO_POSITION=1;
+```
+
+* ポートがデフォルトでない場合は ``MASTER_PORT``
+* GTID 有効にしていない場合は ``MASTER_LOG_FILE`` ``MASTER_LOG_POS`` などが加わる。
+
+## ４．レプリケーション開始コマンド
+
+```
+mysql> START SLAVE;
+```
+
+## ５．レプリケーション状況確認
+
+```
+mysql> SHOW SLAVE STATUS\G
+*************************** 1. row ***************************
+               Slave_IO_State: Waiting for source to send event
+                  Master_Host: db1
+                  Master_User: repl
+                  Master_Port: 3306
+                Connect_Retry: 60
+              Master_Log_File: binlog.000006
+          Read_Master_Log_Pos: 1444
+               Relay_Log_File: 74ee0d826a91-relay-bin.000002
+                Relay_Log_Pos: 1609
+        Relay_Master_Log_File: binlog.000006
+                :
+ ```
+
 
 # 資料
 
