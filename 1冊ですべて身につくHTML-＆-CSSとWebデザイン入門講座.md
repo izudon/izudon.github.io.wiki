@@ -45,6 +45,24 @@
 
 ## CSS グリッド
 
+```css
+.grid {
+  display: grid;
+  gap: 26px;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 6%;
+  margin-bottom: 50px;
+}
+```
+
+* 親要素に ``display: grid;`` を設定すると、子要素が格子状に並ぶレイアウトとなる。
+* 同時に ``grid-template-columns`` を設定し、行あたりの要素数などを指示する。
+  * ``1fr 1fr 1fr`` で 横に３つ並ぶ。
+  * 単位 ``fr`` では、ウィンドウの幅などにより伸縮する。
+  * 単位 ``px`` などでは、伸縮しない。
+* 同時に ``gap`` を設定し、要素と要素の間隔をダイレクトに指定することができる。
+
+
 ## 絶対位置指定
 
 * 親要素
