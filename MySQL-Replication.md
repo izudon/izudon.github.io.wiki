@@ -45,12 +45,15 @@ log-slave-updates
 
 ## ２．レプリケーション用のユーザの作成
 
-* 認証方式を簡易なパスワード方式とする。  
-  （代わりに内部ネットワーク側からしかつなげないようにして安全を担保）
-
-```
-mysql> CREATE USER 'repl'@'192.168.1.0/24' IDENTIFIED WITH auth_plugin BY 'P@ssw0rd' ;
-```
+1. 認証方式を簡易なパスワード方式とする。  
+   （代わりに内部ネットワーク側からしかつなげないようにして安全を担保）
+   ```
+   mysql> CREATE USER 'repl'@'192.168.1.0/24' IDENTIFIED WITH auth_plugin BY 'P@ssw0rd' ;
+   ```
+1. そして レプリケーション権限 を 付与。
+   ```
+   mysql> GRANT REPLICATION SLAVE ON *.* to 'repl'@'192.168.1.0/24' ;
+   ```
 
 
 ## ３．ソース（参照）先の指定
