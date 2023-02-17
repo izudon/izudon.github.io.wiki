@@ -115,8 +115,10 @@
 
 ## 背景指定
 
-* `background-size: cover` で「幅一杯」、  
-  `background-size: contain` で「高さ一杯」に引き延ばされる（pp.124-125）
+* `background-size: cover` で「（伸ばして）埋める」、  
+  （幅か高さの足りない方向へアスペクト比固定で引き伸ばす）、  
+  `background-size: contain` で「（縮めて）含める」、  
+  （幅か高さのはみ出す方向をアスペクト比固定で要素分に縮小）（pp.124-125）。
 * `background-position: top center` で範囲上部中央位置からになり、  
   `background-position: 30px 80px` で +30+80 位置からになる（pp.126-127）
 * 背景画像に色を重ねられる（乗算、スクリーン、オーバレイなど方式指定できる）  
