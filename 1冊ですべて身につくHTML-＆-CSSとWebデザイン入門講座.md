@@ -96,7 +96,7 @@
 
 * 親要素
   ```css
-  .parent{
+  .parent {
       position: relative;  /* 前フリとして相対位置を指定 */
   }
   ```
