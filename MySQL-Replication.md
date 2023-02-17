@@ -95,6 +95,16 @@ mysql> SHOW SLAVE STATUS\G
                 :
  ```
 
+# ソース ＜－＞ レプリカ
+
+* **レプリカ** を **ソース** に
+  1. ``mysql> STOP SLAVE ;``
+  1. ``mysqld.conf`` から ``read_only`` あたりを外して、再起動。
+* **ソース** を **レプリカ** に
+  1. ``mysqld.conf`` に ``read_only`` あたりを足して、再起動。
+  1. ``mysql> START SLAVE ;``  
+     （ ``CHANGE MASTER TO`` の設定はなされている前提 ）
+
 
 # 資料
 
