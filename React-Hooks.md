@@ -36,6 +36,11 @@
 
 #### 15 useWindowSize
 #### 14 useOnScreen
+
+* 用いるもの
+  * [Intersection Observer API - Web APIs | MDN](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)  
+    ・・・[交差オブザーバー API - Web API | MDN](https://developer.mozilla.org/ja/docs/Web/API/Intersection_Observer_API)
+
 #### 13 useEventListener
 
 * 実際
