@@ -42,6 +42,13 @@
 #### 07 useStateWithHistory
 #### 06 usePrevious
 
+* 予想
+  * 返値 ``[ prevValue, nowValue, setValue ]``
+  * 引数 ``usePreviout( initialValue )``
+* 実際
+  * ``useRef()`` を使って前回値を保存している。  
+    （``useState()`` ではいけなかったのか？）
+
 ### [15 - Custom Hooks #1-5:](https://courses.webdevsimplified.com/view/courses/react-hooks-simplified/1327246-custom-hooks/4121583-15-custom-hooks-1-5-usetoggle-usetimeout-usedebounce-useupdateeffect-usearray)
 
 #### 05 useArray
