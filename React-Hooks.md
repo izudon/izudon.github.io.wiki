@@ -47,7 +47,26 @@
 #### 05 useArray
 #### 04 useUpdateEffect
 #### 03 useDebounce
+
+* [debounce](https://eow.alc.co.jp/search?q=debounce) 跳ね返りを抑えること
+* 予想
+  * 引数 ``useDebounce( timeoutSec, callback )``
+  * 返値 ``[ restOfTime, chatter ]``
+  * ``timeoutSec`` 内に何度 ``chatter`` が呼ばれてもコールバックは呼ばれない。  
+    最後の ``chatter`` から ``timeoutSec`` 秒経過まで全く ``chatter`` がなければ、  
+    初めて ``callback`` が呼ばれる。
+
 #### 02 useTimeout
+
+* 予想
+  * 返値 ``[ count, { resetCount, doStartStop } ]``
+  * 引数 ``useTimeout( initialCount, callback )``
+  * ``resetCount(・・引数なし・・)`` で、カウントは元の値に戻る（10秒タイマなら10に戻る）。  
+    ``resetCount( initialCount )`` で、カウントは引数指定の値 ``initialCount`` に戻る。  
+    カウントの進行停止は変化なし。
+* 実際
+  * 次節 ``useDebounce`` の前フリとなるように仕様された関数だった。
+
 #### 01 useToggle
 
 * 予想
