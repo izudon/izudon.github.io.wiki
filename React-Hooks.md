@@ -62,3 +62,9 @@
 ### [14 - How To Create Custom Hooks](https://courses.webdevsimplified.com/view/courses/react-hooks-simplified/1327246-custom-hooks/4121572-14-how-to-create-custom-hooks)
 
 #### 00 useLocalStorage
+
+* 予想
+  * 引数 ``useLocalStorage( key, defaultValue )``
+  * 返値 ``[ value, setValue ]``  
+    ``setValue`` によりステート変数 value の値も変化するほか、  
+    同時に LocalStorage への保存もおこなわれる。
