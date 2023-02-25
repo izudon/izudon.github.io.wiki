@@ -37,8 +37,36 @@
 ### [16 - Custom Hooks #6-10:](https://courses.webdevsimplified.com/view/courses/react-hooks-simplified/1327246-custom-hooks/4121586-16-custom-hooks-6-10-useprevious-usestatewithhistory-usestorage-useasync-usefetch)
 
 #### 10 useFetch
+
+[![](https://images-na.ssl-images-amazon.com/images/P/4873119383.09._PC__.jpg)](https://www.oreilly.co.jp/books/9784873119380/)
+
+* 予想
+  * 返値 ``[ loading, error, data ]``
+  * 引数 ``useFetch( uri, options, forData )``
+    * ``options`` にはデフォルト値があり、デフォルトと違うものを  
+      あえて指定するプロパティのみオブジェクトで伝える。
+  * 呼んだ時点で ``fetch`` が飛び、非同期なのですぐ返ってくる。  
+    * ``loading`` はしたがってすぐ ``true`` となり、  
+      レスポンスが返り次第それは ``false`` になる。
+    * それとほぼ時を同じくして、``error`` または ``data`` に、  
+      何らかのオブジェクトが入っていることになる。
+* 期待（たぶんこんな ``useFetch()`` が欲しかったのだわと今気付く）
+  * 引数 ``useFetch( uri, options )``
+  * 返値 ``[ loading, error, data, doFetch ]``
+    * ``doFetch()`` の引数 ``doFetch( formData, options )``
+    * ``doFetch`` を呼んではじめて ``fetch`` が飛ぶ。
+* 実際
+  * 上記書籍内で紹介のものに近かった。
+
 #### 09 useAsync
-#### 08 useStorage
+
+* 予想
+  * ・・・
+
+#### 08 useStorage / useSessionStorage / useLocaStorage
+
+* 略
+
 #### 07 useStateWithHistory
 
 * 予想
