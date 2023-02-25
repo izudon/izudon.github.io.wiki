@@ -1,3 +1,9 @@
+# カスタムフックの流儀
+
+* [カスタムフックと本気で向き合ってみた - Qiita](https://qiita.com/cheez921/items/af5878b0c6db376dbaf0)
+* [カスタムフックを作るときにこころがけていること | DevelopersIO](https://dev.classmethod.jp/articles/react-custom-hooks/)
+* [カスタムフックをカジュアルに使ってコードの見通しを良くしよう](https://sbfl.net/blog/2020/08/21/use-react-hooks-easy/)
+
 # [Web Dev Simplified](https://courses.webdevsimplified.com)
 
 ## Custom Hooks
