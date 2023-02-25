@@ -37,6 +37,15 @@
 #### 15 useWindowSize
 #### 14 useOnScreen
 #### 13 useEventListener
+
+* 実際
+  * 任意のエレメント（デフォルトはトップレベルエレメント）に、  
+    コールバックを伴ってイベントリスナを仕掛ける（ ``addEventListener()`` する）。
+  * 何が嬉しいかというとこの時、対となる ``removeEventListener()`` が、  
+    アンマウント時に行われるような予約を、同時にやっておいてくれるという点だ。  
+    ``addEventListener()`` は、``useEffect()`` を用いて、副作用としておこなうが、  
+    戻り値として ``removeEventListener()`` する関数を戻しておくわけだ。
+
 #### 12 useDeepCompareEffect
 #### 11 useScript
 
