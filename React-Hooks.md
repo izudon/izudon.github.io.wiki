@@ -45,7 +45,19 @@
 ### [15 - Custom Hooks #1-5:](https://courses.webdevsimplified.com/view/courses/react-hooks-simplified/1327246-custom-hooks/4121583-15-custom-hooks-1-5-usetoggle-usetimeout-usedebounce-useupdateeffect-usearray)
 
 #### 05 useArray
+
+* 予想
+  * 返値 ``[ array, { setArray, clear, push, pop, shift, unshift, splice } ]``
+  * 引数 ``useArray( initialArrayValue )``
+
 #### 04 useUpdateEffect
+
+* 実際
+  * ``useEffect()`` のプチ進化版。
+  * 引数 ``useUpdateEffect( callback, 依存配列 )``
+  * 第２引数の依存配列の値に変化があればコールバックが呼ばれる。  
+    但し ``useEffect()`` と異なり、初回ロード時にはコールバックされない。
+
 #### 03 useDebounce
 
 * [debounce](https://eow.alc.co.jp/search?q=debounce) 跳ね返りを抑えること
