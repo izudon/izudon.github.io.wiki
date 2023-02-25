@@ -50,6 +50,15 @@
 #### 02 useTimeout
 #### 01 useToggle
 
+* 予想
+  * 戻値 ``[ state, toggleState ]``
+  * 引数 ``useToggle( initialVaue );``
+* 実際
+  * ``toggleState(・・引数なし・・)`` で 真偽逆転。  
+    ``toggleState( true )`` で ``true`` に設定、  
+    ``toggleState( false )`` で ``false`` に設定。  
+    このアイデアは初めて見た。
+
 ### [14 - How To Create Custom Hooks](https://courses.webdevsimplified.com/view/courses/react-hooks-simplified/1327246-custom-hooks/4121572-14-how-to-create-custom-hooks)
 
 #### 00 useLocalStorage
