@@ -18,7 +18,7 @@
   * [[ベクトルタイル]] / [[Overpass QL]]
   * [[例えば新大阪駅付近で１ｍは経緯度何度に相当するか]]
 * その他
-  * [[JavaScript]] / [[Node]] / [[npm]] / [[Node クックブック]] / [[React]] / [[Prettier]]
+  * [[JavaScript]] / [[Node]] / [[npm]] / [[Node クックブック]] / [[React]] / [[Prettier]] / [[CSS3]]
   * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
   * [[インタラクティブ・データビジュアライゼーション]]
   * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
