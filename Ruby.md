@@ -1,3 +1,7 @@
+* [[Ruby JSON]]
+
+# 書籍『はじめての Ruby』
+
 [![初めてのRuby](https://images-na.ssl-images-amazon.com/images/P/4873113679.09._PC__.jpg)](https://amazon.jp/dp/4873113679)
 
 * １章 ようこそ、Rubyのある生活へ
@@ -11,7 +15,7 @@
 * ９章 本書を越えて
 
 
-# １章 ようこそ、Rubyのある生活へ
+## １章 ようこそ、Rubyのある生活へ
 
 * Ruby では、すべてオブジェクト（プリミティブ型はない（Javaのような））
 * クラス
