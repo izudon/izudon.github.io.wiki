@@ -1,4 +1,5 @@
 * [[Rails Model]]
+* [[Rails CORS]]
 * [[Rails Tutorial]]
 
 # pikawaka.com
