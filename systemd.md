@@ -23,7 +23,7 @@ Type=simple
 User=www-data
 Group=www-data
 WorkingDirectory=/var/www/web-app/redmica
-ExecStart=/var/www/web-app/redmica/bin/rails s -p 4001 -b 127.0.0.1 -e production
+ExecStart=/var/www/web-app/redmica/bin/rails s -d -p 4001 -b 127.0.0.1 -e production
 TimeoutStopSec=15
 
 [Install]
