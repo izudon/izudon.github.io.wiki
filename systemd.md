@@ -3,6 +3,33 @@
 
 # Rails アプリを systemd で起動する
 
+## 結論
+
+1. こう書いて ``/etc/systemd/system/multi-user.target.wants/redmica.service``
+   として配置する。
+1. ``sudo systemctl enable redmica`` を実行する。
+
+```
+#
+# Redmica
+# https://www.redmica.jp
+#
+[Unit]
+Description=The future Redmine you can get today
+After=network.target nss-lookup.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/web-app/redmica
+ExecStart=/var/www/web-app/redmica/bin/rails server --daemon -p 4001 -b 127.0.0.1 -e production
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target
+```
+
 ## puma を systemd で起動する
 
 * [puma/systemd.md at master · puma/puma](https://github.com/puma/puma/blob/master/docs/systemd.md)  
@@ -37,6 +64,8 @@
   * そのサービスの（説明書きというよりも）名称。
 * ``After``
   * ``network.target`` としているものが多いためそれで良いと思われる。
+    * ``nss-lookup.target`` これはサーバの名前引きが有効になった後という意味になるぽい。
+    * 複数書き並べるときは ``After=network.target nss-lookup.target`` スペースで切る。
   * 詳しくは [これを読もう](https://happy-nap.hatenablog.com/entry/2022/05/17/001357#3-networktarget-重要) 。
 
 ## ``[Service]`` セクション
