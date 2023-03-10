@@ -5,8 +5,8 @@
 
 ## 結論
 
-1. こう書いて ``/etc/systemd/system/redmica.service``
-   として配置する。
+1. 以下の内容を書く。
+1. ``/etc/systemd/system/redmica.service`` として配置する。
 1. ``sudo systemctl enable redmica`` を実行する。
    * ``/etc/systemd/system/multi-user.target.wants/redmica.service``
      から  
@@ -21,7 +21,7 @@
 #
 [Unit]
 Description=The future Redmine you can get today
-After=network.target nss-lookup.target
+After=network.target
 
 [Service]
 Type=simple
