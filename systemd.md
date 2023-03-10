@@ -23,7 +23,7 @@ Type=simple
 User=www-data
 Group=www-data
 WorkingDirectory=/var/www/web-app/redmica
-ExecStart=/var/www/web-app/redmica/bin/rails server --daemon -p 4001 -b 127.0.0.1 -e production
+ExecStart=/var/www/web-app/redmica/bin/rails s -p 4001 -b 127.0.0.1 -e production
 TimeoutStopSec=15
 
 [Install]
@@ -49,11 +49,11 @@ WantedBy=multi-user.target
 
 ## ``rails s`` コマンドのオプション
 
-* ``-d`` デーモンモードで起動
+* ``-d`` デーモンモードで起動（今回は指定しない）
 * ``-e production``
 * ``-p portNo``
 * ``-b bindAddress``
-* ``--log-to-stdout``
+* ``--log-to-stdout`` ログを標準出力に出す（今回は指定しない）
 
 
 # ``.service`` ファイルの書き方
