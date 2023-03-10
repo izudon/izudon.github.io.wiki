@@ -5,7 +5,7 @@
 
 ## 結論
 
-1. こう書いて ``/etc/systemd/system/multi-user.target.wants/redmica.service``
+1. こう書いて ``/etc/systemd/system/redmica.service``
    として配置する。
 1. ``sudo systemctl enable redmica`` を実行する。
    * ``/etc/systemd/system/multi-user.target.wants/redmica.service``
