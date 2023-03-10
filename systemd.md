@@ -8,6 +8,11 @@
 1. こう書いて ``/etc/systemd/system/multi-user.target.wants/redmica.service``
    として配置する。
 1. ``sudo systemctl enable redmica`` を実行する。
+   * ``/etc/systemd/system/multi-user.target.wants/redmica.service``
+     から  
+     ``/etc/systemd/system/redmica.service`` 
+     にシンボリックリンクが張られ、  
+     起動と同時に立ち上がるようになる。
 
 ```
 #
