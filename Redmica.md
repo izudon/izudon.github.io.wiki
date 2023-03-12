@@ -16,3 +16,20 @@ $ cd redmica-2.2.0
 $ bundle config set --local path vendor/bundle
 $ bundle install
 ```
+
+* ``ruby.h`` が見つからないとしてエラーになったので、  
+  ``$ sudo apt install ruby-dev`` としたのち再実行した。
+* ```
+  Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+  
+  current directory:
+  /home/izui/redmica-2.2.0/vendor/bundle/ruby/3.0.0/gems/racc-1.6.2/ext/racc/cparse
+  /usr/bin/ruby3.0 -I /usr/lib/ruby/vendor_ruby -r
+  ./siteconf20230312-238106-oy35xp.rb extconf.rb
+  mkmf.rb can't find header files for ruby at /usr/lib/ruby/include/ruby.h
+  
+  You might have to install separate package for the ruby development
+  environment, ruby-dev or ruby-devel for example.
+  
+  extconf failed, exit code 1
+  ```
