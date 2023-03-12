@@ -28,12 +28,53 @@ Type=simple
 # User=www-data
 # Group=www-data
 WorkingDirectory=/var/www/web-app/redmica
-ExecStart=/var/www/web-app/redmica/bin/rails s -d -p 4001 -b localhost -e production
+ExecStart=/var/www/web-app/redmica/bin/rails s -p 4001 -b localhost -e production
 TimeoutStopSec=15
 
 [Install]
 WantedBy=multi-user.target
 ```
+
+状況表示欄に ``http://...`` を含む10行程度のもの表示が出れば成功くさい。
+
+```
+$ sudo systemctl status redmica
+● redmica.service - The future Redmine you can get today
+     Loaded: loaded (/etc/systemd/system/redmica.service; enabled; vendor prese>
+     Active: active (running) since Sun 2023-03-12 18:43:44 JST; 6s ago
+   Main PID: 248813 (ruby)
+      Tasks: 6 (limit: 1026)
+     Memory: 152.1M
+        CPU: 5.013s
+     CGroup: /system.slice/redmica.service
+             └─248813 "puma 5.6.5 (tcp://localhost:4001) [redmica-2.2.0]" "" "">
+
+ 3月 12 18:43:46 os3-373-19946 rails[248813]: => Run `bin/rails server --help` >
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: Puma starting in single mode...
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: * Puma version: 5.6.5 (ruby 3.0.2>
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: *  Min threads: 0
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: *  Max threads: 5
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: *  Environment: production
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: *          PID: 248813
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: * Listening on http://127.0.0.1:4>
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: * Listening on http://[::1]:4001
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: Use Ctrl-C to stop
+```
+
+３行程度で止まってしまっていたら失敗している。
+
+```
+ 3月 12 18:43:46 os3-373-19946 rails[248813]: => Run `bin/rails server --help` >
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: Puma starting in single mode...
+ 3月 12 18:43:49 os3-373-19946 rails[248813]: * Puma version: 5.6.5 (ruby 3.0.2>
+```
+
+* 原因はおそらく何らかの原因により「２中に起動して」しまっているからと思われる。  
+* ``./tmp/pids/server.pid`` がすでに存在するのに起動した場合などにこのようになるっぽい。
+* 死んだら自動で再立ち上げするオプションが有効になっていたりなどしたせいか、このような場合でも、  
+  時間によってつながったりつながらなかったりといったことがあって、この原因の究明というか、  
+  成功か失敗かを見極めるために、大変な苦労をした。
+
 
 ## puma を systemd で起動する
 
