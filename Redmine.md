@@ -1,3 +1,5 @@
+* [[Redmica]]
+
 Redmine を扱う上で必要な知識は・・・
 
 1. Linux OS の知識（[[CentOS]], [[Ubuntu|Ubuntu-20.04-LTS]]などのインストールやパッケージマネジメント）
