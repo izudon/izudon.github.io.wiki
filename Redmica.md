@@ -38,6 +38,10 @@ $ bundle install
 
 1. ``config/database.yml`` の編集
    * 編集後、再 ``bundle install`` 。
+   * MySQL のヘッダがないせいで、  
+     ``mysql2`` ``gem`` がインストールエラーとなったため、  
+     ``$ sudo apt install default-libmysqlclient-dev`` としたのち、  
+     ``bundle install`` を再実行した。
 1. データベースの作成
    * ``$ sudo mysql``
      ```
