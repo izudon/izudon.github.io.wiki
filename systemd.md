@@ -25,8 +25,8 @@ After=network.target nss-lookup.target nss-lookup.target
 
 [Service]
 Type=simple
-User=www-data
-Group=www-data
+# User=www-data
+# Group=www-data
 WorkingDirectory=/var/www/web-app/redmica
 ExecStart=/var/www/web-app/redmica/bin/rails s -p 4001 -b localhost -e production
 TimeoutStopSec=15
@@ -116,8 +116,8 @@ $ sudo systemctl status redmica
 
 ## ``rails s`` コマンドのオプション
 
-* ``-d`` デーモンモードで起動（今回は指定しない）
-* ``-e production``
+* ``-d`` デーモンモードで起動する（ターミナルを閉じてしまっても動き続ける）（今回は指定しない）
+* ``-e production`` Rails の起動環境を定義する ``test`` ``development`` ``production``
 * ``-p portNo``
 * ``-b bindAddress``
 * ``--log-to-stdout`` ログを標準出力に出す（今回は指定しない）
