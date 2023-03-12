@@ -25,7 +25,7 @@
   * [[Ruby]] / [[gem]] / [[bundler]] / [[Rake]] / [[Rails]] / [[Redmine]] / [[git]]
   * [[MySQL]] / [[PostgreSQL]] / [[Redis]]
   * [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]] / [[Let's Encrypt]] / [[sendmail]]
-  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[22.04 LTS|Ubuntu 22.04 LTS]] / [[apt]] / [[運用設計]] / [[systemd]]
+  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[22.04 LTS|Ubuntu 22.04 LTS]] / [[apt]] / [[運用設計]] / [[systemd]] / [[ssh]]
 
 ```markdown
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/xxxxxxxxxxx/mqdefault.jpg)](https://youtu.be/xxxxxxxxxxx)
