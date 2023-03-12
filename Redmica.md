@@ -33,3 +33,15 @@ $ bundle install
   
   extconf failed, exit code 1
   ```
+
+３．データベース関係
+
+1. ``config/database.yml`` の編集
+   * 編集後、再 ``bundle install`` 。
+1. データベースの作成
+   * ``$ sudo mysql``
+     ```
+     mysql> create database redmica ;
+     mysql> create user redmica identified by 'X******N' ;
+     mysql> grant all on redmica.* to redmica ;
+     ```
