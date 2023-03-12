@@ -21,12 +21,12 @@
 #
 [Unit]
 Description=The future Redmine you can get today
-After=network.target
+After=network.target nss-lookup.target nss-lookup.target
 
 [Service]
 Type=simple
-# User=www-data
-# Group=www-data
+User=www-data
+Group=www-data
 WorkingDirectory=/var/www/web-app/redmica
 ExecStart=/var/www/web-app/redmica/bin/rails s -p 4001 -b localhost -e production
 TimeoutStopSec=15
