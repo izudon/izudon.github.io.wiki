@@ -64,9 +64,21 @@ $ sudo systemctl status redmica
 ３行程度で止まってしまっていたら失敗している。
 
 ```
- 3月 12 18:43:46 os3-373-19946 rails[248813]: => Run `bin/rails server --help` >
- 3月 12 18:43:49 os3-373-19946 rails[248813]: Puma starting in single mode...
- 3月 12 18:43:49 os3-373-19946 rails[248813]: * Puma version: 5.6.5 (ruby 3.0.2>
+$ sudo systemctl status redmica
+● redmica.service - The future Redmine you can get today
+     Loaded: loaded (/etc/systemd/system/redmica.service; enabled; vendor prese>
+     Active: active (running) since Sun 2023-03-12 18:50:44 JST; 2s ago
+   Main PID: 248857 (ruby)
+      Tasks: 1 (limit: 1026)
+     Memory: 93.1M
+        CPU: 2.435s
+     CGroup: /system.slice/redmica.service
+             └─248857 ruby /var/www/web-app/redmica/bin/rails s -p 4001 -b loca>
+
+ 3月 12 18:50:44 os3-373-19946 systemd[1]: Started The future Redmine you can g>
+ 3月 12 18:50:47 os3-373-19946 rails[248857]: => Booting Puma
+ 3月 12 18:50:47 os3-373-19946 rails[248857]: => Rails 6.1.7 application starti>
+ 3月 12 18:50:47 os3-373-19946 rails[248857]: => Run `bin/rails server --help` >
 ```
 
 * 原因はおそらく何らかの原因により「２中に起動して」しまっているからと思われる。  
