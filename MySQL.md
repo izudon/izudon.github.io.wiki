@@ -22,6 +22,10 @@
   ```
   CREATE USER user IDENTIFIED BY 'auth_string' ;
   ```
+  パスワード方式を明示：
+  ```
+  CREATE USER user IDENTIFIED WITH MYSQL_NATIVE_PASSWORD BY 'auth_string' ;
+  ```
 * [データベースの作成](https://www.dbonline.jp/mysql/database/index1.html)
   ```
   CREATE DATABASE dbname ;
