@@ -75,6 +75,17 @@ Y
 
 ```shell
 $ rails s -p 4001 -b 0.0.0.0
+=> Booting Puma
+=> Rails 7.0.4.3 application starting in development 
+=> Run `bin/rails server --help` for more startup options
+Puma starting in single mode...
+* Puma version: 5.6.5 (ruby 3.0.2-p107) ("Birdie's Version")
+*  Min threads: 5
+*  Max threads: 5
+*  Environment: development
+*          PID: 2358
+* Listening on http://0.0.0.0:4001
+Use Ctrl-C to stop
 ```
 
 * ブラウザで確認すると、静的なページだが表示される。
