@@ -1,0 +1,72 @@
+### １．Rails の取得
+
+* ``bundler`` は別途 ``apt`` 等でインストールしておく。
+
+#### ``Gemfile`` の生成
+
+```shell
+$ bundle init
+```
+
+#### ``Gemfile`` の編集
+
+```shell
+$ vi Gemfile
+```
+* ``gem "rails"`` がコメントアウトされているのを戻す。
+
+#### gem の格納先をローカルに設定
+
+```shell
+$ bundle config set --local path 'vendor/bundle'
+```
+
+#### gem のインストール（第一段階）
+
+```shell
+$ bundle install
+```
+
+* 依存関係にある gem が続々とインストールされてゆく。
+
+```shell
+$ ls vendor/bundle/ruby/3.0.0/bin/
+nokogiri  racc  rackup  rails  rake  thor
+```
+
+* ``rails`` コマンドは確かにインストールされている。
+
+```shell
+$ bundle exec rails --version
+Rails 7.0.4.3
+```
+
+* ``bundle exec`` 経由で叩ける。バージョンを確認できる。
+
+### ２．Rails プロジェクトの作成
+
+```shell
+$ bundle exec rails new --api .
+```
+
+* 上記はAPIモードの Rails プロジェクトを作成するコマンド。
+
+```shell
+$ bundle exec rails new --api .
+       exist  
+      create  README.md
+      create  Rakefile
+      create  .ruby-version
+      create  config.ru
+      create  .gitignore
+      create  .gitattributes
+    conflict  Gemfile
+Overwrite /home/izui/study/renga/server/Gemfile? (enter "h" for help) [Ynaqdhm]
+Y
+       force  Gemfile
+         run  git init from "."
+```
+
+* ``Gemfile`` を上書きするかどうか聞かれるので ``Y`` と答える。
+* ``Gemfile`` が上書きされて、Rails の ``Gemfile`` になる。
+* モデルやコントローラなどの初期ファイルが次々と生成される。
