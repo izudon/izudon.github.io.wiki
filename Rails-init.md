@@ -14,6 +14,10 @@ $ bundle init
 $ vi Gemfile
 ```
 * ``gem "rails"`` がコメントアウトされているのを戻す。
+* [Rails のアップグレード](https://railsguides.jp/upgrading_ruby_on_rails.html) などで
+  過去のバージョンを指定する際は  
+  ``gem "rails", "~> 6.1.7"`` などと書き加える。
+* [railsの全バージョン履歴 | RubyGems.org | コミュニティのGemホスティングサービス](https://rubygems.org/gems/rails/versions?locale=ja) 
 
 #### gem の格納先をローカルに設定
 
