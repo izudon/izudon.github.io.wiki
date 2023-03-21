@@ -89,3 +89,34 @@ Use Ctrl-C to stop
 ```
 
 * ブラウザで確認すると、静的なページだが表示される。
+
+### ３．バージョン管理
+
+#### gems をバージョン管理外にする
+
+```shell
+$ vi .gitignore
+```
+
+* こういった行を追加する。
+  ```
+  # Ignore gems
+  /vendor/bundle/
+  ```
+
+#### リポジトリに追加・確認・コミット
+
+```shell
+$ git add -A .
+$ git status
+$ git commit -m "first commit"
+```
+
+#### リモートリポジトリの追加
+
+```shell
+$ git remote add origin ssh://...
+$ git push --set-upstream origin main
+$ git push
+```
+
