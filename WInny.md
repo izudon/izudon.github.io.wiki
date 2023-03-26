@@ -1,10 +1,21 @@
-# 佐々木俊尚「インターネット事件簿」
+# 活字
+
+## 佐々木俊尚「インターネット事件簿」
 
 * [第16回　Winny開発者の真意が見えない「世紀の裁判」](https://internet.watch.impress.co.jp/static/column/jiken/2004/09/10/)
 * [第14回　捜査書類「サルベージ」に執念を燃やす京都府警 Winny事件の捜査手法とAntinnyの後始末](https://internet.watch.impress.co.jp/static/column/jiken/2004/07/07/)
 * [第12回　Winnyのもうひとつの脅威　個人情報暴露の実態](https://internet.watch.impress.co.jp/static/column/jiken/2004/05/27/)
 * [第3回：京都府警がWinnyに叩きつけた挑戦状 ―「われわれはすべてを解き明かした」](https://internet.watch.impress.co.jp/static/column/jiken/2004/01/07/)
 
+## Wikipedia
+
+* [Winny事件 - Wikipedia](https://ja.wikipedia.org/wiki/Winny%E4%BA%8B%E4%BB%B6)
+* [金子勇 (プログラマー) - Wikipedia](https://ja.wikipedia.org/wiki/%E9%87%91%E5%AD%90%E5%8B%87_%28%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%29)
+* [パソコン遠隔操作事件 - Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E9%81%A0%E9%9A%94%E6%93%8D%E4%BD%9C%E4%BA%8B%E4%BB%B6)
+* [Coinhive事件 - Wikipedia](https://ja.wikipedia.org/wiki/Coinhive%E4%BA%8B%E4%BB%B6)
+
+
+# 映像
 
 ## 本人語る映像等
 [![最高裁判決後会見とインタビュー](https://img.youtube.com/vi/gqwpooB1jaY/mqdefault.jpg)](https://youtu.be/gqwpooB1jaY)
