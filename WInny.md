@@ -1,6 +1,4 @@
-# 活字
-
-## 佐々木俊尚「インターネット事件簿」
+# 佐々木俊尚「インターネット事件簿」
 
 * [第16回　Winny開発者の真意が見えない「世紀の裁判」](https://internet.watch.impress.co.jp/static/column/jiken/2004/09/10/)
 * [第14回　捜査書類「サルベージ」に執念を燃やす京都府警 Winny事件の捜査手法とAntinnyの後始末](https://internet.watch.impress.co.jp/static/column/jiken/2004/07/07/)
@@ -14,8 +12,6 @@
 * [パソコン遠隔操作事件 - Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E9%81%A0%E9%9A%94%E6%93%8D%E4%BD%9C%E4%BA%8B%E4%BB%B6)
 * [Coinhive事件 - Wikipedia](https://ja.wikipedia.org/wiki/Coinhive%E4%BA%8B%E4%BB%B6)
 
-
-# 映像
 
 ## 本人語る映像等
 [![最高裁判決後会見とインタビュー](https://img.youtube.com/vi/gqwpooB1jaY/mqdefault.jpg)](https://youtu.be/gqwpooB1jaY)
