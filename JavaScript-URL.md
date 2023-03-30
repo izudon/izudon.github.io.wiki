@@ -40,7 +40,7 @@ URL はよくみれば８つの部分からなり、それぞれ以下のプロ�
   const a = new URL( "http://www.example.com/ir/" );
   a.pathname = "/history/2020s.html";
   a.hash = "2023";
-  a.href //=> "http://www.example.com:8080/history/2020s.html/#2023"
+  a.href //=> "http://www.example.com/history/2020s.html/#2023"
   ```
 * また、``window.location.href`` に URL 文字列を代入することで、  
   **画面遷移** を起こすことができる。
