@@ -1,4 +1,5 @@
 * [[Rails init]]
+* [[Rails credentials]]
 * [[Rails Model]]
 * [[Rails JSON|Ruby JSON]]
 * [[Rails CORS]]
