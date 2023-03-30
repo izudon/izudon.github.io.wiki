@@ -1,3 +1,7 @@
+
+* [[JavaScript URL]]
+
+
 # 資料
 
 ![](https://images-na.ssl-images-amazon.com/images/P/B0899J4LY1.09._PC__.jpg)
