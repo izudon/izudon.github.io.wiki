@@ -1,4 +1,5 @@
 * [[Ruby JSON]]
+* [[Ruby URI]]
 
 # 書籍『はじめての Ruby』
 
