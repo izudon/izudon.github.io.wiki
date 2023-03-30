@@ -38,7 +38,7 @@ URL はよくみれば８つの部分からなり、それぞれ以下のプロ�
   値（文字列）を代入することで、URL の一部を変えてしまうことができる。
   ```javascript
   const a = new URL( "http://www.example.com/ir/" );
-  a.path = "/history/2020s.html";
+  a.pathname = "/history/2020s.html";
   a.hash = "2023";
   a.href //=> "http://www.example.com:8080/history/2020s.html/#2023"
   ```
