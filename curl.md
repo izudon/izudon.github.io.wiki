@@ -21,10 +21,12 @@
 * ``--trace`` 送受信される全データをダンプする（16進）。
 * ``--trace-ascii`` アスキー表示でダンプする。
 * ``--trace-time`` ダンプに日時を付加する。
+* ``-H`` Request Headerを追加する。Content-Typeを指定する時など。
+  * 例 ``-H "Content-Type: application/json"``
 
-## POST
+## POST リクエスト
 
-* ``-X POST`` または ``-XPOST`` リクエストにする。
+* ``-X POST`` または ``-XPOST`` POST リクエストにする。
 * ``--data`` ``-d`` パラメタを文字列指定する（``a=b&c=d`` 形式）。
   * ``--data-urlencode`` パラメタをURLエンコードして指定する。  
     ``&`` もエンコードされるので、キー＝値のセットは１組しか指定できない。  
@@ -33,6 +35,38 @@
   * ``-d`` は ``Content-Type: application/x-www-form-urlencoded`` で、  
     ``-F`` は ``Content-Type: multipart/form-data`` で、パラメタを追加する。
   * したがって、両者を併用することはできない。
+  * ``-F key=@filename`` で、相対パス指定のそのファイルが ``key`` に紐づいて、  
+    アップロードされる。
+
+## BASIC 認証
+
+* ``-u user:pass`` で BASIC 認証にこれで応じるという指定になる。
+  * ``-u user`` ``pass`` を省略すると、プロンプトで聞かれる。
+  * ``http(s)://user:pass@host/...`` URLに含み込ませるという手もある。
+
+## Cookie
+
+* ``-c cookie.txt`` レスポンスクッキー を ``cookie.txt`` に保存。
+* ``-b cookie.txt`` リクエストクッキー に ``cookie.txt`` の中身を 含める。
+
+## 終了コード
+
+* ``--fail`` ``-f`` 失敗時の終了コードを０以外にする。
+* ``401`` ``407`` のような認証関係の失敗では不安定になるらしい。
+
+## ``-w``
+
+* いろいろな情報の表示
+* URLエンコードするだけ
+
+といった用途に使える。
+
+
+## その他
+
+* ``-k`` SSL証明書を無視する。オレオレ証明書を通過させる場合など。
+* ``-x`` Proxyを指定。
+* ``-L`` リダイレクトを追う。
 
 
 # 資料
