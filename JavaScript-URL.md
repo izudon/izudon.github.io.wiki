@@ -50,7 +50,7 @@ URL はよくみれば８つの部分からなり、それぞれ以下のプロ�
 
 ## ４．クエリ文字列
 
-* ``searchParams``
+* ``searchParams`` [``URLSearchParams``](https://developer.mozilla.org/ja/docs/Web/API/URLSearchParams) オブジェクトが返る。
 
 
 
