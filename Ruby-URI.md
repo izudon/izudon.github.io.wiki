@@ -1,14 +1,35 @@
 # 概要
 
-* クエリ文字列 <-> [Hash オブジェクト](https://docs.ruby-lang.org/ja/latest/class/Hash.html) 間の変換は、  
-  [URI モジュール](https://docs.ruby-lang.org/ja/latest/class/URI.html) でできる。
-* HTTP および HTTPS の URI のビルドや分解は、  
-  [URI::HTTP クラス](https://docs.ruby-lang.org/ja/latest/class/URI=3a=3aHTTP.html)
-  によって可能となる。
+1. HTTP および HTTPS の URI のビルドや分解は、  
+   [``URI.parse()``](https://docs.ruby-lang.org/ja/latest/method/URI/s/parse.html)
+   を使えば良い。
+   ```ruby
+   u = URI.parse("http://example.com/search?q=xxx")
+   ```
+1. Ruby では ``ftp://`` や ``mailto:`` なども URI として 視野に入れて扱っているから、  
+   [``URI::Generic``](https://docs.ruby-lang.org/ja/latest/class/URI=3a=3aGeneric.html)
+   の下に
+   [``URI::HTTP``](https://docs.ruby-lang.org/ja/latest/class/URI=3a=3aHTTP.html)
+   など様々なサブクラスがあるが、  
+   [``URI.parse()``](https://docs.ruby-lang.org/ja/latest/method/URI/s/parse.html)
+   すれば、適切なクラスを自動判断してインスタンスを作ってくれる。
+   ```ruby
+   require 'uri'
+   p uri = URI.parse("http://www.ruby-lang.org/")
+   
+   # => #<URI::HTTP:0x201002a6 URL:http://www.ruby-lang.org/>
+   p uri.scheme    # => "http"
+   p uri.host      # => "www.ruby-lang.org"
+   p uri.port      # => 80
+   p uri.path      # => "/"
+   ```
+1. [Hash オブジェクト](https://docs.ruby-lang.org/ja/latest/class/Hash.html)
+   を クエリ文字列 にしたり、その逆の変換は、  
+   　＊　[``URI.decode_www_form``](https://docs.ruby-lang.org/ja/latest/method/URI/s/decode_www_form.html)  
+   　＊　[``URI.encode_www_form``](https://docs.ruby-lang.org/ja/latest/method/URI/s/encode_www_form.html)  
+   でできる。
 
-----
-* [URI::HTTPS クラス](https://docs.ruby-lang.org/ja/latest/class/URI=3a=3aHTTPS.html)
-  はその子クラスであるから、  
-  「同様に扱えるもの」と思っておいて良い。
-* Ruby では、``ftp://`` や ``mailto:`` も URI として視野に入れて扱っているから、  
-  カバーする範囲がかなり広くなり、理解に必要なレベルも抽象度も高くなってる。
+
+# 資料
+
+* [library uri (Ruby 3.2 リファレンスマニュアル)](https://docs.ruby-lang.org/ja/latest/library/uri.html)
