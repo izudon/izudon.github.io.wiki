@@ -38,9 +38,9 @@ URL はよくみれば８つの部分からなり、それぞれ以下のプロ�
   値（文字列）を代入することで、URL の一部を変えてしまうことができる。
   ```javascript
   const a = new URL( "http://www.example.com/ir/" );
-  a.port = "8080";
+  a.path = "/history/2020s.html";
   a.hash = "2023";
-  a.href //=> "http://www.example.com:8080/ir/#2023"
+  a.href //=> "http://www.example.com:8080/history/2020s.html/#2023"
   ```
 * また、``window.location.href`` に URL 文字列を代入することで、  
   **画面遷移** を起こすことができる。
