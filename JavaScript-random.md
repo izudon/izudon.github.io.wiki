@@ -18,10 +18,14 @@
     しても
     [``.toString()``](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/TypedArray/toString)
     したものを Base64 エンコーディングしたものが返る。  
-    バッファそれ自体を連続ビットと見て Base64 なり 16進表記 なりする方法は自分にはまだわからない。
+    バッファそれ自体を連続ビットと見て Base64 なり 16進表記 なりするには、  
+    各要素を逐次的に 16進変換 したものを連結する以外にはないらしい。
     ```javascript
     let str = btoa(ary);
     //=> 'Mzg4MTkxNDMxNCwxMTk3MDM5MzU2LDIxODUzNzMxMCwxNzIzNDg1NDQ='
     atob(str);
     //=> '3881914314-1197039356-218537310-172348544'
+    ["",...ary].reduce((a,b)=>a+b.toString(16));
+    //=> 'e7614fca47595efcd069d5ea45d480'
+    // ary[2], ary[3] は 16進表記で７桁になるが０埋めはできていない。
     ```
