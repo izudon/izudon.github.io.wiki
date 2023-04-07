@@ -1,5 +1,6 @@
 
 * [[JavaScript URL]]
+* [[JavaScript random]]
 
 
 # 資料
