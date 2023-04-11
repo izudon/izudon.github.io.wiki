@@ -25,6 +25,11 @@
 ## 中田敦彦解説
 [![](https://img.youtube.com/vi/c0LelF0AmJ8/mqdefault.jpg)](https://youtu.be/c0LelF0AmJ8)
 
+## PIVOT
+
+[![前編](https://img.youtube.com/vi/JcBpX3NL69E/mqdefault.jpg)](https://youtu.be/JcBpX3NL69E)
+[![後編](https://img.youtube.com/vi/8ExiBvt6PEw/mqdefault.jpg)](https://youtu.be/8ExiBvt6PEw)
+
 ## 映画プロモーション
 
 [![予告](https://img.youtube.com/vi/qGBtaIPNbuM/mqdefault.jpg)](https://youtu.be/qGBtaIPNbuM)
