@@ -1,6 +1,7 @@
 * [[Ruby JSON]]
 * [[Ruby URI]]
 * [[Ruby HTTP Access]]
+* [[Ruby JWT]]
 
 # 書籍『はじめての Ruby』
 
