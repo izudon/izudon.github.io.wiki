@@ -1,4 +1,5 @@
 * [[Rails init]]
+* [[Rails VerUp]]
 * [[Rails credentials]]
 * [[Rails Model]]
 * [[Rails 単数形と複数形]]
