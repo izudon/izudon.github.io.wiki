@@ -1,6 +1,7 @@
 * [[Rails init]]
 * [[Rails credentials]]
 * [[Rails Model]]
+* [[Rails 単数形と複数形]]
 * [[Rails JSON|Ruby JSON]]
 * [[Rails CORS]]
 * [[Rails トークンベース認証]]
