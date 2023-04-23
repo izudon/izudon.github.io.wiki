@@ -37,6 +37,8 @@
 
 ### Auth Redirect
 
+[OAuth 2.0 Authorization Code Flow with PKCE | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/oauth-2-0/authorization-code)
+
 * endpoint:
   [``https://api.twitter.com/oauth/authorize``](https://developer.twitter.com/en/docs/authentication/api-reference/authorize)
 * params:
@@ -51,6 +53,17 @@
 
 ### Token Request
 
+[OAuth 2.0 Making requests on behalf of users | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/oauth-2-0/user-access-token)
+
+* endpoint:
+  [``https://api.twitter.com/2/oauth2/token``](https://developer.twitter.com/en/docs/authentication/oauth-2-0/authorization-code)
+* params:
+  * ``code``
+  * ``client_id``
+  * ``client_secret``
+  * ``redirect_uri``
+  * ``grant_type``: ``authorization_code``
+  * ``code_verifier``
 
 ### Request for user-info
 
