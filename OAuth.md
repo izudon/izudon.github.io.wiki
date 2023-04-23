@@ -32,7 +32,20 @@
   * ``redirect_uri``
   * ``grant_type``: ``authorization_code``
 
+## Twitter
+
+
+### Resources
+
+* [Announcing OAuth 2.0 General Availability - Announcements - Twitter Developers](https://twittercommunity.com/t/announcing-oauth-2-0-general-availability/163555?utm_source=pocket_saves)
+* [OAuth with the Twitter API | Docs | Twitter Developer Platform](https://developer.twitter.com/ja/docs/basics/authentication/overview/oauth)
+* [OAuth 2.0 | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/oauth-2-0)
+* [Authentication overview | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/overview)
+
 ## Apple
+
+
+### Resources
 
 * [Openid Configuration](https://appleid.apple.com/.well-known/openid-configuration)
 * [Sign in with Apple Overview - Apple Developer](https://developer.apple.com/sign-in-with-apple/)
