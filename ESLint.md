@@ -25,9 +25,9 @@ $ yarn run eslint --init
 
 ## 微調整設定
 
-### Jest 環境の追加
+### １．Jest 環境の追加
 
-* JavaScript の テスト環境である Jest　の 設定がないために、  
+* JavaScript の テスト環境である Jest の 設定がないために、  
   Jest のグローバル変数である ``test`` や ``expect`` が、  
   定義されていないといってエラーになってしまっている；。
 
