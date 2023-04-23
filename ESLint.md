@@ -22,3 +22,38 @@ $ yarn run eslint --init
 ```
 
 * 対話形式で設定。結果は ``.eslint.[js|yml|json]`` に保存。
+
+
+# 利用
+
+```shell
+$ npx         eslint 〈ファイルまたはフォルダ〉
+```
+
+```shell
+$ yarn run -s eslint 〈ファイルまたはフォルダ〉
+```
+
+
+# スクリプトに登録
+
+* ``package.json``
+  ```json
+    "scripts": {
+      "eslint": "eslint 'src/**/*.js'"
+    },
+  ```
+
+
+```shell
+$ npm  run eslint
+```
+
+```shell
+$ yarn run eslint
+```
+
+
+# 資料
+
+* [npmとyarnのコマンド早見表 - Qiita](https://qiita.com/rubytomato@github/items/1696530bb9fd59aa28d8)
