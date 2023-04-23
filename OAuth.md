@@ -11,7 +11,7 @@
 
 * endpoint: ``openid-configuration`` の ``authorization_endpoint`` 値。
   * ``https://accounts.google.com/o/oauth2/v2/auth``
-* params
+* params:
   * ``client_id``
   * ``response_type``: ``code``
   * ``scope``: ``openid email``
@@ -25,22 +25,43 @@
 
 * endpoint: ``openid-configuration`` の ``token_endpoint `` 値。
   * ``https://oauth2.googleapis.com/token``
-* params
+* params:
   * ``code``
   * ``client_id``
   * ``client_secret``
   * ``redirect_uri``
   * ``grant_type``: ``authorization_code``
 
+
 ## Twitter
+
+### Auth Redirect
+
+* endpoint:
+  [``https://api.twitter.com/oauth/authorize``](https://developer.twitter.com/en/docs/authentication/api-reference/authorize)
+* params:
+  * ``client_id``
+  * ``response_type``: ``code``
+  * [``scope``](https://developer.twitter.com/en/docs/authentication/oauth-2-0/authorization-code)
+    ``users.read``
+  * ``redirect_uri``
+  * ``state`` （任意）
+  * ``code_challenge``
+  * ``code_challenge_method``: ``plain`` ... x ``R256``
+
+### Token Request
+
+
+### Request for user-info
 
 
 ### Resources
 
 * [Announcing OAuth 2.0 General Availability - Announcements - Twitter Developers](https://twittercommunity.com/t/announcing-oauth-2-0-general-availability/163555?utm_source=pocket_saves)
-* [OAuth with the Twitter API | Docs | Twitter Developer Platform](https://developer.twitter.com/ja/docs/basics/authentication/overview/oauth)
-* [OAuth 2.0 | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/oauth-2-0)
-* [Authentication overview | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/overview)
+* [OAuth 2.0 Authorization Code Flow with PKCE | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/oauth-2-0/authorization-code)
+  * [OAuth 2.0 | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/oauth-2-0)
+  * [OAuth with the Twitter API | Docs | Twitter Developer Platform](https://developer.twitter.com/ja/docs/basics/authentication/overview/oauth)
+  * [Authentication overview | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/overview)
 
 ## Apple
 
