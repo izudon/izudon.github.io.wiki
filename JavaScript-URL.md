@@ -52,6 +52,27 @@ URL はよくみれば８つの部分からなり、それぞれ以下のプロ�
 
 * ``searchParams`` [``URLSearchParams``](https://developer.mozilla.org/ja/docs/Web/API/URLSearchParams) オブジェクトが返る。
 
+### クエリ文字列付き URL の生成
+
+1. オブジェクトを引数として
+   [``URLSearchParams``](https://developer.mozilla.org/ja/docs/Web/API/URLSearchParams)
+   を ``new`` する。
+2. 出来上がったオブジェクトを ``.toString()`` して URL オブジェクトの ``search`` に代入。
+3. ``.href`` プロパティを参照する。
+
+```javascript
+const params = {
+    q: "abc123",
+    lang: "ja"
+}
+const url = new URL( "https://www.example.com/" );
+url.search =  new URLSearchParams(params).toString();
+url.href //=> "https://www.example.com/?q=abc123&lang=ja"
+```
+
+#### 参考
+
+* [JavaScriptでクエリ付きURLを簡単に作る（URLSearchParams）](https://zenn.dev/naoki_oshiumi/articles/be8e3ba99d0788)
 
 
 # 資料
