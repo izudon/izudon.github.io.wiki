@@ -136,7 +136,7 @@
    カラムの引数に ``primary_key: true`` 追加。  
    * 公式ドキュメントにはないが Qiita 記事にそう書いたものがある。
    * ```ruby
-     create_table do |t|
+     create_table id: false do |t|
        t.integer :office_code, null: false, primary_key: true
          :
      end
