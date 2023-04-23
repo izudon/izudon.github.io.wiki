@@ -2,9 +2,46 @@
 
 # 資料
 
-## 各ベンダ
+## Google
 
-### PayPal - o OAuth2 o OpenID Connect
+* [OpenID Connect  |  Authentication  |  Google Developers](https://developers.google.com/identity/openid-connect/openid-connect?hl=ja)
+* [Openid Configuration](https://accounts.google.com/.well-known/openid-configuration)
+
+### Auth Redirect
+
+* endpoint: ``openid-configuration`` の ``authorization_endpoint`` 値。
+  * ``https://accounts.google.com/o/oauth2/v2/auth``
+* params
+  * ``client_id``
+  * ``response_type``: ``code``
+  * ``scope``: ``openid email``
+  * ``redirect_uri``
+  * ``state`` （任意）
+  * ``nonce`` （任意）
+  * ``login_hint`` （任意）
+  * ``hd`` （任意）
+
+### Token Request
+
+* endpoint: ``openid-configuration`` の ``token_endpoint `` 値。
+  * ``https://oauth2.googleapis.com/token``
+* params
+  * ``code``
+  * ``client_id``
+  * ``client_secret``
+  * ``redirect_uri``
+  * ``grant_type``: ``authorization_code``
+
+## Apple
+
+* [Openid Configuration](https://appleid.apple.com/.well-known/openid-configuration)
+* [Sign in with Apple Overview - Apple Developer](https://developer.apple.com/sign-in-with-apple/)
+  * [Incorporating Sign in with Apple into other platforms | Apple Developer Documentation](https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_js/incorporating_sign_in_with_apple_into_other_platforms)
+  * [Authenticating users with Sign in with Apple | Apple Developer Documentation](https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_rest_api/authenticating_users_with_sign_in_with_apple)
+    * [Generate and validate tokens | Apple Developer Documentation](https://developer.apple.com/documentation/sign_in_with_apple/generate_and_validate_tokens?utm_source=pocket_saves)
+* [Sign in with Appleをサーバーサイドで実装した - Qiita](https://qiita.com/mesummery/items/195b59adc7783d8635d8)
+
+## PayPal - o OAuth2 o OpenID Connect
 
 * [Integrate Log in with PayPal with Identity API](https://developer.paypal.com/docs/log-in-with-paypal/)
 * [Authentication](https://developer.paypal.com/api/rest/authentication/)
