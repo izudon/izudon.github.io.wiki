@@ -67,14 +67,25 @@
 
 ### Request for user-info
 
+[GET account/verify_credentials | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/twitter-api/v1/accounts-and-users/manage-account-settings/api-reference/get-account-verify_credentials)
+
+* endpoint:
+  ``https://api.twitter.com/1.1/account/verify_credentials.json``
+* GET access with Bearer Token ( access_token )
+* response sample:
+  ```
+  {
+      :
+    "id": 38895958,
+    "id_str": "38895958",
+      :
+  }
+  ```
 
 ### Resources
 
 * [Announcing OAuth 2.0 General Availability - Announcements - Twitter Developers](https://twittercommunity.com/t/announcing-oauth-2-0-general-availability/163555?utm_source=pocket_saves)
-* [OAuth 2.0 Authorization Code Flow with PKCE | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/oauth-2-0/authorization-code)
-  * [OAuth 2.0 | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/oauth-2-0)
-  * [OAuth with the Twitter API | Docs | Twitter Developer Platform](https://developer.twitter.com/ja/docs/basics/authentication/overview/oauth)
-  * [Authentication overview | Docs | Twitter Developer Platform](https://developer.twitter.com/en/docs/authentication/overview)
+
 
 ## Apple
 
