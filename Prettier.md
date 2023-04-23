@@ -1,3 +1,49 @@
+* See also [[ESLint]]
+
+[![](https://images-na.ssl-images-amazon.com/images/P/4873119383.09._PC__.jpg)](https://www.oreilly.co.jp/books/9784873119380/)
+
+10.2 節に詳しい。
+
+
+# インストール
+
+```shell
+$ npm  install --save-dev prettier
+```
+
+```shell
+$ yarn     add --dev      prettier
+```
+
+
+# 設定
+
+``.prettierrc``
+```javascript
+{
+  "semi": true,
+  "trailingComma": "es5",
+  "singleQuote": false,
+  "printWidth": 80
+}
+```
+
+* ``semi``: 行末（文の終わり）にセミコロンをつけるか。
+* ``trailingComma``: 配列等の最終要素の末にコンマを付けるか。
+* ``singleQuote``: 引用符を ``'`` にするか（``false`` にすると ``"`` になる）。
+* ``printWidth``: １行の文字数。
+
+
+# 利用
+
+* チェックのみ
+  ```shell
+  $ npx prettier --check 〈ファイルまたはフォルダ〉
+  ```
+* 書き換える
+  ```shell
+  $ npx prettier --write 〈ファイルまたはフォルダ〉
+  ```
 
 
 # 資料
