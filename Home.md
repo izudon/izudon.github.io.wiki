@@ -5,8 +5,8 @@
   * [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]] / [[CSS3]] / [[写真素材]]
   * [[レイアウト基礎講座]]
 * フロントエンド
-  * [[JavaScript]] / [[Node]] / [[npm]] / [[yarn]] / [[Node クックブック]]
-  * [[React]] / [[ESLint]] / [[Prettier]]
+  * [[JavaScript]] / [[Node]] / [[Node クックブック]]
+  * [[npm]] / [[yarn]] / [[React]] / [[ESLint]] / [[Prettier]]
   * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
   * [[インタラクティブ・データビジュアライゼーション]]
 * バックエンド
