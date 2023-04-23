@@ -1,17 +1,65 @@
+# [THE UPDATE](https://newspicks.com/movie-series/10)
+
 [![](https://img.youtube.com/vi/9b5SHSgsEVk/mqdefault.jpg)](https://youtu.be/9b5SHSgsEVk)
 [![](https://img.youtube.com/vi/5Re9GE4STEc/mqdefault.jpg)](https://youtu.be/5Re9GE4STEc)
 
-[![](https://img.youtube.com/vi/SV3wmCIMBqM/mqdefault.jpg)](https://youtu.be/SV3wmCIMBqM)
-[![](https://img.youtube.com/vi/JvvD8NCseKY/mqdefault.jpg)](https://youtu.be/JvvD8NCseKY)
+[![](https://img.youtube.com/vi/sTaIEpFejdw/mqdefault.jpg)](https://youtu.be/sTaIEpFejdw)
+[![](https://img.youtube.com/vi/ooqynwHI5ao/mqdefault.jpg)](https://youtu.be/ooqynwHI5ao)
+
+
+# [2 Sides](https://newspicks.com/movie-series/86)
 
 [![](https://img.youtube.com/vi/2tStdhBtCDU/mqdefault.jpg)](https://youtu.be/2tStdhBtCDU)
-[![](https://img.youtube.com/vi/t1SFC5vLfrU/mqdefault.jpg)](https://youtu.be/t1SFC5vLfrU)
-
-[![](https://img.youtube.com/vi/ZOFkozfBFsQ/mqdefault.jpg)](https://youtu.be/ZOFkozfBFsQ)
-[![](https://img.youtube.com/vi/r4sINr43ZNU/mqdefault.jpg)](https://youtu.be/r4sINr43ZNU)
+[![](https://img.youtube.com/vi/xLdwAZU2iuc/mqdefault.jpg)](https://youtu.be/xLdwAZU2iuc)
 
 [![](https://img.youtube.com/vi/LrgwKZsp7z4/mqdefault.jpg)](https://youtu.be/LrgwKZsp7z4)
 [![](https://img.youtube.com/vi/WaPwmTsow2I/mqdefault.jpg)](https://youtu.be/WaPwmTsow2I)
 
-[![](https://img.youtube.com/vi/gm7zA135hSc/mqdefault.jpg)](https://youtu.be/gm7zA135hSc)
 
+# [OFFRECO.](https://newspicks.com/movie-series/44/)
+
+## コンサル・人気企業
+
+[![](https://img.youtube.com/vi/VC3X2lGNi_E/mqdefault.jpg)](https://youtu.be/VC3X2lGNi_E)
+
+[![](https://img.youtube.com/vi/wN6WothGghw/mqdefault.jpg)](https://youtu.be/wN6WothGghw)
+[![](https://img.youtube.com/vi/7Srtk0HC0fY/mqdefault.jpg)](https://youtu.be/7Srtk0HC0fY)
+
+[![](https://img.youtube.com/vi/ttOhUDyGtyE/mqdefault.jpg)](https://youtu.be/ttOhUDyGtyE)
+[![](https://img.youtube.com/vi/SkRqrWNlGls/mqdefault.jpg)](https://youtu.be/SkRqrWNlGls)
+
+[![](https://img.youtube.com/vi/r4sINr43ZNU/mqdefault.jpg)](https://youtu.be/r4sINr43ZNU)
+[![](https://img.youtube.com/vi/QZDut9mQ2Co/mqdefault.jpg)](https://youtu.be/QZDut9mQ2Co)
+
+[![](https://img.youtube.com/vi/A5uxV4mEFUk/mqdefault.jpg)](https://youtu.be/A5uxV4mEFUk)
+[![](https://img.youtube.com/vi/oQp7kLgu33c/mqdefault.jpg)](https://youtu.be/oQp7kLgu33c)
+
+## 投資
+
+[![](https://img.youtube.com/vi/t1SFC5vLfrU/mqdefault.jpg)](https://youtu.be/t1SFC5vLfrU)
+[![](https://img.youtube.com/vi/7whlqQ5YSx8/mqdefault.jpg)](https://youtu.be/7whlqQ5YSx8)
+
+[![](https://img.youtube.com/vi/z0YYJ7t1qrU/mqdefault.jpg)](https://youtu.be/z0YYJ7t1qrU)
+[![](https://img.youtube.com/vi/16BCYeEIY4U/mqdefault.jpg)](https://youtu.be/16BCYeEIY4U)
+
+## 受験・エリート
+
+[![](https://img.youtube.com/vi/aKseXYpTQsU/mqdefault.jpg)](https://youtu.be/aKseXYpTQsU)
+[![](https://img.youtube.com/vi/J3JQO-AQdNI/mqdefault.jpg)](https://youtu.be/J3JQO-AQdNI)
+
+[![](https://img.youtube.com/vi/W1d5AlhLZA4/mqdefault.jpg)](https://youtu.be/W1d5AlhLZA4)
+[![](https://img.youtube.com/vi/-OWlobufH_8/mqdefault.jpg)](https://youtu.be/-OWlobufH_8)
+
+[![](https://img.youtube.com/vi/ZOFkozfBFsQ/mqdefault.jpg)](https://youtu.be/ZOFkozfBFsQ)
+[![](https://img.youtube.com/vi/slFfo5cMT04/mqdefault.jpg)](https://youtu.be/slFfo5cMT04)
+
+
+# 高橋弘樹
+
+[![](https://img.youtube.com/vi/SV3wmCIMBqM/mqdefault.jpg)](https://youtu.be/SV3wmCIMBqM)
+[![](https://img.youtube.com/vi/JvvD8NCseKY/mqdefault.jpg)](https://youtu.be/JvvD8NCseKY)
+
+
+# [n s NewSession](https://newspicks.com/movie-series/49)
+
+[![](https://img.youtube.com/vi/gm7zA135hSc/mqdefault.jpg)](https://youtu.be/gm7zA135hSc)
