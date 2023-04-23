@@ -2,7 +2,7 @@
 
 これの 6.4.4 節に詳しい。
 
-``./src/XxxProvider.js``
+[``./src/XxxProvider.js``](https://github.com/oreilly-japan/learning-react-2e-ja/blob/master/chapter-06/6.4/6.4.4/src/ColorProvider.js)
 ```javascript
 import React, { createContext, useState, useContext } from "react";
 import xxxData from "./xxx-data.json";
@@ -11,7 +11,7 @@ const XxxContext = createContext();
 export const useXxx = () => useContext(XxxContext);
 
 export default function XxxProvider ({ children }) {
-  const [xxxs, setXxxs] = useState(xxxData);
+    :
   return (
     <XxxContext.Provider value={{ xxxs, setXxxs }}>
       {children}
@@ -20,7 +20,7 @@ export default function XxxProvider ({ children }) {
 }
 ```
 
-``./src/index.js``
+[``./src/index.js``](https://github.com/oreilly-japan/learning-react-2e-ja/blob/master/chapter-06/6.4/6.4.4/src/index.js)
 ```javascript
   :
 import XxxProvider from "./XxxProvider"; // ADD
