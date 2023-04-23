@@ -6,7 +6,7 @@
   * [[レイアウト基礎講座]]
 * フロントエンド
   * [[JavaScript]] / [[Node]] / [[Node クックブック]]
-  * [[npm]] / [[yarn]] / [[React]] / [[ESLint]] / [[Prettier]]
+  * [[npm]] / [[yarn]] / [[React]] / [[ESLint]] / [[Prettier]] / [[OAuth]]
   * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
   * [[インタラクティブ・データビジュアライゼーション]]
 * バックエンド
