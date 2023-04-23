@@ -38,12 +38,36 @@ $ yarn     add --dev      prettier
 
 * チェックのみ
   ```shell
-  $ npx prettier --check 〈ファイルまたはフォルダ〉
+  $ npx         prettier --check 〈ファイルまたはフォルダ〉
+  ```
+  ```shell
+  $ yarn run -s prettier --check 〈ファイルまたはフォルダ〉
   ```
 * 書き換える
   ```shell
-  $ npx prettier --write 〈ファイルまたはフォルダ〉
+  $ npx         prettier --write 〈ファイルまたはフォルダ〉
   ```
+  ```shell
+  $ yarn run -s prettier --write 〈ファイルまたはフォルダ〉
+  ```
+
+
+# スクリプトに登録
+
+* ``package.json``
+  ```json
+    "scripts": {
+      "eslint": "prettier --write 'src/**/*.js'"
+    },
+  ```
+
+```shell
+$ npm  run prettier
+```
+
+```shell
+$ yarn run prettier
+```
 
 
 # 資料
@@ -58,5 +82,6 @@ $ yarn     add --dev      prettier
   [ESLint / Prettier について学んだことまとめ - Qiita](https://qiita.com/katu_/items/db16c9da044850910b29)
 * ``2018.02.22``
   [Prettier 入門 ～ESLintとの違いを理解して併用する～ - Qiita](https://qiita.com/soarflat/items/06377f3b96964964a65d)
+* [npmとyarnのコマンド早見表 - Qiita](https://qiita.com/rubytomato@github/items/1696530bb9fd59aa28d8)
 
 [![Code Formatting with Prettier in Visual Studio Code](https://img.youtube.com/vi/h3PJjP0nE98/mqdefault.jpg)](https://youtu.be/h3PJjP0nE98)
