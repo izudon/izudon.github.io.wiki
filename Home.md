@@ -1,14 +1,20 @@
+# Tech
 
 * ウェブデザイン
   * [[レスポンシブデザイン]] / [[フォント・Webフォント|フォント]] / [[シンタックスハイライティング]]
   * [[1冊ですべて身につくHTML ＆ CSSとWebデザイン入門講座]] / [[CSS3]] / [[写真素材]]
   * [[レイアウト基礎講座]]
-* 経営・会社・生活
-  * [[Google]] / [[OKR]] / [[世界標準の経営理論]] / [[森岡毅]] / [[高瀬敦也]] / [[投信]]
-  * [[凡人のための地域再生入門]] / [[あいりん改革]] / [[国鉄改革]] / [[ひたちなか海浜鉄道]]
-  * [[数学の塾]] / [[積分順序の変更]] / [[統計学]] / [[統計学の教材]] / [[推定量]] / [[検定]] / [[時系列解析]]
-  * [[短歌]] / [[枚方]] / [[箕面]] / [[四條畷]] / [[名張]] / [[視力矯正]] / [[暗号資産]]
-  * [[アベプラ傑作選]] / [[NewsPicks]]
+* フロントエンド
+  * [[JavaScript]] / [[Node]] / [[npm]] / [[yarn]] / [[Node クックブック]]
+  * [[React]] / [[ESLint]] / [[Prettier]]
+  * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
+  * [[インタラクティブ・データビジュアライゼーション]]
+* バックエンド
+  * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
+  * [[Ruby]] / [[Rails]] / [[Redmine]] / [[git]] / [[curl]] / [[YAML]] / [[OAuth]]
+  * [[MySQL]] / [[PostgreSQL]] / [[Redis]]
+  * [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]] / [[Let's Encrypt]] / [[sendmail]]
+  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[22.04 LTS|Ubuntu 22.04 LTS]] / [[apt]] / [[運用設計]] / [[systemd]] / [[ssh]]
 * [[機械学習]]
   * [[Python]] / [[Pillow]] / [[Matplotlib]] / [[NumPy]]
   * [[scikit-learn と TensorFlow による実践機械学習]]
@@ -18,19 +24,20 @@
   * [[地理院地図パートナーネットワーク会議]] / [[地理院地図]] / [[オープンデータ]]
   * [[ベクトルタイル]] / [[Overpass QL]]
   * [[例えば新大阪駅付近で１ｍは経緯度何度に相当するか]]
-* その他
-  * [[JavaScript]] / [[Node]] / [[npm]] / [[yarn]] / [[Node クックブック]] / [[React]] / [[Prettier]] / [[CSS3|CSS3 Flexbox]]
-  * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
-  * [[インタラクティブ・データビジュアライゼーション]]
-  * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
-  * [[Ruby]] / [[Rails]] / [[Redmine]] / [[git]] / [[curl]] / [[YAML]] / [[OAuth]]
-  * [[MySQL]] / [[PostgreSQL]] / [[Redis]]
-  * [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]] / [[Let's Encrypt]] / [[sendmail]]
-  * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[22.04 LTS|Ubuntu 22.04 LTS]] / [[apt]] / [[運用設計]] / [[systemd]] / [[ssh]]
 
 ```markdown
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/xxxxxxxxxxx/mqdefault.jpg)](https://youtu.be/xxxxxxxxxxx)
 ```
+
+# Life
+
+* [[Google]] / [[OKR]] / [[世界標準の経営理論]] / [[森岡毅]] / [[高瀬敦也]] / [[投信]]
+* [[アベプラ傑作選]] / [[NewsPicks]]
+* [[凡人のための地域再生入門]] / [[あいりん改革]] / [[国鉄改革]] / [[ひたちなか海浜鉄道]]
+* [[数学の塾]] / [[積分順序の変更]] / [[統計学]] / [[統計学の教材]] / [[推定量]] / [[検定]] / [[時系列解析]]
+* [[短歌]] / [[枚方]] / [[箕面]] / [[四條畷]] / [[名張]] / [[視力矯正]] / [[暗号資産]]
+
+# News
 
 * [JR西](https://www.google.co.jp/search?tbm=nws&q=JR%E8%A5%BF)
   [報](https://www.westjr.co.jp/press/)
