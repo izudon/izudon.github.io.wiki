@@ -56,4 +56,5 @@ $ yarn run eslint
 
 # 資料
 
+* [Solution for ‘children’ is missing in props validation eslint](https://forhjy.medium.com/react-solution-for-children-is-missing-in-props-validation-eslint-react-prop-types-2e11bc6043c7)
 * [npmとyarnのコマンド早見表 - Qiita](https://qiita.com/rubytomato@github/items/1696530bb9fd59aa28d8)
