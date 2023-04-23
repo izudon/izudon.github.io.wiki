@@ -39,10 +39,13 @@
 ## 投資
 
 [![](https://img.youtube.com/vi/t1SFC5vLfrU/mqdefault.jpg)](https://youtu.be/t1SFC5vLfrU)
-[![](https://img.youtube.com/vi/7whlqQ5YSx8/mqdefault.jpg)](https://youtu.be/7whlqQ5YSx8)
+[![](https://img.youtube.com/vi/16BCYeEIY4U/mqdefault.jpg)](https://youtu.be/16BCYeEIY4U)
 
 [![](https://img.youtube.com/vi/z0YYJ7t1qrU/mqdefault.jpg)](https://youtu.be/z0YYJ7t1qrU)
-[![](https://img.youtube.com/vi/16BCYeEIY4U/mqdefault.jpg)](https://youtu.be/16BCYeEIY4U)
+[![](https://img.youtube.com/vi/RfULk3jjcmI/mqdefault.jpg)](https://youtu.be/RfULk3jjcmI)
+
+[![](https://img.youtube.com/vi/7whlqQ5YSx8/mqdefault.jpg)](https://youtu.be/7whlqQ5YSx8)
+
 
 ## 受験・エリート
 
