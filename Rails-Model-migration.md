@@ -273,17 +273,20 @@ end
 * ``foreign_key:`` 外部キー制約（＋インデックス）をつける。
   * ``true`` または ``add_foreign_key`` メソッドのオプションをそのまま指定する。
     * ``to_table:`` 参照先テーブル名を明示的に指定する。
-    * ``column:`` カラム名を明示的に指定する（上記 ``name:`` と同じ）。
+    * ``column:`` カラム名を明示的に指定する。
+    * :
 * ``polymorphic:``
 * ``null:``
 
 
 ## [``add_foreign_key``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_foreign_key)
 
-* ``to_table:`` 参照先テーブル名を明示的に指定する。
-* ``column:`` 参照先テーブルの主キーカラム名を明示的に指定する。
+* ``to_table:``（第一引数） 参照先テーブル名を明示的に指定する。
+* ``primary_key:`` ``to_table`` の主キー列名の指定（デフォルトは ``id``）
+  * ``to_table`` が複合主キーの場合は配列での指定。
+* ``column:`` ``from_table`` に追加されるカラム名を明示的に指定する。
+  * ``to_table`` が複合主キーの場合は配列での指定。
 * ``index:`` インデックス要否（デフォルトは ``true``）
-* ``primary_key:`` 参照先テーブルの主キー列名の指定（デフォルトの ``id`` でない場合）
 * ``on_delete`` 親レコードの削除時の振る舞い
 * ``on_update`` 親レコードの更新時の振る舞い
 
