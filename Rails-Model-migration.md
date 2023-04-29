@@ -354,5 +354,30 @@ add_index :user, [:office_code, :desk_no], unique: true
 ```
 
 
+# フィクスチャの書き方
 
+* 文字列や数値
+  * 引用符なしでそのまま書いて良い
+* 日付時刻型
+  * 何分前といった表現が使える（ERB）
+* カラムがヌル
+  * 値に ``NULL`` を指定
+* バイナリ値を指定したい
+  * 値を ``!!binary |`` で始め、次行以降に Base64 形式で書く。
 
+``test/fixtures/users.yml``
+
+```yaml
+user_without_email:
+  id: s00u9012
+  name: "User without email"
+  email: null # または '~'
+  age: 19
+  photo: !!binary |
+    8f8ev6nzZQL9VvpPF9QlkuIlwGn5hj43/mPvAUbo48/zQ+bQ+GHLWLXWk8K+
+    QW1Ug2Ax/el+6BMV0FjJA3UD2UUvpyaGD6juqIrincwnDYbC2MnLEIeab6R3                          
+      :
+    SLGHBGgh16j74mfEEstpw3g=                                                              
+  updated_at: <%= Time.current.to_s(:db) %>
+  created_at: <%= 3.days.ago %>
+```
