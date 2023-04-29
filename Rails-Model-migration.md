@@ -82,7 +82,7 @@
 
 ### カラムの列挙
 
-* ``title:string content:text user:reference``
+* ``title:string content:text user:references``
 
 
 # マイグレーションファイルの編集
