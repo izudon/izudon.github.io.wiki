@@ -271,10 +271,10 @@ add_reference(table_name, ref_name, **options)
     * ``to_table:`` 参照先テーブル名を明示的に指定する。
     * ``column:`` カラム名を明示的に指定する。
     * ：
-* ``type:``
 * ``index:``
-* ``polymorphic:``
 * ``null:``
+* ``polymorphic:``
+* ``type:``
 
 
 ### 同じテーブルから２以上のカラムに外部キーが入る場合
