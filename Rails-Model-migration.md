@@ -308,6 +308,26 @@ add_foreign_key(from_table, to_table, **options)
 * ``on_update`` 親レコードの更新時の振る舞い
 
 
+### フィクスチャでの指定
+
+* [公式ドキュメント](https://api.rubyonrails.org/v3.1/classes/ActiveRecord/Fixtures.html)
+  ではとても素晴らしいことを書いているが、実際問題としては、  
+  テーブル名（単数系）で指定すると動作しないことがあると思う。  
+  カラム名で指定するのがよいかと思う。
+  * エラー：
+    ```yaml
+    one:
+      id: 1
+      user: user_one
+    ```
+  * うまくいく：
+    ```yaml
+    one:
+      id: 1
+      user_id: user-one-id
+    ```
+
+
 ## [``add_index``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_index)
 
 ```
