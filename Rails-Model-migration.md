@@ -116,6 +116,10 @@
 
 ## [``create_table``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-create_table)
 
+```
+create_table(table_name, id: :primary_key, primary_key: nil, force: nil, **options)
+```
+
 ### 主キーの指定
 
 #### デフォルト
@@ -212,6 +216,10 @@ add_index :user, [:office_code, :desk_no], unique: true
 
 ## [``add_column``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_column)
 
+```
+add_column(table_name, column_name, type, **options)
+```
+
 カラムを追加する。
 
 ``create_table`` の ``t.xxxxx`` の正体はこれ。
@@ -236,6 +244,10 @@ add_index :user, [:office_code, :desk_no], unique: true
 
 
 ## [``add_reference``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_reference)
+
+```
+add_reference(table_name, ref_name, **options)
+```
 
 外部キー列を追加する。
 
@@ -265,21 +277,28 @@ end
 
 ### オプション
 
-* 第一引数
+```
+add_reference(table_name, ref_name, **options)
+```
+
+* ``ref_name``（第一引数） 
   * 第一引数は「関係名」とでもいうべきラベルである（多分）。
   * 参照先テーブルへの明示的な指定がなければこれはテーブル名（単数形）と解される。
-* ``type:``
-* ``index:``
 * ``foreign_key:`` 外部キー制約（＋インデックス）をつける。
   * ``true`` または ``add_foreign_key`` メソッドのオプションをそのまま指定する。
     * ``to_table:`` 参照先テーブル名を明示的に指定する。
     * ``column:`` カラム名を明示的に指定する。
-    * :
+* ``type:``
+* ``index:``
 * ``polymorphic:``
 * ``null:``
 
 
 ## [``add_foreign_key``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_foreign_key)
+
+```
+add_foreign_key(from_table, to_table, **options)
+```
 
 * ``to_table:``（第一引数） 参照先テーブル名を明示的に指定する。
 * ``primary_key:`` ``to_table`` の主キー列名の指定（デフォルトは ``id``）
@@ -292,6 +311,10 @@ end
 
 
 ## [``add_index``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_index)
+
+```
+add_index(table_name, column_name, **options)
+```
 
 インデックスを追加する。
 
