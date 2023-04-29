@@ -271,8 +271,8 @@ add_reference(table_name, ref_name, **options)
     * ``to_table:`` 参照先テーブル名を明示的に指定する。
     * ``column:`` カラム名を明示的に指定する。
     * ：
-* ``index:``
-* ``null:``
+* ``index:`` インデックス要否（デフォルトは ``true``）
+* ``null:`` ヌル可否
 * ``polymorphic:``
 * ``type:``
 
