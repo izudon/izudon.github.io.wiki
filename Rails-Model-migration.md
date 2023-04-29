@@ -114,7 +114,7 @@
 * [ActiveRecord::ConnectionAdapters::TableDefinition](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/TableDefinition.html)
 * [ActiveRecord::ConnectionAdapters::Table](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/Table.html)
 
-## ``create_table``
+## [``create_table``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-create_table)
 
 ### 主キーの指定
 
@@ -202,13 +202,15 @@ end
 add_index :user, [:office_code, :desk_no], unique: true
 ```
 
-参考：django は複合主キーをサポートしないらしい。
+#### 参考：django は複合主キーをサポートしないらしい。
 
 * [FAQ: データベースとモデル | Django ドキュメント | Django](https://docs.djangoproject.com/ja/3.2/faq/models/#do-django-models-support-multiple-column-primary-keys)
 * [Django 複合主キー – 技術情報のメモ書](https://gijutsu.com/2021/01/19/django-composite-primary-key/)
 * [複合主キーは使えない｜ヤス｜note](https://note.com/biz_yasu/n/nbbee332dace7)
 
-## ``add_column``
+
+
+## [``add_column``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_column)
 
 カラムを追加する。
 
@@ -233,7 +235,7 @@ add_index :user, [:office_code, :desk_no], unique: true
 * ``default:`` デフォルト値の指定
 
 
-## ``add_references``
+## [``add_reference``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_reference)
 
 外部キー列を追加する。
 
@@ -247,28 +249,10 @@ create_table :followers do |t|
 end
 ```
 
-### オプション
-
-* 第一引数
-  * 第一引数は「関係名」とでもいうべきラベルである（多分）。
-  * 参照先テーブルへの明示的な指定がなければこれはテーブル名（単数形）と解される。
-* ``name:`` カラム名を明示的に指定する。
-  * 明示的な指定がなければ 関係名（テーブル名）＋``_id`` となる。
-* ``foreign_key:`` 外部キー制約（＋インデックス）をつける。
-  * 後述の ``add_foreign_key`` のオプションがそのまま使われる。
-  * 参照先テーブルへの明示的な指定がなく第一引数がテーブル名と解された場合には、  
-    単に ``true`` とだけ指定すればよい。
-  * ``to_table:`` 参照先テーブル名を明示的に指定する。
-  * ``column:`` カラム名を明示的に指定する（上記 ``name:`` と同じ）。
-* ``type:``
-* ``index:``
-* ``unique:``
-* ``null:``
-
 ### 同じテーブルから２以上のカラムに外部キーが入る場合
 
 * ``to_table:`` に 参照先テーブル名を指定し、  
-  ``t.references`` の第一引数は「カラム名」とし、  
+  ``t.references`` の第一引数は「関係名」と位置付け、  
   ``foreign_key:`` の値を（真偽値ではなく）ハッシュにする。
 
 ```ruby
@@ -280,7 +264,25 @@ end
 ```
 
 
-## ``add_foreign_key``
+### オプション
+
+* 第一引数
+  * 第一引数は「関係名」とでもいうべきラベルである（多分）。
+  * 参照先テーブルへの明示的な指定がなければこれはテーブル名（単数形）と解される。
+* ``name:`` 外部キーを格納するカラム名を明示的に指定する。
+  * 明示的な指定がなければ 関係名（テーブル名）＋``_id`` となる。
+* ``foreign_key:`` 外部キー制約（＋インデックス）をつける。
+  * 後述の ``add_foreign_key`` のオプションがそのまま使われる。
+  * 単に ``true`` とだけ指定してもよい。
+    * ``to_table:`` 参照先テーブル名を明示的に指定する。
+    * ``column:`` カラム名を明示的に指定する（上記 ``name:`` と同じ）。
+* ``type:``
+* ``index:``
+* ``unique:``
+* ``null:``
+
+
+## [``add_foreign_key``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_foreign_key)
 
 * ``to_table:`` 参照先テーブル名を明示的に指定する。
 * ``column:`` 参照先テーブルの主キーカラム名を明示的に指定する。
@@ -290,7 +292,7 @@ end
 * ``on_update`` 親レコードの更新時の振る舞い
 
 
-## ``add_index``
+## [``add_index``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_index)
 
 インデックスを追加する。
 
