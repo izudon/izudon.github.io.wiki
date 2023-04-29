@@ -220,7 +220,7 @@ add_index :user, [:office_code, :desk_no], unique: true
 add_column(table_name, column_name, type, **options)
 ```
 
-カラムを追加する。
+カラムを追加する（一般的な列に適した列追加メソッド）。
 
 ``create_table`` の ``t.xxxxx`` の正体はこれ。
 
@@ -245,11 +245,7 @@ add_column(table_name, column_name, type, **options)
 
 ## [``add_reference``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_reference)
 
-```
-add_reference(table_name, ref_name, **options)
-```
-
-外部キー列を追加する。
+外部キー列を追加する（のに適した列追加メソッド）。
 
 * ``create_table`` の ``t.references`` の正体はこれ。
 
@@ -257,20 +253,6 @@ add_reference(table_name, ref_name, **options)
 create_table :followers do |t|
   t.references :user, foreign_key: true
   t.references :follower, foreign_key: true
-  t.timestamps
-end
-```
-
-### 同じテーブルから２以上のカラムに外部キーが入る場合
-
-* ``to_table:`` に 参照先テーブル名を指定し、  
-  ``t.references`` の第一引数は「関係名」と位置付け、  
-  ``foreign_key:`` の値を（真偽値ではなく）ハッシュにする。
-
-```ruby
-create_table :followers do |t|
-  t.references :user, foreign_key: { to_table: :users }
-  t.references :follower, foreign_key: { to_table: :users }
   t.timestamps
 end
 ```
@@ -288,10 +270,26 @@ add_reference(table_name, ref_name, **options)
   * ``true`` または ``add_foreign_key`` メソッドのオプションをそのまま指定する。
     * ``to_table:`` 参照先テーブル名を明示的に指定する。
     * ``column:`` カラム名を明示的に指定する。
+    * ：
 * ``type:``
 * ``index:``
 * ``polymorphic:``
 * ``null:``
+
+
+### 同じテーブルから２以上のカラムに外部キーが入る場合
+
+* ``to_table:`` に 参照先テーブル名を指定し、  
+  ``t.references`` の第一引数は「関係名」と位置付け、  
+  ``foreign_key:`` の値を（真偽値ではなく）ハッシュにする。
+
+```ruby
+create_table :followers do |t|
+  t.references :user, foreign_key: { to_table: :users }
+  t.references :follower, foreign_key: { to_table: :users }
+  t.timestamps
+end
+```
 
 
 ## [``add_foreign_key``](https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/SchemaStatements.html#method-i-add_foreign_key)
