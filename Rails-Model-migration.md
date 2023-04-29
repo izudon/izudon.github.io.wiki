@@ -357,15 +357,13 @@ add_index :user, [:office_code, :desk_no], unique: true
 # フィクスチャの書き方
 
 * 文字列や数値
-  * 引用符なしでそのまま書いて良い
+  * 引用符なしでそのまま書いて良い。
 * 日付時刻型
-  * 何分前といった表現が使える（ERB）
+  * 何分前といった表現が使える（ERB）。
 * カラムがヌル
-  * 値に ``NULL`` を指定
+  * 値に ``null``（または ``~``）を指定。
 * バイナリ値を指定したい
   * 値を ``!!binary |`` で始め、次行以降に Base64 形式で書く。
-
-``test/fixtures/users.yml``
 
 ```yaml
 user_without_email:
