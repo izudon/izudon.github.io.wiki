@@ -67,6 +67,12 @@
 [![](https://img.youtube.com/vi/SV3wmCIMBqM/mqdefault.jpg)](https://youtu.be/SV3wmCIMBqM)
 [![](https://img.youtube.com/vi/JvvD8NCseKY/mqdefault.jpg)](https://youtu.be/JvvD8NCseKY)
 
+# [新時代コンサル考](https://newspicks.com/movie-series/102/)
+
+[![](https://img.youtube.com/vi/PNwP258JMmI/mqdefault.jpg)](https://youtu.be/PNwP258JMmI)
+
+* 全３回で終わってしまった（すべて無料公開）。
+
 
 # [n s NewSession](https://newspicks.com/movie-series/49)
 
