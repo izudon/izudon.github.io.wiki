@@ -274,8 +274,27 @@ add_reference(table_name, ref_name, **options)
 * ``index:`` インデックス要否（デフォルトは ``true``）
 * ``null:`` ヌル可否
 * ``polymorphic:``
-* ``type:``
+* ``type:`` 型
 
+#### （落とし穴）勝手に整数型にされる
+
+* ``type:`` を指定しないと、勝手に整数型にされ、  
+  参照先のテーブルの主キーが文字列型の場合など、型が一致せず、  
+  妙な不具合が起こることが、少なくとも SQLite3 を使った時起きた。
+* 相手型の主キーのそれを ``type:`` ``limit:`` には指定すべきと覚えておこう。
+
+#### （落とし穴）ヌル許可なのにヌルを格納できない
+
+* ``null: true`` と指定しても、値が ``nil`` のとき撥ねられることがあった。
+* これは、レコード格納以前に、[[ヴァリデーション|Rails Model Validation]] で撥ねられていた。
+* ``belongs_to`` に ``optional:true`` を指定することで、  
+  （``validates`` ではなく ``belongs_to`` の話）  
+  外部キーの値が ``nil`` でも、ヴァリデーションが通り、格納できるようになる。
+  ```ruby
+  class Token < ApplicationRecord
+    belongs_to :user, optional: true
+  end
+  ```
 
 ### 同じテーブルから２以上のカラムに外部キーが入る場合
 
