@@ -25,6 +25,8 @@
   * [[地理院地図パートナーネットワーク会議]] / [[地理院地図]] / [[オープンデータ]]
   * [[ベクトルタイル]] / [[Overpass QL]]
   * [[例えば新大阪駅付近で１ｍは経緯度何度に相当するか]]
+* コミュニティ
+  * [[discord]]
 
 ```markdown
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/xxxxxxxxxxx/mqdefault.jpg)](https://youtu.be/xxxxxxxxxxx)
