@@ -1,0 +1,2 @@
+* [【これで完璧】Discordの「サーバー」の立ち上げ方、設計を事例を元に学ぼう 〜準備編〜 | SELECK [セレック]](https://seleck.cc/1572)
+* [Discordサーバーの作り方と入り方・サーバーとアカウントを削除する方法を徹底解説！ – Mediverse｜暗号資産（仮想通貨）の専門メディア](https://www.for-it.co.jp/mediverse/cryptocurrency/discord-server/)
