@@ -17,6 +17,9 @@
 [![](https://img.youtube.com/vi/2tStdhBtCDU/mqdefault.jpg)](https://youtu.be/2tStdhBtCDU)
 [![](https://img.youtube.com/vi/xLdwAZU2iuc/mqdefault.jpg)](https://youtu.be/xLdwAZU2iuc)
 
+[![](https://img.youtube.com/vi/gLJQxN6ykNg/mqdefault.jpg)](https://youtu.be/gLJQxN6ykNg)
+[![](https://img.youtube.com/vi/YQqIuM9Cvik/mqdefault.jpg)](https://youtu.be/YQqIuM9Cvik)
+
 ## 教育
 
 [![](https://img.youtube.com/vi/LrgwKZsp7z4/mqdefault.jpg)](https://youtu.be/LrgwKZsp7z4)
