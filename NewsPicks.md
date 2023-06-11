@@ -12,6 +12,10 @@
 [![](https://img.youtube.com/vi/TQlLgDmlX-s/mqdefault.jpg)](https://youtu.be/TQlLgDmlX-s)
 [![](https://img.youtube.com/vi/ooqynwHI5ao/mqdefault.jpg)](https://youtu.be/ooqynwHI5ao)
 
+[![](https://img.youtube.com/vi/i40NO4OADGM/mqdefault.jpg)](https://youtu.be/i40NO4OADGM)
+[![](https://img.youtube.com/vi/-VotHGNVV4c/mqdefault.jpg)](https://youtu.be/-VotHGNVV4c)
+
+
 # [2 Sides](https://newspicks.com/movie-series/86)
 
 [![](https://img.youtube.com/vi/2tStdhBtCDU/mqdefault.jpg)](https://youtu.be/2tStdhBtCDU)
