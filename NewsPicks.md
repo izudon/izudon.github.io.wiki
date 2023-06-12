@@ -1,5 +1,8 @@
 # [THE UPDATE](https://newspicks.com/movie-series/10)
 
+[![](https://img.youtube.com/vi/EOYGUF5mRB8/mqdefault.jpg)](https://youtu.be/EOYGUF5mRB8)
+[![](https://img.youtube.com/vi/u0XWGsIk6z8/mqdefault.jpg)](https://youtu.be/u0XWGsIk6z8)
+
 [![](https://img.youtube.com/vi/9b5SHSgsEVk/mqdefault.jpg)](https://youtu.be/9b5SHSgsEVk)
 [![](https://img.youtube.com/vi/5Re9GE4STEc/mqdefault.jpg)](https://youtu.be/5Re9GE4STEc)
 
