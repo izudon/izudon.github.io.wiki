@@ -98,6 +98,7 @@
 
 # [n s NewSession](https://newspicks.com/movie-series/49)
 
+[![](https://img.youtube.com/vi/FDug6wyV2TQ/mqdefault.jpg)](https://youtu.be/FDug6wyV2TQ)
 [![](https://img.youtube.com/vi/KGKq5AQcBj8/mqdefault.jpg)](https://youtu.be/KGKq5AQcBj8)
 
 [![](https://img.youtube.com/vi/gm7zA135hSc/mqdefault.jpg)](https://youtu.be/gm7zA135hSc)
