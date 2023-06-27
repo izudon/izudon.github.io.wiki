@@ -27,8 +27,8 @@ After=network.target nss-lookup.target nss-lookup.target
 Type=simple
 # User=www-data
 # Group=www-data
-WorkingDirectory=/var/www/web-app/redmica
-ExecStart=/var/www/web-app/redmica/bin/rails s -p 4001 -b localhost -e production
+WorkingDirectory=/var/www/web-apps/redmica
+ExecStart=/var/www/web-apps/redmica/bin/rails s -p 4001 -b localhost -e production
 TimeoutStopSec=15
 
 [Install]
