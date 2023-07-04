@@ -5,7 +5,7 @@
 ## 2nd season
 
 [![](https://img.youtube.com/vi/Opj-ExIj-xM/mqdefault.jpg)](https://youtu.be/Opj-ExIj-xM)
-[![](https://img.youtube.com/vi/Opj-ExIj-xM/mqdefault.jpg)](https://youtu.be/Opj-ExIj-xM)
+[![](https://img.youtube.com/vi/-j9bXX-dPfg/mqdefault.jpg)](https://youtu.be/-j9bXX-dPfg)
 
 ## 1st season
 
