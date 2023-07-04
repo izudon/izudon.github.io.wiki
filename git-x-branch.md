@@ -1,4 +1,16 @@
+# リモートブランチの設定
 
+```shell
+$ git remote add origin ssh://user@server.name.example.com:<port>/~/repos/xxxxx.git
+```
+
+```shell
+$ git push --set-upstream origin main
+$ git push
+```
+
+
+# ブランチの確認・作成・移動
 
 ```shell
 $ git branch
