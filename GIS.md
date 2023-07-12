@@ -66,6 +66,25 @@
 [日本の測地系 | 国土地理院](https://www.gsi.go.jp/sokuchikijun/datum-main.html)
 
 
+### 標準化
+
+* [ITRF](https://en.wikipedia.org/wiki/International_Terrestrial_Reference_System_and_Frame) - [国際地球基準座標系 - Wikipedia](https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E5%9C%B0%E7%90%83%E5%9F%BA%E6%BA%96%E5%BA%A7%E6%A8%99%E7%B3%BB)
+  * 各国で用いられている「測地系」に通し番号を振って、  
+    どこの国からもわかりやすく使えるようにするという仕事をしている。
+    * 「日本測地系2011（JDG2011）」は、  
+      ITRF94 と ITRF2008 を、地域を変えて貼り合わせたもの。
+    * 欧州の標準化団体
+      [IERS](https://en.wikipedia.org/wiki/International_Earth_Rotation_and_Reference_Systems_Service)
+      がメンテしている。
+* [EPSG](https://en.wikipedia.org/wiki/EPSG_Geodetic_Parameter_Dataset)
+  * 測地系にとどまらず、地球楕円体の定義など、  
+    測地にまつわる様々な「決めごと」に通し番号を振って、  
+    言語や国籍が違っても話が通じやすいようにしている。
+    * EPSG:4326 - 準拠楕円体「WGS 84」のこと。
+    * EPSG:3857 - ウェブメルカトル図法のこと。
+    * EPSG:7789 - 測地系「ITRF 2014」のこと。
+
+
 ### CRS（座標参照系）
 
 * [第1回　座標参照系（CRS）とは？](https://www.aeroasahi.co.jp/fun/column/19/#)
