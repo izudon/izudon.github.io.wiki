@@ -26,9 +26,9 @@
 
 
 
-## 標準化
+## 測地系
 
-## 図法（投影法）- map projection
+### 図法（投影法）- map projection
 
 * [List of map projections - Wikipedia](https://en.wikipedia.org/wiki/List_of_map_projections)
   （[地図投影法の一覧](https://ja.wikipedia.org/wiki/地図投影法の一覧)）
@@ -36,7 +36,7 @@
   * 2005 [Web Mercator projection - Wikipedia](https://en.wikipedia.org/wiki/Web_Mercator_projection)
     by Google
 
-## [準拠楕円体](https://ja.wikipedia.org/wiki/地球楕円体)
+### [準拠楕円体](https://ja.wikipedia.org/wiki/地球楕円体)
 
 * [ベッセル楕円体 - Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%83%E3%82%BB%E3%83%AB%E6%A5%95%E5%86%86%E4%BD%93)
   * 欧州における測量成果から導き出した楕円体。  
@@ -48,12 +48,7 @@
   * 地球を、地球重心を中心とした回転楕円体とし、  
     赤道半径と曲率をそれぞれ・・・と定義。
 
-## [測地系](https://ja.wikipedia.org/wiki/%E6%B8%AC%E5%9C%B0%E7%B3%BB)
-
-* 
-
-
-## CRS（座標参照系）
+### CRS（座標参照系）
 
 * [第1回　座標参照系（CRS）とは？](https://www.aeroasahi.co.jp/fun/column/19/#)
 * [第2回　座標参照系（CRS）とは？ - QGIS での CRS の選び方 -](https://www.aeroasahi.co.jp/fun/column/20/)
