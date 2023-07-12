@@ -1,4 +1,58 @@
-# CRS
+# 基礎
+
+## 標高
+
+### ジオイドとは
+
+* [ジオイドとは | 国土地理院](https://www.gsi.go.jp/buturisokuchi/grageo_geoid.html)
+
+[![](https://images-na.ssl-images-amazon.com/images/P/4022598522.09._PC__.jpg)]()
+
+### 標高とは
+
+**ジオイドから** 地表面までの距離。
+
+* 水準測量の時代には、  
+  「平均海面から測って地表面が重力逆方向にどれだけ離れているか」が「標高」だった。
+* 現代では航空機による重力測定からジオイド面を算出し（国土地理院の仕事）、  
+  同様に地表面の位置をGNSSで測って、ジオイド高を差し引くことで求める。
+  1. 航空機はGNSSで自らの位置を知りながら重力の向きと大きさを測定。
+  1. 潮汐力等を差し引いて、準拠楕円体上各点の重力ベクトルが求まる。
+  1. 平均海面の海岸線をこの重力ベクトルと直行するように延長してジオイドとなる。
+
+[![](https://www.gsi.go.jp/common/000207803.png)](https://www.gsi.go.jp/buturisokuchi/grageo_geoid.html)
+
+
+
+
+## 標準化
+
+## 図法（投影法）- map projection
+
+* [List of map projections - Wikipedia](https://en.wikipedia.org/wiki/List_of_map_projections)
+  （[地図投影法の一覧](https://ja.wikipedia.org/wiki/地図投影法の一覧)）
+  * 1569 [Mercator projection - Wikipedia](https://en.wikipedia.org/wiki/Mercator_projection)
+  * 2005 [Web Mercator projection - Wikipedia](https://en.wikipedia.org/wiki/Web_Mercator_projection)
+    by Google
+
+## [準拠楕円体](https://ja.wikipedia.org/wiki/地球楕円体)
+
+* [ベッセル楕円体 - Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%83%E3%82%BB%E3%83%AB%E6%A5%95%E5%86%86%E4%BD%93)
+  * 欧州における測量成果から導き出した楕円体。  
+    ゆえに、ユーラシア大陸におけるジオイド曲線によく一致する。
+  * 明治に始まる日本の測量でも長く用いられていた。
+* [GRS80 - Wikipedia](https://ja.wikipedia.org/wiki/GRS80)
+  * 衛星測量を前提として定義された回転楕円体。WGS84 の前身。
+* WGS84 = 現代の事実上の標準
+  * 地球を、地球重心を中心とした回転楕円体とし、  
+    赤道半径と曲率をそれぞれ・・・と定義。
+
+## [測地系](https://ja.wikipedia.org/wiki/%E6%B8%AC%E5%9C%B0%E7%B3%BB)
+
+* 
+
+
+## CRS（座標参照系）
 
 * [第1回　座標参照系（CRS）とは？](https://www.aeroasahi.co.jp/fun/column/19/#)
 * [第2回　座標参照系（CRS）とは？ - QGIS での CRS の選び方 -](https://www.aeroasahi.co.jp/fun/column/20/)
