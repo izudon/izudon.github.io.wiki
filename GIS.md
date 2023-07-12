@@ -88,7 +88,7 @@
     * EPSG:7789 - 測地系「ITRF 2014」のこと。
 
 
-### CRS（座標参照系）
+### [CRS](https://en.wikipedia.org/wiki/Spatial_reference_system)（座標参照系）
 
 「経緯度」や「南北方向・東西方向にそれぞれ測ったリアルな距離」など、  
 ２次元の数値がどこを原点にしてどういう単位で（度 or メートル 等）  
