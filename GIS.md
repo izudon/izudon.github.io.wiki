@@ -30,7 +30,10 @@
 
 * [List of map projections - Wikipedia](https://en.wikipedia.org/wiki/List_of_map_projections)
   （[地図投影法の一覧](https://ja.wikipedia.org/wiki/地図投影法の一覧)）
+  * 120 [Equirectangular projection - Wikipedia](https://en.wikipedia.org/wiki/Equirectangular_projection)
+    （[正距円筒図法](https://ja.wikipedia.org/wiki/%E6%AD%A3%E8%B7%9D%E5%86%86%E7%AD%92%E5%9B%B3%E6%B3%95)）
   * 1569 [Mercator projection - Wikipedia](https://en.wikipedia.org/wiki/Mercator_projection)
+    （[メルカトル図法](https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%82%AB%E3%83%88%E3%83%AB%E5%9B%B3%E6%B3%95)）
   * 2005 [Web Mercator projection - Wikipedia](https://en.wikipedia.org/wiki/Web_Mercator_projection)
     by Google
 
