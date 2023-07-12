@@ -5,7 +5,7 @@
 ### ジオイドとは
 
 * [ジオイドとは | 国土地理院](https://www.gsi.go.jp/buturisokuchi/grageo_geoid.html)  
-  （平均海面を地球重力を法線としつつ延長することで得られる面）
+  （平均海面を地球重力方向を法線としつつ延長することで得られる面）
 
 [![](https://images-na.ssl-images-amazon.com/images/P/4022598522.09._PC__.jpg)]()
 
