@@ -87,6 +87,10 @@
 
 ### CRS（座標参照系）
 
+「経緯度」や「南北方向・東西方向にそれぞれ測ったリアルな距離」など、  
+２次元の数値がどこを原点にしてどういう単位で（度 or メートル 等）  
+測られたものなのかを示す通し番号。
+
 * [第1回　座標参照系（CRS）とは？](https://www.aeroasahi.co.jp/fun/column/19/#)
 * [第2回　座標参照系（CRS）とは？ - QGIS での CRS の選び方 -](https://www.aeroasahi.co.jp/fun/column/20/)
 * [第3回　座標参照系（CRS）とは？ - プロジェクトの CRS を地理座標系にすると -](https://www.aeroasahi.co.jp/fun/column/23/)
