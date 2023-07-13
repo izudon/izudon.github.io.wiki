@@ -2,6 +2,7 @@
 
 * ``yarn install`` 依存ライブラリ群の取得・展開
 * ``yarn add`` 依存ライブラリに追加
+* ``yarn add --dev`` ``npm i --dsave-dev`` と同じ。
 
 
 # ``yarn`` のバージョンを１以上にする
