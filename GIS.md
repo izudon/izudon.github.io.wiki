@@ -72,13 +72,13 @@
 ### 標準化
 
 * [ITRF](https://en.wikipedia.org/wiki/International_Terrestrial_Reference_System_and_Frame) - [国際地球基準座標系 - Wikipedia](https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E5%9C%B0%E7%90%83%E5%9F%BA%E6%BA%96%E5%BA%A7%E6%A8%99%E7%B3%BB)
-  * 各国で用いられている「測地系」に通し番号を振って、  
-    どこの国からでもわかりやすく使えるようにしたもの。
+  * 全球的に定義した「測地系」。  
+    数年に１回のペースで改定している。
     * 欧州の標準化団体
       [IERS](https://en.wikipedia.org/wiki/International_Earth_Rotation_and_Reference_Systems_Service)
       がメンテしている。
     * ちなみに「日本測地系2011（JDG2011）」は、  
-      ITRF94 と ITRF2008 を、地域を変えて貼り合わせている。
+      ITRF94 と ITRF2008 を、貼り合わせたもの。
 * [EPSG](https://en.wikipedia.org/wiki/EPSG_Geodetic_Parameter_Dataset)
   * 測地系にとどまらず、地球楕円体の定義など、  
     測地にまつわる様々な「決めごと」に通し番号を振って、  
