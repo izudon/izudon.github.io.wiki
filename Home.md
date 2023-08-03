@@ -31,7 +31,7 @@
   * [[MySQL]] / [[PostgreSQL]] / [[Redis]]
   * [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]] / [[Let's Encrypt]] / [[sendmail]]
   * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[22.04 LTS|Ubuntu 22.04 LTS]] / [[apt]] / [[deb]]  
-    [[運用設計]] / [[ssh]] / [[systemd]] / [[Bootable USB Making on Mac]]
+    [[運用設計]] / [[ssh]] / [[systemd]] / [[hostname]] / [[Bootable USB Making on Mac]]
 * [[機械学習]]
   * [[Python]] / [[Pillow]] / [[Matplotlib]] / [[NumPy]]
   * [[scikit-learn と TensorFlow による実践機械学習]]
