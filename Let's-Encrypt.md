@@ -18,12 +18,30 @@
 $ sudo apt install certbot
 ```
 
-## 証明書署名要求（CSR）の作成
+## 証明書と鍵の取得
 
 ```shell
-$ 
+$ sudo certbot certonly --standalone -d www.example.com
 ```
 
+* メールアドレスを聞かれる。
+* 瞬間 Port:80 を閉じてくれと言われる。
+  * Let's Encrypt 側（インターネット側）から Port:80 にアクセスして、  
+    何事かやっていると思われるので、パケットフィルタリングの設定は瞬間的にでも
+    開けておく必要があるはず。
+
+## nginx 等への設定
+
+```
+server {
+    :
+    ssl_certificate
+        /etc/letsencrypt/live/www.example.com/fullchain.pem;
+    ssl_certificate_key
+        /etc/letsencrypt/live/www.example.com/privkey.pem;
+    :
+}
+```
 
 # 資料
 
