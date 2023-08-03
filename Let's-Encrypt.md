@@ -10,8 +10,22 @@
    **証明書が取り寄せられ**、**自動更新も設定される**。
 1. あとは署名された証明書のパスをウェブサーバなどの設定ファイルで指定するだけ。
 
+# 具体
+
+## Certbot のインストール
+
+```shell
+$ sudo apt install certbot
+```
+
+## 証明書署名要求（CSR）の作成
+
+```shell
+$ 
+```
+
 
 # 資料
 
 * [はじめる - Let's Encrypt - フリーな SSL/TLS 証明書](https://letsencrypt.org/ja/getting-started/?utm_source=pocket_saves)
-* [Let’s Encryptの使い方〜SSL証明書の取得から更新の自動化まで〜 - karakaram-blog](https://www.karakaram.com/letsencrypt-usage/?utm_source=pocket_saves)
+* [Let’s Encryptの使い方〜SSL証明書の取得から更新の自動化まで〜 - karakaram-blog](https://www.karakaram.com/letsencrypt-usage/)
