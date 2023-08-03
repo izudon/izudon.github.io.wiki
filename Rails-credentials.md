@@ -1,7 +1,9 @@
 # 概要
 
 * Rails 5.2 より、ファイルツリー内に機密情報を保持しておける機能が加わった。
-* ``$ EDITOR=vi rails credentials:edit`` とやると、  
+* ```shell
+  $ EDITOR=vi rails credentials:edit
+  ```
   ``.gitignore`` された ``config/master.key`` によって 暗号化された  
   ``config/credentials.yml.enc`` に、機密内容を保存しておける。
 * 保存した値は、``Rails.application.credentials.some_key_name`` として、  
