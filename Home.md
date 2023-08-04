@@ -33,7 +33,7 @@
   * [[Emacs]] / [[Docker]] / [[rsvg-convert]] / [[ImageMagick]] / [[Let's Encrypt]] / [[sendmail]]
   * [[Ubuntu 20.04 LTS]] - [[Upgrade|do-release-upgrade]] / [[22.04 LTS|Ubuntu 22.04 LTS]]  
   * [[locale]] / [[hostname]] / [[systemd]] / [[deb]] / [[apt]] / [[ssh]]  
-  * [[運用設計]] / [[Bootable USB Making on Mac]]
+  * [[運用設計]] / [[Bootable USB Making on Mac]] / [[AWS]]
 * [[機械学習]]
   * [[Python]] / [[Pillow]] / [[Matplotlib]] / [[NumPy]]
   * [[scikit-learn と TensorFlow による実践機械学習]]
