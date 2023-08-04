@@ -4,6 +4,21 @@
 * ``yarn add`` 依存ライブラリに追加
 * ``yarn add --dev`` ``npm i --dsave-dev`` と同じ。
 
+# ``yarn`` をちゃんとインストールする
+
+**``yarn`` は npm のパッケージの一つだった**
+
+1. node 最新版を入れる
+   * [[node]] の項参照
+1. yarn を入れる
+   * ```shell
+     $ sudo npm install -g yarn
+     ```
+1. バージョン確認
+   * ```shell
+     $ yarn --version
+     1.22.19
+     ```
 
 # ``yarn`` のバージョンを１以上にする
 
