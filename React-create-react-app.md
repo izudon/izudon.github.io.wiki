@@ -16,11 +16,14 @@ $ yarn create react-app my-app
      $ yarn run eslint src/
      ```
 1. ``package.json`` に追記
+   ```
+   "scripts": {
+     :
+     "lint": "eslint ."
+   }
+   ```
    * ```
-     "scripts": {
-       :
-       "lint": "eslint ."
-     }
+     $ yarn lint
      ```
 
 # 資料
