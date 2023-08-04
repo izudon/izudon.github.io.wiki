@@ -19,12 +19,42 @@ $ yarn create react-app my-app
    ```
    "scripts": {
      :
-     "lint": "eslint ."
+     "lint": "eslint src/"
    }
    ```
    * ```
      $ yarn lint
      ```
+
+## Prettier を入れる
+
+1. npm インストール
+   ```shell
+   $ yarn add --dev prettier
+   ```
+   * ```shell
+     $ yarn run prettier --write src/
+     ```
+1. ``.prettierrc`` に設定
+   ```
+   {
+     "semi": true,
+     "trailingComma": none,
+     "singleQuote": false,
+     "printWidth": 80
+   }
+   ```
+1. ``package.json`` に追記
+   ```
+   "scripts": {
+     :
+     "prettier": "prettier --write src/"
+   }
+   ```
+   * ```
+     $ yarn prettier
+     ```
+
 
 # 資料
 
