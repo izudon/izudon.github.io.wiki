@@ -23,6 +23,10 @@
 
 [![](https://www.gsi.go.jp/common/000207803.png)](https://www.gsi.go.jp/buturisokuchi/grageo_geoid.html)
 
+* 2023.05.24
+  * [全国の標高新基準、公開へ　自動運転など対応―国土地理院：時事ドットコム](https://www.jiji.com/jc/article?k=2023052400938&g=eco)
+  * [標高の測り方を一新していきます―4年間にわたる国内初の全国の航空重力測量が終了― | 国土地理院](https://www.gsi.go.jp/buturisokuchi/buturisokuchi_202305.html)
+
 
 ## 測地系
 
