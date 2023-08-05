@@ -24,7 +24,8 @@
 * フロントエンド
   * [[JavaScript]] / [[Node]] / [[Node クックブック]]
   * [[npm]] / [[yarn]] / [[React]] / [[ESLint]] / [[Prettier]] / [[OAuth]]
-  * [[D3]] / [[Leaflet]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
+  * [[D3]] / [[D3 plus Leaflet]] / [[GeoJSON]] / [[TopoJSON]] / [[Leaflet to Mapbox]]
+  * [[Leaflet]] / [[MapLibre]]
   * [[インタラクティブ・データビジュアライゼーション]]
 * バックエンド
   * [[GitHub Pages]] / [[Jekyll]] - [[静的サイトジェネレータ]] / [[Markdown]] / [[Swift]]
