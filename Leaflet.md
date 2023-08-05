@@ -1,4 +1,4 @@
-# 最もシンプルなサンプル by CgatGPT
+# 最もシンプルなサンプル by ChatGPT
 
 ```html
 <!DOCTYPE html>
