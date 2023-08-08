@@ -2,6 +2,13 @@
 [![](https://images-na.ssl-images-amazon.com/images/P/B09X9JVR7Q.09._PC__.jpg)](https://amazon.jp/dp/B09X9JVR7Q)
 
 ```shell
+$ aws ec2 describe-route-tables ¥
+  --filters "Name=route-table-id, Values=${ROUTETBLID}" ¥
+  --query "RouteTables[].Routes"
+  --output table
+```
+
+```shell
 $ aws ec2 create-route-table ¥
   --vpc-id ${VPCID} ¥
   --tag-specifications 'ResourceType=route-table, Tags=[{Key=Name, value=aws-loadmap-public-route-table}]'
