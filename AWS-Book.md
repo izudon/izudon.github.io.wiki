@@ -3,6 +3,58 @@
 
 # 2.3 サーバの構築
 
+インスタンスの起動
+
+```shell
+$ aws ec2 run-instances ¥
+  --image-id ami-0e3861265a3a335cc ¥
+  --count 1
+  --instance-type t3.micro ¥
+  --security-group-ids ${SGRPID} ¥
+  --subnet-id ${PUBSUBNETID} ¥
+  --iam-instance-profile Name=aws-loadmap-ec2-instance-profile ¥
+  --block-device-mappings "DeviceName=/dev/xvda,Ebs={VolumeSize=8, DeleteOnTermination=true, VolumeType=gp3}" ¥
+  --tag-specifications "ResourceType=instance, Tags=[{Key=Name, Value=aws-loadmap-ec2-1}]"
+  profile Name=aws-
+```
+
+最新の Amazon Linux2 の AMI ID の確認。
+
+```shell
+$ aws ssm get-parameters ¥
+  --names /aws/service/ami-amazon-linux-latest/amzn2-ami-hvm-x86_64-gp2 ¥
+  --query "Parameters[].Value"
+```
+
+
+```shell
+$ aws iam get-instance-profile ¥
+  --instance-profile-name aws-loadmap-ec2-instance-profile ¥
+  --query "InstanceProfile.Roles[].[RoleName,AssumeRolePolicyDocument]"
+```
+
+```shell
+$ aws iam add-role-to-instance-profile ¥
+  --instance-profile-name aws-loadmap-ec2-instance-profile ¥
+  --role-name aws-loadmap-ec2-role
+```
+
+```shell
+$ aws iam create-instance-profile ¥
+  --instance-profile-name aws-loadmap-ec2-instance-profile
+```
+
+```shell
+$ aws iam list-attached-role-policies ¥
+  --role-name aws-loadmap-ec2-role
+```
+
+```shell
+$ aws iam attach-role-policy ¥
+  --role-name aws-loadmap-ec2-role ¥
+  --policy-arn arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore
+```
+
 ```shell
 $ aws iam create-role ¥
   --role-name aws-loadmap-ec2-role ¥
