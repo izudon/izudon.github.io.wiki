@@ -2,6 +2,15 @@
 [![](https://images-na.ssl-images-amazon.com/images/P/B09X9JVR7Q.09._PC__.jpg)](https://amazon.jp/dp/B09X9JVR7Q)
 
 ```shell
+$ aws ec2 modify-subnet-attribute ¥
+  --subnet-id ${SUBNETID1APUB} ¥
+  --map-public-ip-on-launch
+$ aws ec2 modify-subnet-attribute ¥
+  --subnet-id ${SUBNETID1CPUB} ¥
+  --map-public-ip-on-launch
+```
+
+```shell
 $ aws ec2 associate-route-table ¥
   --subnet-id ${SUBNETID1APUB} ¥
   --route-table-id ${ROUTETBLID} ¥
