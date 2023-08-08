@@ -5,11 +5,19 @@
 
 ## インスタンス
 
-### 確認
+### 状態確認
 
 ```shell
 $ aws ec2 describe-instance-status ¥
   --instance-ids ${INSTANCEID}
+```
+
+### インスタンスIDの確認
+
+```shell
+$ aws ec2 describe-instances ¥
+  --filters "Name=tag:Name, Values=aws-loadmap-ec2-1" ¥
+  --query "Reservations[].Instances[].InstanceId"
 ```
 
 ### 起動
