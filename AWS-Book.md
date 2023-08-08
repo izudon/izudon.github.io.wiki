@@ -1,6 +1,12 @@
 
 [![](https://images-na.ssl-images-amazon.com/images/P/B09X9JVR7Q.09._PC__.jpg)](https://amazon.jp/dp/B09X9JVR7Q)
 
+# 2.2 ネットワークの構築
+
+## 5. パブリックサブネットへの設定
+
+### EC2 起動時にパブリックIPアドレスを拾うよう設定
+
 ```shell
 $ aws ec2 modify-subnet-attribute ¥
   --subnet-id ${SUBNETID1APUB} ¥
@@ -10,6 +16,8 @@ $ aws ec2 modify-subnet-attribute ¥
   --map-public-ip-on-launch
 ```
 
+### パブリックサブネットへルートテーブルをアタッチ
+
 ```shell
 $ aws ec2 associate-route-table ¥
   --subnet-id ${SUBNETID1APUB} ¥
@@ -18,6 +26,10 @@ $ aws ec2 associate-route-table ¥
   --subnet-id ${SUBNETID1CPUB} ¥
   --route-table-id ${ROUTETBLID} ¥
 ```
+
+## 4. ルートテーブル
+
+### 確認 - ルート to インターネット
 
 ```shell
 $ aws ec2 describe-route-tables ¥
@@ -26,12 +38,16 @@ $ aws ec2 describe-route-tables ¥
   --output table
 ```
 
+### 作成 - ルート to インターネット
+
 ```shell
 $ aws ec2 create-route ¥
   --route-table-id ${ROUTETBLID} ¥
   --destination-cidr-block 0.0.0.0/0 ¥
   --gateway-id ${IGWYID}
 ```
+
+### 確認 - ルートテーブル
 
 ```shell
 $ aws ec2 describe-route-tables ¥
@@ -40,11 +56,17 @@ $ aws ec2 describe-route-tables ¥
   --output table
 ```
 
+### 作成 - ルートテーブル
+
 ```shell
 $ aws ec2 create-route-table ¥
   --vpc-id ${VPCID} ¥
   --tag-specifications 'ResourceType=route-table, Tags=[{Key=Name, value=aws-loadmap-public-route-table}]'
 ```
+
+## 3. インターネットゲートウェイ
+
+### 作成
 
 ```shell
 $ aws ec2 attach-internet-gateway ¥
@@ -52,11 +74,19 @@ $ aws ec2 attach-internet-gateway ¥
   --vpc-id ${VPCID}
 ```
 
+## 2. サブネット
+
+### 確認
+
 ```shell
 $ aws ec2 describe-subnets ¥
   --filters "Name=vpc-id, Values=${VPCID}" ¥
   --query "Subnets[].[Tags.CidrBlock]"
 ```
+
+### 作成
+
+#### プライベートサブネット on 1c
 
 ```shell
 $ aws ec2 create-subnet ¥
@@ -66,6 +96,8 @@ $ aws ec2 create-subnet ¥
   --tag-specifications 'ResourceType=subnet, Tags=[{Key=Name, Value=aws-loadmap-private-subnet-c'
 ```
 
+#### プライベートサブネット on 1a
+
 ```shell
 $ aws ec2 create-subnet ¥
   --vpc-id ${VPCID} ¥
@@ -73,6 +105,8 @@ $ aws ec2 create-subnet ¥
   --cidr-block 10.0.10.0/24
   --tag-specifications 'ResourceType=subnet, Tags=[{Key=Name, Value=aws-loadmap-private-subnet-a'
 ```
+
+#### パブリックサブネット on 1c
 
 ```shell
 $ aws ec2 create-subnet ¥
@@ -82,6 +116,8 @@ $ aws ec2 create-subnet ¥
   --tag-specifications 'ResourceType=subnet, Tags=[{Key=Name, Value=aws-loadmap-public-subnet-c'
 ```
 
+#### パブリックサブネット on 1a
+
 ```shell
 $ aws ec2 create-subnet ¥
   --vpc-id ${VPCID} ¥
@@ -89,6 +125,10 @@ $ aws ec2 create-subnet ¥
   --cidr-block 10.0.0.0/24 ¥
   --tag-specifications 'ResourceType=subnet, Tags=[{Key=Name, Value=aws-loadmap-public-subnet-a}]'
 ```
+
+## 1. VPC
+
+### 確認
 
 ```shell
 $ aws ec2 describe-vpcs ¥
@@ -100,12 +140,16 @@ $ aws ec2 describe-vpcs ¥
 $ aws ec2 describe-vpcs
 ```
 
+### 作成
+
 ```shell
 $ aws ec2 create-vpc ¥
   --cidr-block 10.0.0.0/16 ¥
   --tag-specifications 'ResourceType=vpc, Tags=[{Key=Name, Value=aws-loadmap-vpc}]'
 ```
 
+
+# 2.1 構築の基本
 
 ## エラーメッセージへの対処：
 
