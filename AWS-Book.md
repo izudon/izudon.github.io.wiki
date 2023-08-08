@@ -17,3 +17,20 @@ $ aws ec2 create-vpc ¥
   --cidr-block 10.0.0.0/16 ¥
   --tag-specifications 'ResourceType=vpc, Tags=[{Key=Name, Value=aws-loadmap-vpc}]'
 ```
+
+
+## エラーメッセージへの対処：
+
+1. permission denied
+   * IAMロールやIAMポリシなどの設定を確認。
+1. usage:
+   * スペースの有無やスペルミスなどを確認。
+1. 500
+   * 権限の不足、時間経過による権限の揮発などがないか確認。
+
+## 本書籍チュートリアルにて実施すること：
+
+1. ネットワークの構築
+1. サーバの構築
+1. データベースの構築
+
