@@ -18,12 +18,6 @@ $ aws ec2 create-subnet ¥
 ```
 
 ```shell
-$ aws ec2 create-subnet ¥
-  --vpc-id ${VPCID} ¥
-  --availability-zone ap-northeast-1a
-```
-
-```shell
 $ aws ec2 describe-vpcs ¥
   --filters "Name=tag:Name,Values=aws-loadmap-vpc" ¥
   --query "Vpcs[].[State,VpcId]"
