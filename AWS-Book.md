@@ -37,17 +37,23 @@ $ aws ssm get-parameters ¥
 
 ## インスタンスプロファイル
 
+### 確認
+
 ```shell
 $ aws iam get-instance-profile ¥
   --instance-profile-name aws-loadmap-ec2-instance-profile ¥
   --query "InstanceProfile.Roles[].[RoleName,AssumeRolePolicyDocument]"
 ```
 
+### IAM ロール の 引渡し
+
 ```shell
 $ aws iam add-role-to-instance-profile ¥
   --instance-profile-name aws-loadmap-ec2-instance-profile ¥
   --role-name aws-loadmap-ec2-role
 ```
+
+### 作成
 
 ```shell
 $ aws iam create-instance-profile ¥
