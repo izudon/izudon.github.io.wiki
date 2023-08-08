@@ -3,6 +3,16 @@
 
 
 ```shell
+$ aws ec2 describe-vpcs ¥
+  --filters "Name=tag:Name,Values=aws-loadmap-vpc" ¥
+  --query "Vpcs[].[State,VpcId]"
+```
+
+```shell
+$ aws ec2 describe-vpcs
+```
+
+```shell
 $ aws ec2 create-vpc ¥
   --cidr-block 10.0.0.0/16 ¥
   --tag-specifications 'ResourceType=vpc, Tags=[{Key=Name, Value=aws-loadmap-vpc}]'
