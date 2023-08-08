@@ -4,6 +4,22 @@
 ```shell
 $ aws ec2 create-subnet ¥
   --vpc-id ${VPCID} ¥
+  --availability-zone ap-northeast-1c ¥
+  --cidr-block 10.0.1.0/24
+  --tag-specifications 'ResourceType=subnet, Tags=[{Key=Name, Value=aws-loadmap-public-subnet-c'
+```
+
+```shell
+$ aws ec2 create-subnet ¥
+  --vpc-id ${VPCID} ¥
+  --availability-zone ap-northeast-1a ¥
+  --cidr-block 10.0.0.0/24 ¥
+  --tag-specifications 'ResourceType=subnet, Tags=[{Key=Name, Value=aws-loadmap-public-subnet-a}]'
+```
+
+```shell
+$ aws ec2 create-subnet ¥
+  --vpc-id ${VPCID} ¥
   --availability-zone ap-northeast-1a
 ```
 
