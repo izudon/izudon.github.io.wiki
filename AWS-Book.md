@@ -4,6 +4,20 @@
 ```shell
 $ aws ec2 describe-route-tables ¥
   --filters "Name=route-table-id, Values=${ROUTETBLID}" ¥
+  --query "RouteTables[].Routes" ¥
+  --output table
+```
+
+```shell
+$ aws ec2 create-route ¥
+  --route-table-id ${ROUTETBLID} ¥
+  --destination-cidr-block 0.0.0.0/0 ¥
+  --gateway-id ${IGWYID}
+```
+
+```shell
+$ aws ec2 describe-route-tables ¥
+  --filters "Name=route-table-id, Values=${ROUTETBLID}" ¥
   --query "RouteTables[].Routes"
   --output table
 ```
