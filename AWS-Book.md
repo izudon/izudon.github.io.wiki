@@ -1,6 +1,11 @@
 
 [![](https://images-na.ssl-images-amazon.com/images/P/B09X9JVR7Q.09._PC__.jpg)](https://amazon.jp/dp/B09X9JVR7Q)
 
+```shell
+$ aws ec2 create-subnet ¥
+  --vpc-id ${VPCID} ¥
+  --availability-zone ap-northeast-1a
+```
 
 ```shell
 $ aws ec2 describe-vpcs ¥
