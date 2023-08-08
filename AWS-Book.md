@@ -4,6 +4,34 @@
 # 2.3 サーバの構築
 
 ```shell
+$ aws iam create-role ¥
+  --role-name aws-loadmap-ec2-role ¥
+  --assume-role-policy-document file://ec2-role-trust-policy.json
+```
+
+``ec2-role-trust-policy.json``
+```
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": { "Service": "ec2.amazonaws.com" },
+      "Action": "sts:AssumeRole"
+    }
+  ]
+}
+```
+
+```shell
+$ aws ec2 authorize-security-group-ingress ¥
+  --group-id ${SGRPID} ¥
+  --protocol tcp ¥
+  --port 80 ¥
+  --cidr ${読者のパブリックIP}/32
+```
+
+```shell
 $ aws ec2 create-security-group ¥
   --description "Security group for aws loadmap ec2" ¥
   --group-name "aws-loadmap-ec2-sg" ¥
