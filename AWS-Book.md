@@ -3,7 +3,16 @@
 
 # 2.3 サーバの構築
 
-インスタンスの起動
+## インスタンス
+
+### 確認
+
+```shell
+$ aws ec2 describe-instance-status ¥
+  --instance-ids ${INSTANCEID}
+```
+
+### 起動
 
 ```shell
 $ aws ec2 run-instances ¥
@@ -18,7 +27,7 @@ $ aws ec2 run-instances ¥
   profile Name=aws-
 ```
 
-最新の Amazon Linux2 の AMI ID の確認。
+### 最新の Amazon Linux2 の AMI ID の確認
 
 ```shell
 $ aws ssm get-parameters ¥
@@ -26,6 +35,7 @@ $ aws ssm get-parameters ¥
   --query "Parameters[].Value"
 ```
 
+## インスタンスプロファイル
 
 ```shell
 $ aws iam get-instance-profile ¥
@@ -44,10 +54,16 @@ $ aws iam create-instance-profile ¥
   --instance-profile-name aws-loadmap-ec2-instance-profile
 ```
 
+## IAM ロール
+
+### 確認
+
 ```shell
 $ aws iam list-attached-role-policies ¥
   --role-name aws-loadmap-ec2-role
 ```
+
+### IAM ロール に 権限 を 設定
 
 ```shell
 $ aws iam attach-role-policy ¥
@@ -55,11 +71,15 @@ $ aws iam attach-role-policy ¥
   --policy-arn arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore
 ```
 
+### IAM ロール を IAM ポリシー から 作成
+
 ```shell
 $ aws iam create-role ¥
   --role-name aws-loadmap-ec2-role ¥
   --assume-role-policy-document file://ec2-role-trust-policy.json
 ```
+
+### IAM ポリシー プロファイルの作成
 
 ``ec2-role-trust-policy.json``
 ```
@@ -75,6 +95,10 @@ $ aws iam create-role ¥
 }
 ```
 
+## セキュリティグループ
+
+### 確認
+
 ```shell
 $ aws ec2 authorize-security-group-ingress ¥
   --group-id ${SGRPID} ¥
@@ -82,6 +106,8 @@ $ aws ec2 authorize-security-group-ingress ¥
   --port 80 ¥
   --cidr ${読者のパブリックIP}/32
 ```
+
+### 作成
 
 ```shell
 $ aws ec2 create-security-group ¥
