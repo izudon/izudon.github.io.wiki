@@ -1,6 +1,17 @@
 
 [![](https://images-na.ssl-images-amazon.com/images/P/B09X9JVR7Q.09._PC__.jpg)](https://amazon.jp/dp/B09X9JVR7Q)
 
+# 2.3 サーバの構築
+
+```shell
+$ aws ec2 create-security-group ¥
+  --description "Security group for aws loadmap ec2" ¥
+  --group-name "aws-loadmap-ec2-sg" ¥
+  --vpc-id "${VPCID}" ¥
+  --tag-specifications "ResourceType=security-group, Tags=[{Key=Name, Value=aws-loadmap-ec2-sg}]"
+```
+
+
 # 2.2 ネットワークの構築
 
 ## 5. パブリックサブネットへの設定
