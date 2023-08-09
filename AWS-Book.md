@@ -92,27 +92,27 @@ $ aws ec2 create-launch-template ¥
   "InstanceType": "t3.micro",
   "BlockDeviceMappings": [
     {
-	  "DeviceName": "/dev/xvda",
-	  "Ebs": {
-	    "VolumeSize": 8,
-		"DeleteOnTermination": true,
-		"VolumeType": "gp3"
-	  }
-	}
+      "DeviceName": "/dev/xvda",
+      "Ebs": {
+        "VolumeSize": 8,
+        "DeleteOnTermination": true,
+        "VolumeType": "gp3"
+      }
+    }
   ],
   "SecurityGroupIds": [
     "${SGRPID}"
   ],
   "TagSpecifications": [
     {
-	  "ResourceType": "instance",
-	  "Tags": [
-	    {
-		  "Key": "Name",
-		  "Value": "aws-loadmap-asg-instance"
-		}
-	  ]
-	}
+      "ResourceType": "instance",
+      "Tags": [
+        {
+          "Key": "Name",
+          "Value": "aws-loadmap-asg-instance"
+        }
+      ]
+    }
   ]
 }
 ```
