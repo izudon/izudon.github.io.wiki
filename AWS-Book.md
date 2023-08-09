@@ -29,16 +29,16 @@ $ aws rds describe-db-subnet-groups ¥
     "DBSubnetGroups": [
       {
         :
-        "SubnetGroupStatus": "Complete",  //<- 確認
+        "SubnetGroupStatus": "Complete",	//<- 確認                             
         "Subnets": [
-        {
-          :
-          "SubnetStatus": "Active"  //<- 確認
-        }
-        {
-          :
-          "SubnetStatus": "Active"  //<- 確認
-        }
+          {
+            :
+            "SubnetStatus": "Active"  //<- 確認                                   
+          },
+          {
+            :
+            "SubnetStatus": "Active"  //<- 確認                                   
+          }
         ],
         :
       }
