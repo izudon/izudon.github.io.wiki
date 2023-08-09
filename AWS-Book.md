@@ -3,7 +3,241 @@
 
 # 2.3 サーバの構築
 
-## インスタンス
+### EIP を EC2 インスタンスに関連付け
+
+```shell
+$ aws ec2 associate-address ¥
+  --instance-id ${ec2-1 のインスタンスID} ¥
+  --allocation-id ${eip-1 の AllocationId}
+$ aws ec2 associate-address ¥
+  --instance-id ${ec2-2 のインスタンスID} ¥
+  --allocation-id ${eip-2 の AllocationId}
+```
+
+### EIP を **AWSアカウントに** 割当
+
+```shell
+$ aws ec2 allocate-address ¥
+  --tag-specifications "ResourceType=elastic-ip, Tags=[{Key=Name, Value=aws-loadmap-eip-1}]"
+$ aws ec2 allocate-address ¥
+  --tag-specifications "ResourceType=elastic-ip, Tags=[{Key=Name, Value=aws-loadmap-eip-2}]"
+```
+
+* ``PublicIp``, ``AllocationId`` の値をメモ。
+
+
+```
+http://aws-loadmap-alb-123456789.ap-notheast-1.elb.amazon.aws.com
+```
+
+```shell
+$ aws slbv2 describe-load-balancers ¥
+  --names aws-loadmap-alb ¥
+  --query LoadBalancers[].DNSName
+```
+
+```shell
+$ aws slbv2 describe-target-health ¥
+  --target-group-arn ${TGARN}
+```
+
+## リスナ
+
+### 作成
+
+```shell
+$ aws elbv2 create-listener ¥
+  --load-balancer-arn ${ALBARN} ¥
+  --protocol HTTP ¥
+  --port 80 ¥
+  --default-actions Type=forward,TargetGroupArn=${TGARN}
+```
+
+## ターゲットグループ
+
+### インスタンス２台の登録
+
+```shell
+$ aws elbv2 register-targets ¥
+  --target-group-arn ${TGARN} ¥
+  --targets Id=${INSTANCEID1} Id=${INSTANCEID2}
+```
+
+### 確認
+
+```shell
+$ aws elbv2 describe-target-groups ¥
+  --names aws-loadmap-alb-tg ¥
+  --query TargetGroups[].TargetGroupArn
+```
+
+### 作成
+
+```shell
+$ aws elbv2 create-target-group ¥
+  --name aws-loadmap-alb-tg ¥
+  --protocol HTTP ¥
+  --port 80
+  --vpc-id "${VPCID}" ¥
+  --health-check-interval-seconds 10 ¥
+  --health-check-timeout-seconds 3 ¥
+  --healty-threshold-count 2 ¥
+  --tags Key=Name,Value=aws-loadmap-alb-sg
+```
+
+## ALB
+
+### 確認
+
+```shell
+$ aws slbv2 describe-load-balancers ¥
+  --names aws-loadmap-alb ¥
+  --query "LoadBalancers[].[LoadBalancerArn,State]"
+```
+
+### 作成
+
+```shell
+$ aws elbv2 create-load-balancer ¥
+  --name aws-loadmap-alb ¥
+  --subnets ${PUBSUBID1A} ${PUBSUBID1C} ¥
+  --security-groups ${ALBSGID} ¥
+  --tags Key=Name,Value=aws-loadmap-alb
+```
+
+* 10分ほどかかる。
+
+### セキュリティグループの作成
+
+```shell
+$ aws ec2 authorize-security-group-ingress ¥
+  --group-id ${SGRPID} ¥
+  --protocol tcp ¥
+  --port 80 ¥
+  --source-group ${ALBSGID}
+```
+
+```shell
+$ aws ec2 authorize-security-group-ingress ¥
+  --group-id ${ALBSGID} ¥
+  --protocol tcp ¥
+  --port 80 ¥
+  --cidr ${読者のパブリックIP}/32
+```
+
+```shell
+$ aws ec2 create-security-group ¥
+  --description "Security group for aws loadmap alb" ¥
+  --group-name "aws-loadmap-alb-sg" ¥
+  --vpc-id "${VPCID}" ¥
+  --tag-specifications "ResourceType=security-group, Tags=[{Key=Name, Value=aws-loadmap-alb-sg}]"
+```
+
+```shell
+$ aws ssm start-session --target i-xxxxxxxxxxxxxx
+```
+
+## 7. AMI イメージから EC2（２台目）を起動
+
+```shell
+$ aws ec2 run-instances ¥
+  --image-id ${AMIID} ¥
+  --count 1 ¥
+  --instance-type t3.micro ¥
+  --security-group-ids ${SGRPID} ¥
+  --subnet-id ${PUBSUBNETID} ¥
+  --iam-instance-profile Name=aws-loadmap-ec2-instance-profile ¥
+  --block-device-mappings "DeviceName=/dev/xvdz, Ebs={VolumeSize=8, DeleteOnTermination=true, VolumeType=gp3}" ¥
+  --tag-specifications "ResourceType=instance, Tags=[{Key=Name, Value=aws-loadmap-ec2-2}]"
+```
+
+## 6. AMI の 取得
+
+### イメージ ID の 確認
+
+```shell
+$ aws ec2 describe-images ¥
+  --filters "Name=tag:Name, Values=aws-loadmap-ec2-ami" ¥
+  --query "Images[].ImageId"
+```
+
+### 状態の確認
+
+```shell
+$ aws ec2 describe-images ¥
+  --filters "Name=tag:Name, Values=aws-loadmap-ec2-ami" ¥
+  --query "Images[].State"
+```
+
+### AMI イメージ の 作成
+
+```shell
+$ aws ec2 create-image ¥
+  --instance-id ${INSTANCEID} ¥
+  --name "aws-loadmap-ec2-ami" ¥
+  --description "AMI for aws loadmap" ¥
+  --tag-specifications "ResourceType=image, Tags=[{Key=Name, Value=aws-loadmap-ec2-ami}]"
+```
+
+## 5. Webサーバの起ち上げ
+
+### ブラウザから確認
+
+```
+http://x.x.x.x
+```
+
+### パブリック IP アドレスの確認
+
+```shell
+$ aws ec2 describe-instances ¥
+  --instance-ids ${INSTANCEID} ¥
+  --query "Reservations[].Instances[].PublicIpAddress"
+```
+
+### Apache の起動と退出
+
+```shell
+$ exit
+```
+
+```shell
+$ sudo systemctl start httpd
+```
+
+### Apache の インストール
+
+```shell
+$ sudo yum install -y httpd
+```
+
+```shell
+$ sudo yum update -y
+```
+
+### IP アドレスの確認
+
+```shell
+$ ip addr show eth0
+```
+
+### 起動した EC2 に接続
+
+```shell
+$ aws ssm start-session ¥
+  --target ${INSTANCEID}
+```
+
+## 4. インスタンス
+
+### インスタンス ID の 確認
+
+```shell
+$ aws ec2 describe-instances ¥
+  --instance-ids ${INSTANCEID} ¥
+  --query "Reservations[].Instances[].PrivateAddress" ¥
+  [ "10.0.x.x" ]
+```
 
 ### 状態確認
 
@@ -43,7 +277,7 @@ $ aws ssm get-parameters ¥
   --query "Parameters[].Value"
 ```
 
-## インスタンスプロファイル
+## 3. インスタンスプロファイル
 
 ### 確認
 
@@ -68,7 +302,7 @@ $ aws iam create-instance-profile ¥
   --instance-profile-name aws-loadmap-ec2-instance-profile
 ```
 
-## IAM ロール
+## 2. IAM ロール
 
 ### 確認
 
@@ -109,7 +343,7 @@ $ aws iam create-role ¥
 }
 ```
 
-## セキュリティグループ
+## 1. セキュリティグループ
 
 ### 確認
 
