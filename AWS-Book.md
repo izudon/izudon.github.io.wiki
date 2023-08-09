@@ -3,7 +3,40 @@
 
 # ``2.4`` データベースの構築
 
+## 3. Aurora クラスター
+
+### 確認
+
+```shell
+$ aws rds describe-db-clusters ¥
+  --db-cluster-identifier aws-loadmap-aurora-cluster
+```
+
+### 作成
+
+```shell
+$ aws rds create-db-cluster ¥
+  --db-cluster-identifier aws-loadmap-aurora-cluster ¥
+  --engine aurora-mysql ¥
+  --engine-version 8.0 ¥
+  --master-username ${user-name} ¥
+  --master-user-password ${password} ¥
+  --db-subnet-group-name aws-loadmap-rds-subnet-group ¥
+  --vpc-security-group-ids ${DBSGID} ¥
+  --tags "Key=Name, Value=aws-loadmap-aurora-cluster"
+```
+
 ## 2. セキュリティグループ
+
+### ルールの追加
+
+```shell
+$ aws ec2 authorize-security-group-ingress ¥
+  --group-id ${DBSGID} ¥
+  --protocol tcp ¥
+  --port 3306 ¥
+  --source-group ${EC2SGID}
+```
 
 ### 作成
 
