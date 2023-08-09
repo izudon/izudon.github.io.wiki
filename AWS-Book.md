@@ -12,6 +12,19 @@ $ aws rds describe-db-clusters ¥
   --db-cluster-identifier aws-loadmap-aurora-cluster
 ```
 
+* ```
+  {
+    "DBClusters": [
+      :
+      "Status": "available",  //<- 確認
+        :
+        "Endpoint": "aws-loadmap-aurora-cluster.XXX.ap-northeast-1.rds.amazonaws.com",  //<- 確認
+        "ReaderEndpoint": "aws-loadmap-aurora-cluster.XXX.ap-northeast-1.rds.amazonaws.com",  //<- 確認
+        :
+    ]
+  }
+  ```
+
 ### 作成
 
 ```shell
