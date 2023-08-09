@@ -197,12 +197,19 @@ $ aws ec2 create-route-table ¥
 
 ## 3. インターネットゲートウェイ
 
-### 作成
+### VLC に 適用
 
 ```shell
 $ aws ec2 attach-internet-gateway ¥
   --internet-gateway-id ${IGWYID} ¥
   --vpc-id ${VPCID}
+```
+
+### 作成
+
+```shell
+$ aws ec2 create-internet-gateway ¥
+  --tag-specifications 'ResourceType=internet-gateway, Tags=[{Key=Name, Value=aws-loadmap-igw}]'
 ```
 
 ## 2. サブネット
@@ -222,7 +229,7 @@ $ aws ec2 describe-subnets ¥
 ```shell
 $ aws ec2 create-subnet ¥
   --vpc-id ${VPCID} ¥
-  --availability-zone ap-northeast-1c ¥
+  --availability-zone ap-northeast-1c 
   --cidr-block 10.0.11.0/24
   --tag-specifications 'ResourceType=subnet, Tags=[{Key=Name, Value=aws-loadmap-private-subnet-c'
 ```
@@ -232,7 +239,7 @@ $ aws ec2 create-subnet ¥
 ```shell
 $ aws ec2 create-subnet ¥
   --vpc-id ${VPCID} ¥
-  --availability-zone ap-northeast-1a ¥
+  --availability-zone ap-northeast-1a 
   --cidr-block 10.0.10.0/24
   --tag-specifications 'ResourceType=subnet, Tags=[{Key=Name, Value=aws-loadmap-private-subnet-a'
 ```
