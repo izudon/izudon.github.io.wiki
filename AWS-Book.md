@@ -158,6 +158,8 @@ $ aws slbv2 describe-load-balancers ¥
   --query LoadBalancers[].DNSName
 ```
 
+## 10. ターゲットグループ
+
 ### ヘルスチェック
 
 ```shell
@@ -166,6 +168,8 @@ $ aws slbv2 describe-target-health ¥
 ```
 
 ### リスナの作成
+
+* リスナ＝どのような通信をターゲットグループに転送するのかの設定
 
 ```shell
 $ aws elbv2 create-listener ¥
@@ -182,8 +186,6 @@ $ aws elbv2 register-targets ¥
   --target-group-arn ${TGARN} ¥
   --targets Id=${INSTANCEID1} Id=${INSTANCEID2}
 ```
-
-## 10. ターゲットグループ
 
 ### 確認
 
