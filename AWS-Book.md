@@ -3,6 +3,58 @@
 
 # ``2.4`` データベースの構築
 
+## 2. セキュリティグループ
+
+### 作成
+
+```shell
+$ aws ec2 create-securitypgroup ¥
+  --description "Security group for aws loadmap aurora" ¥
+  --group-name "aws-loadmap-aurora-sg" ¥
+  --vpc-id "${VPCID}" ¥
+  --tag-specifications "ResourceType=security-group, Tags=[{Key=Name, Value=aws-loadmap-aurora-sg}]"
+```
+
+## 1. サブネットグループ
+
+### 確認
+
+```shell
+$ aws rds describe-db-subnet-groups ¥
+  --db-subnet-group-name aws-loadmap-rds-subnet-group
+```
+
+* ```
+  {
+    "DBSubnetGroups": [
+      {
+        :
+        "SubnetGroupStatus": "Complete",  //<- 確認
+        "Subnets": [
+        {
+          :
+          "SubnetStatus": "Active"  //<- 確認
+        }
+        {
+          :
+          "SubnetStatus": "Active"  //<- 確認
+        }
+        ],
+        :
+      }
+    ]
+  }
+  ```
+
+
+### 作成
+
+```shell
+$ aws rds create-db-subnet-group ¥
+  --db-subnet-group-name aws-loadmap-rds-subnet-group ¥
+  --db-subnet-group-description "Rds subnet group for aws loadmap" ¥
+  --subnet-ids '["${PRVSUBID1A}","${PRVSUBID1C}"]'
+```
 
 
 # ``2.3`` サーバの構築
