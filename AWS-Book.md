@@ -1,11 +1,11 @@
 
 [![](https://images-na.ssl-images-amazon.com/images/P/B09X9JVR7Q.09._PC__.jpg)](https://amazon.jp/dp/B09X9JVR7Q)
 
-# 2.4 データベースの構築
+# ``2.4`` データベースの構築
 
 
 
-# 2.3 サーバの構築
+# ``2.3`` サーバの構築
 
 ## 14. Auto Scaling グループ
 
@@ -496,7 +496,7 @@ $ aws ec2 create-security-group ¥
 ```
 
 
-# 2.2 ネットワークの構築
+# ``2.2`` ネットワークの構築
 
 ## 5. パブリックサブネットへの設定
 
@@ -651,7 +651,7 @@ $ aws ec2 create-vpc ¥
 ```
 
 
-# 2.1 構築の基本
+# ``2.1`` 構築の基本
 
 ## エラーメッセージへの対処：
 
