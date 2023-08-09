@@ -1,8 +1,121 @@
 
 [![](https://images-na.ssl-images-amazon.com/images/P/B09X9JVR7Q.09._PC__.jpg)](https://amazon.jp/dp/B09X9JVR7Q)
 
+# 2.4 データベースの構築
+
+
+
 # 2.3 サーバの構築
 
+## 14. Auto Scaling グループ
+
+### 予定数０にして終了（節約のため）
+
+```shell
+$ aws autoscaling update-auto-scaling-group ¥
+  --auto-scaling-group-name aws-loadmap-asg ¥
+  --min-size 0 ¥
+  --desired-capacity 0
+```
+
+### 確認
+
+```shell
+$ aws ec2 describe-instances ¥
+  --query "Reservations[].Instances[].InstanceId" ¥
+  --filter "Name=instance-state-code,Values=16"
+```
+
+### 予定数５に変更
+
+```shell
+$ aws autoscaling update-auto-scaling-group ¥
+  --auto-scaling-group-name aws-loadmap-asg ¥
+  --max-size 5 ¥
+  --desired-capacity 5
+```
+
+### 確認
+
+```shell
+$ aws ec2 describe-instances ¥
+  --query "Reservations[].Instances[].InstanceId" ¥
+  --filter "Name=instance-state-code,Values=16"
+```
+
+### 予定数２で起動
+
+```shell
+$ aws autoscaling create-auto-scaling-group ¥
+  --launch-template LaunchTemplateId=${LTMPLTID},Version='$Latest' ¥
+  --auto-scaling-group-name aws-loadmap-asg ¥
+  --min-size 1 ¥
+  --desired-capacity 2 ¥
+  --max-size 2 ¥
+  --vpc-zone-identifier "${PUBSUBID1A}, ${PUBSUBID1C}"
+```
+
+## 13. 起動テンプレート
+
+### ID の 確認
+
+```shell
+$ aws ec2 describe-launch-templates ¥
+  --launch-template-names aws-loadmap-template ¥
+  --query "LaunchTemplates[].LaunchTemplateId"
+```
+
+* ```
+  [
+    "lt-xxxxxxxxxxxxx"
+  ]
+  ```
+
+### 作成
+
+```shell
+$ aws ec2 create-launch-template ¥
+  --launch-template-name aws-loadmap-template ¥
+  --launch-template-data file://launch-template.json
+```
+
+### 設定ファイル
+
+``launch-template.json``
+
+```
+{
+  "IamInstanceProfile": {
+    "Name": "ami-loadmap-ec2-instance-profile"
+  },
+  "ImageId": "ami-0e3861265a3a335cc",
+  "InstanceType": "t3.micro",
+  "BlockDeviceMappings": [
+    {
+	  "DeviceName": "/dev/xvda",
+	  "Ebs": {
+	    "VolumeSize": 8,
+		"DeleteOnTermination": true,
+		"VolumeType": "gp3"
+	  }
+	}
+  ],
+  "SecurityGroupIds": [
+    "${SGRPID}"
+  ],
+  "TagSpecifications": [
+    {
+	  "ResourceType": "instance",
+	  "Tags": [
+	    {
+		  "Key": "Name",
+		  "Value": "aws-loadmap-asg-instance"
+		}
+	  ]
+	}
+  ]
+}
+```
 
 ## 12. EIP
 
