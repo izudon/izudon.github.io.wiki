@@ -107,7 +107,9 @@ $ aws elbv2 create-load-balancer ¥
 
 * 10分ほどかかる。
 
-### セキュリティグループの作成
+## セキュリティグループ
+
+### ALB -> EC2 接続を許可（セキュリティグループで）
 
 ```shell
 $ aws ec2 authorize-security-group-ingress ¥
@@ -117,6 +119,8 @@ $ aws ec2 authorize-security-group-ingress ¥
   --source-group ${ALBSGID}
 ```
 
+### 読者 -> ALB 接続を許可（IPアドレスで）
+
 ```shell
 $ aws ec2 authorize-security-group-ingress ¥
   --group-id ${ALBSGID} ¥
@@ -124,6 +128,8 @@ $ aws ec2 authorize-security-group-ingress ¥
   --port 80 ¥
   --cidr ${読者のパブリックIP}/32
 ```
+
+### セキュリティグループ（ALB用）の作成
 
 ```shell
 $ aws ec2 create-security-group ¥
@@ -133,11 +139,11 @@ $ aws ec2 create-security-group ¥
   --tag-specifications "ResourceType=security-group, Tags=[{Key=Name, Value=aws-loadmap-alb-sg}]"
 ```
 
+## 7. AMI イメージから EC2（２台目）を起動
+
 ```shell
 $ aws ssm start-session --target i-xxxxxxxxxxxxxx
 ```
-
-## 7. AMI イメージから EC2（２台目）を起動
 
 ```shell
 $ aws ec2 run-instances ¥
