@@ -3,6 +3,9 @@
 
 # 2.3 サーバの構築
 
+
+## 12. EIP
+
 ### EIP を EC2 インスタンスに関連付け
 
 ```shell
@@ -26,9 +29,15 @@ $ aws ec2 allocate-address ¥
 * ``PublicIp``, ``AllocationId`` の値をメモ。
 
 
+## 11. ブラウザから確認
+
+### ブラウザから確認
+
 ```
 http://aws-loadmap-alb-123456789.ap-notheast-1.elb.amazon.aws.com
 ```
+
+### DNS名の確認
 
 ```shell
 $ aws slbv2 describe-load-balancers ¥
@@ -36,14 +45,14 @@ $ aws slbv2 describe-load-balancers ¥
   --query LoadBalancers[].DNSName
 ```
 
+### ヘルスチェック
+
 ```shell
 $ aws slbv2 describe-target-health ¥
   --target-group-arn ${TGARN}
 ```
 
-## リスナ
-
-### 作成
+### リスナの作成
 
 ```shell
 $ aws elbv2 create-listener ¥
@@ -53,8 +62,6 @@ $ aws elbv2 create-listener ¥
   --default-actions Type=forward,TargetGroupArn=${TGARN}
 ```
 
-## ターゲットグループ
-
 ### インスタンス２台の登録
 
 ```shell
@@ -62,6 +69,8 @@ $ aws elbv2 register-targets ¥
   --target-group-arn ${TGARN} ¥
   --targets Id=${INSTANCEID1} Id=${INSTANCEID2}
 ```
+
+## 10. ターゲットグループ
 
 ### 確認
 
@@ -85,7 +94,7 @@ $ aws elbv2 create-target-group ¥
   --tags Key=Name,Value=aws-loadmap-alb-sg
 ```
 
-## ALB
+## 9. ALB
 
 ### 確認
 
@@ -107,7 +116,7 @@ $ aws elbv2 create-load-balancer ¥
 
 * 10分ほどかかる。
 
-## セキュリティグループ
+## 8. セキュリティグループ（ALB用）
 
 ### ALB -> EC2 接続を許可（セキュリティグループで）
 
