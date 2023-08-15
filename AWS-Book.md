@@ -3,7 +3,50 @@
 
 # ``2.4`` データベースの構築
 
-## 3. ＤＢクラスター
+## 5. MySQL のインストールと起動
+
+```shell
+$ sudo yum install -y mysql
+```
+
+## 4. インスタンス
+
+### 接続
+
+```shell
+$ aws ssm start-session ¥
+  --target ${INSTANCEID}
+```
+
+### 確認
+
+```shell
+$ aws rds describe-db-instances ¥
+  --db-instance-identifier aws-loadmap-aurora-instance-1
+$ aws rds describe-db-instances ¥
+  --db-instance-identifier aws-loadmap-aurora-instance-2
+```
+
+* ``DBInstanceStatus`` が ``available`` になるまで待つ。
+
+### 作成
+
+```shell
+$ aws rds create-db-instance ¥
+  --db-instance-identifier aws-loadmap-aurora-instance-1 ¥
+  --db-cluster-identifier aws-loadmap-aurora-cluster ¥
+  --engine aurora-mysql ¥
+  --db-instance-class db.t4g.medium ¥
+  --tags "Key=Name, Value=aws-loadmap-aurora-instance-1"
+$ aws rds create-db-instance ¥
+  --db-instance-identifier aws-loadmap-aurora-instance-2 ¥
+  --db-cluster-identifier aws-loadmap-aurora-cluster ¥
+  --engine aurora-mysql ¥
+  --db-instance-class db.t4g.medium ¥
+  --tags "Key=Name, Value=aws-loadmap-aurora-instance-2"
+```
+
+## 3. ＤＢクラスタ
 
 ### 確認
 
