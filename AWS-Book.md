@@ -483,7 +483,7 @@ $ aws ec2 describe-instance-status ¥
         "Code": 16,
         "Name": "running"
       },
-      "InstantStatus": {
+      "InstanceStatus": {
         "Details": [
           {
             "Name": "reachability",
