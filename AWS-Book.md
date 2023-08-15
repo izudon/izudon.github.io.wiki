@@ -576,6 +576,15 @@ $ aws iam create-role ¥
 ### 確認
 
 ```shell
+$ aws ec2 describe-security-groups ¥
+  --filters "Name=tag:Name, Values=aws-loadmap-ec2-sg" ¥
+  --query "SecurityGroups[].IpPermissions"
+```
+
+
+### 設定（80番ポートを許可）
+
+```shell
 $ aws ec2 authorize-security-group-ingress ¥
   --group-id ${SGRPID} ¥
   --protocol tcp ¥
