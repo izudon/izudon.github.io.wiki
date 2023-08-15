@@ -61,7 +61,7 @@ $ aws ec2 create-security-group ¥
   --tag-specifications "ResourceType=security-group, Tags=[{Key=Name, Value=aws-loadmap-aurora-sg}]"
 ```
 
-## 1. サブネット
+## 1. ＤＢサブネットグループ
 
 ### 確認
 
