@@ -602,10 +602,10 @@ $ aws ec2 create-security-group ¥
 
 ```shell
 $ aws ec2 modify-subnet-attribute ¥
-  --subnet-id ${SUBNETID1APUB} ¥
+  --subnet-id ${PUBSUBID1A} ¥
   --map-public-ip-on-launch
 $ aws ec2 modify-subnet-attribute ¥
-  --subnet-id ${SUBNETID1CPUB} ¥
+  --subnet-id ${PUBSUBID1C} ¥
   --map-public-ip-on-launch
 ```
 
@@ -613,10 +613,10 @@ $ aws ec2 modify-subnet-attribute ¥
 
 ```shell
 $ aws ec2 associate-route-table ¥
-  --subnet-id ${SUBNETID1APUB} ¥
+  --subnet-id ${PUBSUBID1A} ¥
   --route-table-id ${ROUTETBLID} ¥
 $ aws ec2 associate-route-table ¥
-  --subnet-id ${SUBNETID1CPUB} ¥
+  --subnet-id ${PUBSUBID1C} ¥
   --route-table-id ${ROUTETBLID} ¥
 ```
 
