@@ -659,7 +659,7 @@ $ aws ec2 create-route-table ¥
 
 ## 3. インターネットゲートウェイ
 
-### VLC に 適用
+### VPC に 適用
 
 ```shell
 $ aws ec2 attach-internet-gateway ¥
