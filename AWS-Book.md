@@ -449,7 +449,7 @@ $ sudo yum update -y
 $ ip addr show eth0
 ```
 
-### 起動した EC2 に接続
+### 接続
 
 ```shell
 $ aws ssm start-session ¥
@@ -458,7 +458,7 @@ $ aws ssm start-session ¥
 
 ## 4. インスタンス
 
-### インスタンス ID の 確認
+### 確認（IPアドレス）
 
 ```shell
 $ aws ec2 describe-instances ¥
