@@ -1,6 +1,203 @@
 
 [![](https://images-na.ssl-images-amazon.com/images/P/B09X9JVR7Q.09._PC__.jpg)](https://amazon.jp/dp/B09X9JVR7Q)
 
+# ``2.5`` 各リソースの削除
+
+## イメージ
+
+### EC2 スナップショット
+
+```shell
+$ aws ec2 delete-snapshot ¥
+  --snapshot-id ${SNAPSHOTID}
+```
+
+### AMI
+
+```shell
+$ aws ec2 deregister-image ¥
+  --image-id ${AMIID}
+```
+
+## IAM
+
+### IAM ロール
+
+```shell
+$ aws iam delete-role ¥
+  --role-name aws-loadmap-ec2-role
+```
+
+### IAM ロール と IAM ポリシ の 関連付け
+
+```shell
+$ aws iam detach-role-policy ¥
+  --role-name aws-loadmap-ec2-role ¥
+  --policy-arn arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore
+```
+
+### インスタンスプロファイル
+
+```shell
+$ aws iam delete-instance-profile ¥
+  --instance-profile-name aws-loadmap-ec2-instance-profile
+```
+
+### インスタンスプロファイルと IAM ロールの関連付け
+
+```shell
+$ aws iam remove-role-from-instance-profile ¥
+  --instance-profile-name aws-loadmap-ec2-instance-profile
+```
+
+## ネットワーク
+
+### VPC
+
+```shell
+$ aws ec2 delete-vpc ¥
+  --vpc-id ${VPCID}
+```
+
+### ルートテーブル
+
+```shell
+$ aws ec2 delete-route-table ¥
+  --route table-id ${ROUTETBLID}
+```
+
+### サブネット
+
+```shell
+$ aws ec2 delete-subnet ¥
+  --subnet-id ${PUBSUBID1A}
+$ aws ec2 delete-subnet ¥
+  --subnet-id ${PUBSUBID1C}
+$ aws ec2 delete-subnet ¥
+  --subnet-id ${PRVSUBID1A}
+$ aws ec2 delete-subnet ¥
+  --subnet-id ${PRVSUBID1A}
+```
+
+### インターネットゲートウェイ
+
+#### 削除
+
+```shell
+$ aws ec2 delete-internet-gateway ¥
+  --internet-gateway-id ${GTWYID}
+```
+
+#### VPC から デタッチ
+
+```shell
+$ aws ec2 detach-internet-gateway ¥
+  --internet-gateway-id ${GTWYID}
+  --vpc-id ${VPCID}
+```
+
+* ``detach`` で合っている（ ``detouch`` ではない ）
+
+
+## セキュリティグループ
+
+### ALB で 使用分
+
+```shell
+$ aws ec2 delete-security-group ¥
+  --group-id ${SGID}
+```
+
+### EC2 で 使用分
+
+```shell
+$ aws ec2 delete-security-group ¥
+  --group-id ${SGID}
+```
+
+### RDS で 使用分
+
+```shell
+$ aws ec2 delete-security-group ¥
+  --group-id ${SGID}
+```
+
+## Auto Scaling
+
+### 起動テンプレート
+
+```shell
+$ aws ec2 delete-launch-template ¥
+  --launch-template-id ${対象起動テンプレートID}
+```
+
+### Auto Scaling グループ
+
+```shell
+$ aws autoscaling delete-auto-scaling-group ¥
+  --auto-scaling-group-name aws-loadmap-asg
+```
+
+## EC2
+
+### EIP
+
+```shell
+$ aws ec2 releace-address ¥
+  --allocation-id ${EIP割り当てID}
+$ aws ec2 releace-address ¥
+  --allocation-id ${EIP割り当てID}
+```
+
+### インスタンス
+
+```shell
+$ aws ec2 dterminate-instances ¥
+  --instance-ids ${INSTANCEID1} ${INSTANCEID2}
+```
+
+## ALB
+
+### ターゲットグループ
+
+```shell
+$ aws elbv2 delete-target-group ¥
+  --target-group-arn ${TGTGRPID}
+```
+
+### ALB
+
+```shell
+$ aws elbv2 delete-load-balancer ¥
+  --load-balancer-arn ${ELBID}
+```
+
+## ＤＢ
+
+### ＤＢサブネットグループ
+
+```shell
+$ aws rds delete-db-subnet-group ¥
+  --db-subnet-group-name aws-loadmap-rds-subnet-group
+```
+
+### ＤＢクラスタ
+
+```shell
+$ aws rds delete-db-cluster ¥
+  --db-cluster-identifier aws-loadmap-aurora-cluster ¥
+  --skip-final-snapshot
+```
+
+### ＤＢインスタンス
+
+```shell
+$ aws rds delete-db-instance ¥
+  --sb-instance-identifier aws-loadmap-aurora-instance-1
+$ aws rds delete-db-instance ¥
+  --sb-instance-identifier aws-loadmap-aurora-instance-2
+```
+
 # ``2.4`` データベースの構築
 
 ## 5. MySQL のインストールと起動
