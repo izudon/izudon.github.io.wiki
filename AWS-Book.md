@@ -54,7 +54,7 @@ $ aws ec2 authorize-security-group-ingress ¥
 ### 作成
 
 ```shell
-$ aws ec2 create-securitypgroup ¥
+$ aws ec2 create-security-group ¥
   --description "Security group for aws loadmap aurora" ¥
   --group-name "aws-loadmap-aurora-sg" ¥
   --vpc-id "${VPCID}" ¥
