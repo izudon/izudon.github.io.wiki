@@ -494,7 +494,6 @@ $ aws ec2 run-instances ¥
   --iam-instance-profile Name=aws-loadmap-ec2-instance-profile ¥
   --block-device-mappings "DeviceName=/dev/xvda,Ebs={VolumeSize=8, DeleteOnTermination=true, VolumeType=gp3}" ¥
   --tag-specifications "ResourceType=instance, Tags=[{Key=Name, Value=aws-loadmap-ec2-1}]"
-  profile Name=aws-
 ```
 
 ### 最新の Amazon Linux2 の AMI ID の確認
