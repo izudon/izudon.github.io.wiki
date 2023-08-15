@@ -285,7 +285,7 @@ $ aws elbv2 register-targets ¥
   --targets Id=${INSTANCEID1} Id=${INSTANCEID2}
 ```
 
-### 確認
+### 確認（ターゲットグループID）
 
 ```shell
 $ aws elbv2 describe-target-groups ¥
