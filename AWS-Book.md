@@ -240,7 +240,7 @@ $ aws ec2 allocate-address ¥
 * ``PublicIp``, ``AllocationId`` の値をメモ。
 
 
-## 11. ブラウザから確認
+## 10. ALB >> ブラウザから確認
 
 ### ブラウザから確認
 
@@ -256,7 +256,7 @@ $ aws slbv2 describe-load-balancers ¥
   --query LoadBalancers[].DNSName
 ```
 
-## 10. ターゲットグループ
+## 9. ALB >> ターゲットグループ
 
 ### ヘルスチェック
 
@@ -307,7 +307,7 @@ $ aws elbv2 create-target-group ¥
   --tags Key=Name,Value=aws-loadmap-alb-sg
 ```
 
-## 9. ALB
+## 8. ALB
 
 ### 確認
 
@@ -329,7 +329,8 @@ $ aws elbv2 create-load-balancer ¥
 
 * 10分ほどかかる。
 
-## 8. セキュリティグループ（ALB用）
+
+## 7. ALB >> セキュリティグループ
 
 ### 設定（ALB -> EC2 接続を許可（セキュリティグループで））
 
@@ -361,11 +362,30 @@ $ aws ec2 create-security-group ¥
   --tag-specifications "ResourceType=security-group, Tags=[{Key=Name, Value=aws-loadmap-alb-sg}]"
 ```
 
-## 7. AMI イメージから EC2（２台目）を起動
+## 6. イメージ（AMI）
+
+### 接続［２台目］
 
 ```shell
-$ aws ssm start-session --target i-xxxxxxxxxxxxxx
+$ aws ssm start-session ¥
+  --target ${INSTANCEID}
 ```
+
+### 確認（インスタンスID）［２台目］
+
+```shell
+$ aws ec2 describe-instances ¥
+  --filters "Name=tag:Name, Values=aws-loadmap-ec2-1" ¥
+  --query "Reservations[].Instances[].InstanceId"
+```
+
+```
+[
+  "i-xxxxxxxxxxxxxx"
+]
+```
+
+### イメージから起動［２台目］
 
 ```shell
 $ aws ec2 run-instances ¥
@@ -378,8 +398,6 @@ $ aws ec2 run-instances ¥
   --block-device-mappings "DeviceName=/dev/xvdz, Ebs={VolumeSize=8, DeleteOnTermination=true, VolumeType=gp3}" ¥
   --tag-specifications "ResourceType=instance, Tags=[{Key=Name, Value=aws-loadmap-ec2-2}]"
 ```
-
-## 6. イメージ（AMI）
 
 ### 確認（イメージID）
 
