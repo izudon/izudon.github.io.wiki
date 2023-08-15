@@ -467,19 +467,57 @@ $ aws ec2 describe-instances ¥
   [ "10.0.x.x" ]
 ```
 
-### 状態確認
+### 確認（ステータス）
 
 ```shell
 $ aws ec2 describe-instance-status ¥
   --instance-ids ${INSTANCEID}
 ```
 
-### インスタンスIDの確認
+```
+{
+  "InstanceStatuses": [
+    {
+      :
+      "InstanceState": {
+        "Code": 16,
+        "Name": "running"
+      },
+      "InstantStatus": {
+        "Details": [
+          {
+            "Name": "reachability",
+            "Status": "passed"
+          }
+        ],
+        "Status": "ok"
+      },
+      "SystemStatus": {
+        "Details": [
+          {
+            "Name": "reachability",
+            "Status": "passed"
+          }
+        ],
+        "Status": "ok"
+      }
+    }
+  ]
+}
+```
+
+### 確認（インスタンスID）
 
 ```shell
 $ aws ec2 describe-instances ¥
   --filters "Name=tag:Name, Values=aws-loadmap-ec2-1" ¥
   --query "Reservations[].Instances[].InstanceId"
+```
+
+```
+[
+  "i-xxxxxxxxxxxxxx"
+]
 ```
 
 ### 起動
