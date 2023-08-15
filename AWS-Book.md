@@ -331,7 +331,7 @@ $ aws elbv2 create-load-balancer ¥
 
 ## 8. セキュリティグループ（ALB用）
 
-### ALB -> EC2 接続を許可（セキュリティグループで）
+### 設定（ALB -> EC2 接続を許可（セキュリティグループで））
 
 ```shell
 $ aws ec2 authorize-security-group-ingress ¥
@@ -341,7 +341,7 @@ $ aws ec2 authorize-security-group-ingress ¥
   --source-group ${ALBSGID}
 ```
 
-### 読者 -> ALB 接続を許可（IPアドレスで）
+### 設定（読者 -> ALB 接続を許可（IPアドレスで））
 
 ```shell
 $ aws ec2 authorize-security-group-ingress ¥
@@ -351,7 +351,7 @@ $ aws ec2 authorize-security-group-ingress ¥
   --cidr ${読者のパブリックIP}/32
 ```
 
-### セキュリティグループ（ALB用）の作成
+### 作成
 
 ```shell
 $ aws ec2 create-security-group ¥
@@ -379,9 +379,9 @@ $ aws ec2 run-instances ¥
   --tag-specifications "ResourceType=instance, Tags=[{Key=Name, Value=aws-loadmap-ec2-2}]"
 ```
 
-## 6. AMI の 取得
+## 6. イメージ（AMI）
 
-### イメージ ID の 確認
+### 確認（イメージID）
 
 ```shell
 $ aws ec2 describe-images ¥
@@ -389,7 +389,7 @@ $ aws ec2 describe-images ¥
   --query "Images[].ImageId"
 ```
 
-### 状態の確認
+### 確認（状態）
 
 ```shell
 $ aws ec2 describe-images ¥
@@ -397,7 +397,7 @@ $ aws ec2 describe-images ¥
   --query "Images[].State"
 ```
 
-### AMI イメージ の 作成
+### 作成
 
 ```shell
 $ aws ec2 create-image ¥
@@ -407,7 +407,7 @@ $ aws ec2 create-image ¥
   --tag-specifications "ResourceType=image, Tags=[{Key=Name, Value=aws-loadmap-ec2-ami}]"
 ```
 
-## 5. Webサーバの起ち上げ
+## 5. 接続〜Apacheの起ち上げ
 
 ### ブラウザから確認
 
@@ -423,11 +423,13 @@ $ aws ec2 describe-instances ¥
   --query "Reservations[].Instances[].PublicIpAddress"
 ```
 
-### Apache の起動と退出
+### 退出
 
 ```shell
 $ exit
 ```
+
+### Apache の起動
 
 ```shell
 $ sudo systemctl start httpd
@@ -443,10 +445,10 @@ $ sudo yum install -y httpd
 $ sudo yum update -y
 ```
 
-### IP アドレスの確認
+### IP アドレス（パブリック／プライベート）の確認
 
 ```shell
-$ ip addr show eth0
+$ ip addr show
 ```
 
 ### 接続
@@ -458,7 +460,7 @@ $ aws ssm start-session ¥
 
 ## 4. インスタンス
 
-### 確認（IPアドレス）
+### 確認（プライベートIPアドレス）
 
 ```shell
 $ aws ec2 describe-instances ¥
