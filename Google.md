@@ -1,3 +1,7 @@
+* [[Google Calendar]]
+
+# 経営
+
 * [潜入！グーグル経営道場 | ダイヤモンド・オンライン](https://diamond.jp/list/feature/p-googledojo)
   * [グーグル流・5分でチームを強くする方法、伝統の「儀式」を記者も体験](https://diamond.jp/articles/-/233880)
      * **プロペラキャップ** 中途採用のベテランでも、入社して１週間はかぶらなければならない。  
