@@ -1,8 +1,7 @@
 # Biz
 
 * メディア・経営
-  * [[NewsPicks]] / [[PIVOT]] / [[アベプラ|アベプラ傑作選]] / [[ReHacQ]] / [[テレ東BIZ]]
-  * [[www.videonews.com]]
+  * [[NewsPicks]] / [[PIVOT]] / [[アベプラ|アベプラ傑作選]] / [[ReHacQ]] / [[テレ東BIZ]] / [[videonews|www.videonews.com]]
   * [[Google]] / [[OKR]] / [[投信]] / [[知財]] / [[世界標準の経営理論]] / [[ブランド論]]
 * ひと
   * [[森岡毅]] / [[高瀬敦也]] / [[柴田陽子]] / [[宮川俊彦]]
