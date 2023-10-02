@@ -1,3 +1,8 @@
+# Method
+
+* ``requestAnimationFrame()``
+
+
 # Examples
 
 * [Animate a line - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/examples/animate-a-line/)
