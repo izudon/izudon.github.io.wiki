@@ -1,10 +1,10 @@
-# ``map.triggetRepaint()``
+# 1. ``map.triggetRepaint()``
 
 * [Class: Map - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/API/classes/maplibregl.Map/#triggerrepaint)
 * [Add an animated icon to the map - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/examples/add-image-animated/)
 * [Interface: CustomLayerInterface - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/API/interfaces/maplibregl.CustomLayerInterface/)
 
-# ``requestAnimationFrame()``
+# 2. ``requestAnimationFrame()``
 
 ## Method
 
