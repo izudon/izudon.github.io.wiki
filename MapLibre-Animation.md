@@ -1,6 +1,14 @@
-# Method
+# ``map.triggetRepaint()``
 
-* ``requestAnimationFrame()``  
+* [Class: Map - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/API/classes/maplibregl.Map/#triggerrepaint)
+* [Add an animated icon to the map - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/examples/add-image-animated/)
+* [Interface: CustomLayerInterface - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/API/interfaces/maplibregl.CustomLayerInterface/)
+
+# ``requestAnimationFrame()``
+
+## Method
+
+* [``requestAnimationFrame()``](https://developer.mozilla.org/ja/docs/Web/API/window/requestAnimationFrame)  
   ``animation = requestAnimationFrame(animateFunction)``
   * アニメーション関数 ``animateFunction`` を引数に取り、アニメーションを開始する。
     * アニメーション関数 ``animateFunction`` は、  
@@ -13,12 +21,12 @@
       [``performace.now()``](https://developer.mozilla.org/ja/docs/Web/API/Performance/now) などで取ることができる。  
       スタートボタンを押した時点からの経過時間により描画をしたい場合などはこれを用いる。
   * 戻り値 ``animation`` は、アニメーションをキャンセルするときなどに用いる。
-* ``cancelAnimationFrame()``  
+* [``cancelAnimationFrame()``](https://developer.mozilla.org/ja/docs/Web/API/Window/cancelAnimationFrame)  
   ``cancelAnimationFrame(animation)``
   * ``requestAnimationFrame()`` の戻り値を引数に取り、当該アニメーションを止める。
 
 
-# Examples
+## Examples
 
 * [Animate a line - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/examples/animate-a-line/)
 * [Animate a point - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/examples/animate-point-along-line/)
