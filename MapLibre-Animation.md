@@ -1,4 +1,4 @@
-# 1. ``map.triggetRepaint()``
+# 1. ``map.triggerRepaint()``
 
 * [Class: Map - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/API/classes/maplibregl.Map/#triggerrepaint)
 * [Add an animated icon to the map - MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/examples/add-image-animated/)
