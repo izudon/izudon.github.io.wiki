@@ -1,6 +1,7 @@
 # Method
 
-* ``animation = requestAnimationFrame(animateFunction)``
+* ``requestAnimationFrame()``  
+  ``animation = requestAnimationFrame(animateFunction)``
   * アニメーション関数 ``animateFunction`` を引数に取り、アニメーションを開始する。
     * アニメーション関数 ``animateFunction`` は、  
       第一引数に [ミリ秒単位の時刻](https://developer.mozilla.org/ja/docs/Web/API/DOMHighResTimeStamp)
@@ -12,7 +13,8 @@
       [``performace.now()``](https://developer.mozilla.org/ja/docs/Web/API/Performance/now) などで取ることができる。  
       スタートボタンを押した時点からの経過時間により描画をしたい場合などはこれを用いる。
   * 戻り値 ``animation`` は、アニメーションをキャンセルするときなどに用いる。
-* ``cancelAnimationFrame(animation)``
+* ``cancelAnimationFrame()``  
+  ``cancelAnimationFrame(animation)``
   * ``requestAnimationFrame()`` の戻り値を引数に取り、当該アニメーションを止める。
 
 
