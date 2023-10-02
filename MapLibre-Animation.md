@@ -1,6 +1,7 @@
 # Method
 
 * ``requestAnimationFrame()``
+* ``cancelAnimationFrame()``
 
 
 # Examples
