@@ -350,7 +350,7 @@
 
 [![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/variable-label-placement.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/variable-label-placement/)
 
-## [[0880 Variable label placement|mle-0880]]  
+## [[0880 Variable label placement with offset|mle-0880]]  
 
 [![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/variable-offset-label-placement.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/variable-offset-label-placement/)
 
