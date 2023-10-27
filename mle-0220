@@ -1,0 +1,10 @@
+# 0220 Change building color based on zoom level
+
+[![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/change-building-color-based-on-zoom-level.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/change-building-color-based-on-zoom-level/)
+
+```javascript
+// ...
+```
+
+----
+[[MapLibre Examples]] Add a comment on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org/) by [Masakazu IZUI](https://github.com/izudon)

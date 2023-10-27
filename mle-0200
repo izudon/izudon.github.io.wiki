@@ -1,0 +1,10 @@
+# 0200 Add a canvas source
+
+[![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/canvas-source.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/canvas-source/)
+
+```javascript
+// ...
+```
+
+----
+[[MapLibre Examples]] Add a comment on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org/) by [Masakazu IZUI](https://github.com/izudon)

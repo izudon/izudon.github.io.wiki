@@ -1,0 +1,10 @@
+# 0020 Extrude polygons for 3D indoor mapping
+
+[![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/3d-extrusion-floorplan.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/3d-extrusion-floorplan/)
+
+```javascript
+// ...
+```
+
+----
+[[MapLibre Examples]] Add a comment on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org/) by [Masakazu IZUI](https://github.com/izudon)

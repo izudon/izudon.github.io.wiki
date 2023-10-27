@@ -1,0 +1,10 @@
+# 0800 Display a satellite map
+
+[![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/satellite-map.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/satellite-map/)
+
+```javascript
+// ...
+```
+
+----
+[[MapLibre Examples]] Add a comment on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org/) by [Masakazu IZUI](https://github.com/izudon)

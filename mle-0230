@@ -1,0 +1,10 @@
+# 0230 Change the case of labels
+
+[![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/change-case-of-labels.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/change-case-of-labels/)
+
+```javascript
+// ...
+```
+
+----
+[[MapLibre Examples]] Add a comment on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org/) by [Masakazu IZUI](https://github.com/izudon)

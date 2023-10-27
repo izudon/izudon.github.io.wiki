@@ -1,0 +1,10 @@
+# 0060 Add a default marker
+
+[![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/add-a-marker.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/add-a-marker/)
+
+```javascript
+// ...
+```
+
+----
+[[MapLibre Examples]] Add a comment on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org/) by [Masakazu IZUI](https://github.com/izudon)

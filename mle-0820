@@ -1,0 +1,10 @@
+# 0820 Set pitch and bearing
+
+[![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/set-perspective.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/set-perspective/)
+
+```javascript
+// ...
+```
+
+----
+[[MapLibre Examples]] Add a comment on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org/) by [Masakazu IZUI](https://github.com/izudon)
