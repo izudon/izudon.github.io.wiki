@@ -1,3 +1,5 @@
+* Add a comments on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org) .
+
 # Index with image
 
 ## [[0010 Display buildings in 3D|mle-0010]]  
