@@ -1,4 +1,4 @@
-* Add a comments on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org) .
+* Add comments on every [example](https://maplibre.org/maplibre-gl-js/docs/examples/) of [MapLibre GL JS](https://maplibre.org) .
 * Every title may link to my commentary page.
 * Every banner will link to its official example page.
 
