@@ -1,5 +1,3 @@
-# 0930 Fit to the bounds of a LineString
-
 [![](https://raw.githubusercontent.com/izudon/izudon.github.io/master/assets/images/maplibre-examples/600/zoomto-linestring.jpg)](https://maplibre.org/maplibre-gl-js/docs/examples/zoomto-linestring/)
 
 * ``map.fitBounds()`` するためのバウンディングボックスをさてどうやって算出するか。
