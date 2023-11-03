@@ -1,6 +1,3 @@
-[![](https://img.youtube.com/vi/m8udFJgDjuM/mqdefault.jpg)](https://youtu.be/m8udFJgDjuM)
-[![](https://img.youtube.com/vi/PxeHf5YcnpE/mqdefault.jpg)](https://youtu.be/PxeHf5YcnpE)
-
 # シン・起業塾
 
 [![](https://img.youtube.com/vi/KgXxEln_Wdk/mqdefault.jpg)](https://youtu.be/KgXxEln_Wdk)
