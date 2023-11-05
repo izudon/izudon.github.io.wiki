@@ -39,7 +39,7 @@
   * [[locale]] / [[hostname]] / [[systemd]] / [[deb]] / [[apt]] / [[ssh]]  
   * [[運用設計]] / [[Bootable USB Making on Mac]] / [[AWS]]
 * [[機械学習]]
-  * [[Python]] / [[Pillow]] / [[Matplotlib]] / [[NumPy]]
+  * [[Python]] / [[Pillow]] / [[Matplotlib]] / [[NumPy]] / [[自然言語処理]]
   * [[scikit-learn と TensorFlow による実践機械学習]]
   * [[ゼロから作る Deep Learning]]
   * [[ゼロから作る Deep Learning 2]]
