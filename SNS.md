@@ -1,5 +1,6 @@
 
 * Zenly
   * whoo
-  * NauNau
+  * [[NauNau]]
   * 友どこ
+* [[Yay!]]
