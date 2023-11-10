@@ -19,6 +19,10 @@
   ```
   USE db_name ;
   ```
+* [テーブルの一覧](https://dev.mysql.com/doc/refman/8.0/ja/show-tables.html)
+  ```
+  SHOW TABLES ;
+  ```
 
 # DDL
 
