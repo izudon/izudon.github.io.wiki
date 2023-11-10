@@ -3,7 +3,7 @@
 
 # System
 
-* [データベースの一覧]()
+* [データベースの一覧](https://dev.mysql.com/doc/refman/8.0/ja/show-databases.html)
   ```
   SHOW DATABASES ;
   ```
@@ -14,6 +14,10 @@
 * [ユーザの一覧](https://www.dbonline.jp/mariadb/user/index2.html)
   ```
   SELECT host, user FROM mysql.user ;
+  ```
+* [データベースの選択](https://dev.mysql.com/doc/refman/8.0/ja/use.html)
+  ```
+  USE db_name ;
   ```
 
 # DDL
