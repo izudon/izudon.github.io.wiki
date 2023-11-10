@@ -23,6 +23,10 @@
   ```
   SHOW TABLES ;
   ```
+* [テーブルのカラムの一覧](https://dev.mysql.com/doc/refman/8.0/ja/show-columns.html)
+  ```
+  SHOW COLUMNS FROM tbl_name;
+  ```
 
 # DDL
 
