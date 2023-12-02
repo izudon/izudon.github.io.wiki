@@ -5,11 +5,13 @@
 
 # そうでなくてもストリートピアノ
 
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/TJnNQH0HEfk/mqdefault.jpg)](https://youtu.be/TJnNQH0HEfk)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/e3VGgh-STok/mqdefault.jpg)](https://youtu.be/e3VGgh-STok)
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/C6Vz4RBrX0o/mqdefault.jpg)](https://youtu.be/C6Vz4RBrX0o)
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/VTBuW4VJNfw/mqdefault.jpg)](https://youtu.be/VTBuW4VJNfw)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/gd7Elq0Cfrw/mqdefault.jpg)](https://youtu.be/gd7Elq0Cfrw)
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/C6Vz4RBrX0o/mqdefault.jpg)](https://youtu.be/C6Vz4RBrX0o)
 
 # 追悼ラジオ
 
