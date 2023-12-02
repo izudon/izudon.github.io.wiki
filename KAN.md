@@ -40,14 +40,14 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/O4Bl0ehLQic/mqdefault.jpg)](https://youtu.be/O4Bl0ehLQic)
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/ENUoVSi5fgE/mqdefault.jpg)](https://youtu.be/ENUoVSi5fgE)
-
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/JsTbEPYomhA/mqdefault.jpg)](https://youtu.be/JsTbEPYomhA)
 
 # ap bank fes
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/FxM3xMP1N5k/mqdefault.jpg)](https://youtu.be/FxM3xMP1N5k)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/aXuXFR3BN-U/mqdefault.jpg)](https://youtu.be/aXuXFR3BN-U)
 
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/3AMeXt44Bhk/mqdefault.jpg)](https://youtu.be/3AMeXt44Bhk)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/BGeMtd-A19E/mqdefault.jpg)](https://youtu.be/BGeMtd-A19E)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/cZSdyC2vsh0/mqdefault.jpg)](https://youtu.be/cZSdyC2vsh0)
 
 順に '07 '08 '10 '12
