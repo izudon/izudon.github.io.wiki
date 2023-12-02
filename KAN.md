@@ -35,10 +35,10 @@
 
 ## その他
 
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/ENUoVSi5fgE/mqdefault.jpg)](https://youtu.be/ENUoVSi5fgE)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/qRJzD3lGNP0/mqdefault.jpg)](https://youtu.be/qRJzD3lGNP0)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/O4Bl0ehLQic/mqdefault.jpg)](https://youtu.be/O4Bl0ehLQic)
 
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/qRJzD3lGNP0/mqdefault.jpg)](https://youtu.be/qRJzD3lGNP0)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/ENUoVSi5fgE/mqdefault.jpg)](https://youtu.be/ENUoVSi5fgE)
 
 
 # ap bank fes
