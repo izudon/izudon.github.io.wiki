@@ -52,6 +52,9 @@
 
 順に '07 '08 '10 '12
 
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/5We-EbvivrU/mqdefault.jpg)](https://youtu.be/5We-EbvivrU)
+
+
 # 人となり
 
 * [三谷幸喜氏がKANさんの明るくオシャレな人柄しのぶ「100％ジョークしか言わないような方」](https://www.nikkansports.com/entertainment/news/202311190000318.html)
