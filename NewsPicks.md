@@ -1,3 +1,9 @@
+# [シン・事業承継](https://newspicks.com/movie-series/138)
+
+[![](https://img.youtube.com/vi/h9U2D7v_GKk/mqdefault.jpg)](https://youtu.be/h9U2D7v_GKk)
+[![](https://img.youtube.com/vi/4-Rlb9lCgvw/mqdefault.jpg)](https://youtu.be/4-Rlb9lCgvw)
+
+
 # [THE UPDATE](https://newspicks.com/movie-series/10)
 
 [![](https://img.youtube.com/vi/EOYGUF5mRB8/mqdefault.jpg)](https://youtu.be/EOYGUF5mRB8)
@@ -22,6 +28,9 @@
 
 
 # [2 Sides](https://newspicks.com/movie-series/86)
+
+[![](https://img.youtube.com/vi/i7kfJ8OLU8Q/mqdefault.jpg)](https://youtu.be/i7kfJ8OLU8Q)
+[![](https://img.youtube.com/vi/tcUoDFbSu_U/mqdefault.jpg)](https://youtu.be/tcUoDFbSu_U)
 
 [![](https://img.youtube.com/vi/2tStdhBtCDU/mqdefault.jpg)](https://youtu.be/2tStdhBtCDU)
 [![](https://img.youtube.com/vi/xLdwAZU2iuc/mqdefault.jpg)](https://youtu.be/xLdwAZU2iuc)
