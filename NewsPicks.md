@@ -32,6 +32,8 @@
 [![](https://img.youtube.com/vi/i7kfJ8OLU8Q/mqdefault.jpg)](https://youtu.be/i7kfJ8OLU8Q)
 [![](https://img.youtube.com/vi/tcUoDFbSu_U/mqdefault.jpg)](https://youtu.be/tcUoDFbSu_U)
 
+* 皆さんそのための武器をこの長い子ども期間の中で本当にくれたんですか。
+
 [![](https://img.youtube.com/vi/2tStdhBtCDU/mqdefault.jpg)](https://youtu.be/2tStdhBtCDU)
 [![](https://img.youtube.com/vi/xLdwAZU2iuc/mqdefault.jpg)](https://youtu.be/xLdwAZU2iuc)
 
