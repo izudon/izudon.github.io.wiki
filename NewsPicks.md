@@ -31,6 +31,9 @@
 
 ## 教育
 
+[![](https://img.youtube.com/vi/LsMCzp3Vpc8/mqdefault.jpg)](https://youtu.be/LsMCzp3Vpc8)
+[![](https://img.youtube.com/vi/7Wd1H1BlMLA/mqdefault.jpg)](https://youtu.be/7Wd1H1BlMLA)
+
 [![](https://img.youtube.com/vi/LrgwKZsp7z4/mqdefault.jpg)](https://youtu.be/LrgwKZsp7z4)
 [![](https://img.youtube.com/vi/WaPwmTsow2I/mqdefault.jpg)](https://youtu.be/WaPwmTsow2I)
 
