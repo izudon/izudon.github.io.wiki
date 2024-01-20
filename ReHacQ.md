@@ -1,3 +1,8 @@
+# ズタズタ English
+
+[![](https://img.youtube.com/vi/TAdkp0uIpyA/mqdefault.jpg)](https://youtu.be/TAdkp0uIpyA)
+[![](https://img.youtube.com/vi/bAhFgnlCNKk/mqdefault.jpg)](https://youtu.be/bAhFgnlCNKk)
+
 # シン・起業塾
 
 [![](https://img.youtube.com/vi/KgXxEln_Wdk/mqdefault.jpg)](https://youtu.be/KgXxEln_Wdk)
