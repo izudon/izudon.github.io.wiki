@@ -6,6 +6,9 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/jyAZpcjzxFU/mqdefault.jpg)](https://youtu.be/jyAZpcjzxFU)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/hio2XdBPW5Y/mqdefault.jpg)](https://youtu.be/hio2XdBPW5Y)
 
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/5iuWBR80ZWs/mqdefault.jpg)](https://youtu.be/5iuWBR80ZWs)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/lp7PPFsnQAE/mqdefault.jpg)](https://youtu.be/lp7PPFsnQAE)
+
 
 # ズタズタ English
 
