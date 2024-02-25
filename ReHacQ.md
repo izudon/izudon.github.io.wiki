@@ -1,3 +1,12 @@
+# 物理学入門
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/jyAZpcjzxFU/mqdefault.jpg)](https://youtu.be/jyAZpcjzxFU)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/hio2XdBPW5Y/mqdefault.jpg)](https://youtu.be/hio2XdBPW5Y)
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/jyAZpcjzxFU/mqdefault.jpg)](https://youtu.be/jyAZpcjzxFU)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/hio2XdBPW5Y/mqdefault.jpg)](https://youtu.be/hio2XdBPW5Y)
+
+
 # ズタズタ English
 
 [![](https://img.youtube.com/vi/TAdkp0uIpyA/mqdefault.jpg)](https://youtu.be/TAdkp0uIpyA)
