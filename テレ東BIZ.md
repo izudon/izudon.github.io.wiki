@@ -1,3 +1,8 @@
+# カド立つ 興梠一郎
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/xxxxxxxxxxx/mqdefault.jpg)](https://youtu.be/xxxxxxxxxxx)
+SQh2N9bLxEQ
+
 # その灯を消すな！
 
 2023.06.04
