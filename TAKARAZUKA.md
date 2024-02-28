@@ -11,6 +11,7 @@
 # ``2023.12.27`` 証言
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/rpR1ASSRS94/mqdefault.jpg)](https://youtu.be/rpR1ASSRS94)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/MVNoLKf4Z3Q/mqdefault.jpg)](https://youtu.be/MVNoLKf4Z3Q)
 
 
 # ``2023.12.07`` 証拠が提示
