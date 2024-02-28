@@ -8,7 +8,7 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/BO1397lAejo/mqdefault.jpg)](https://youtu.be/BO1397lAejo)
 
 
-## ``2023.12.17`` 証言
+# ``2023.12.17`` 証言
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/rpR1ASSRS94/mqdefault.jpg)](https://youtu.be/rpR1ASSRS94)
 
@@ -18,13 +18,18 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/M_kEd-rpugc/mqdefault.jpg)](https://youtu.be/M_kEd-rpugc)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/MztikLOzUPY/mqdefault.jpg)](https://youtu.be/MztikLOzUPY)
 
+# ``2023.12.01`` 阪急・劇団側会見
 
-# ``2023.11.10`` 弁護側会見 以後 証言相次ぐ
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/gP9-u6LWNLQ/mqdefault.jpg)](https://youtu.be/gP9-u6LWNLQ)
+
+
+# ``2023.11.10`` 両者会見 以後 証言相次ぐ
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/w6qHZIy1hiA/mqdefault.jpg)](https://youtu.be/w6qHZIy1hiA)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/P-ONMVVDN-c/mqdefault.jpg)](https://youtu.be/P-ONMVVDN-c)
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/CrmkyRuwlfc/mqdefault.jpg)](https://youtu.be/CrmkyRuwlfc)
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/8xfEmnU3rcI/mqdefault.jpg)](https://youtu.be/8xfEmnU3rcI)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/sxEvnjJPxL4/mqdefault.jpg)](https://youtu.be/sxEvnjJPxL4)
 
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/8xfEmnU3rcI/mqdefault.jpg)](https://youtu.be/8xfEmnU3rcI)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/qg3laPakmUI/mqdefault.jpg)](https://youtu.be/qg3laPakmUI)
