@@ -23,13 +23,16 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/gP9-u6LWNLQ/mqdefault.jpg)](https://youtu.be/gP9-u6LWNLQ)
 
 
-# ``2023.11.10`` 両者会見 以後 証言相次ぐ
+# ``2023.11.10-15`` 両者会見 以後 証言相次ぐ
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/w6qHZIy1hiA/mqdefault.jpg)](https://youtu.be/w6qHZIy1hiA)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/P-ONMVVDN-c/mqdefault.jpg)](https://youtu.be/P-ONMVVDN-c)
 
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/IVO8GJXYrmo/mqdefault.jpg)](https://youtu.be/IVO8GJXYrmo)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/CrmkyRuwlfc/mqdefault.jpg)](https://youtu.be/CrmkyRuwlfc)
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/sxEvnjJPxL4/mqdefault.jpg)](https://youtu.be/sxEvnjJPxL4)
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/8xfEmnU3rcI/mqdefault.jpg)](https://youtu.be/8xfEmnU3rcI)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/sxEvnjJPxL4/mqdefault.jpg)](https://youtu.be/sxEvnjJPxL4)
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/P_0rTTnBWQw/mqdefault.jpg)](https://youtu.be/P_0rTTnBWQw)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/qg3laPakmUI/mqdefault.jpg)](https://youtu.be/qg3laPakmUI)
