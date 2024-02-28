@@ -35,6 +35,8 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/sxEvnjJPxL4/mqdefault.jpg)](https://youtu.be/sxEvnjJPxL4)
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/P_0rTTnBWQw/mqdefault.jpg)](https://youtu.be/P_0rTTnBWQw)
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/w-Ua6xUX0rQ/mqdefault.jpg)](https://youtu.be/w-Ua6xUX0rQ)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/PkU5fydMw_4/mqdefault.jpg)](https://youtu.be/PkU5fydMw_4)
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/gP9-u6LWNLQ/mqdefault.jpg)](https://youtu.be/gP9-u6LWNLQ)
