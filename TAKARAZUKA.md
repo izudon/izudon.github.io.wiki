@@ -23,6 +23,11 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/gdtdrOZpg6c/mqdefault.jpg)](https://youtu.be/gdtdrOZpg6c)
 
 
+# ``2023.12.01`` 公演再開
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/3lH7r9TZvLk/mqdefault.jpg)](https://youtu.be/3lH7r9TZvLk)
+
+
 # ``2023.11.10-15`` 両者会見 以後 証言相次ぐ
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/w6qHZIy1hiA/mqdefault.jpg)](https://youtu.be/w6qHZIy1hiA)
@@ -39,5 +44,8 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/w-Ua6xUX0rQ/mqdefault.jpg)](https://youtu.be/w-Ua6xUX0rQ)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/PkU5fydMw_4/mqdefault.jpg)](https://youtu.be/PkU5fydMw_4)
 
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/gP9-u6LWNLQ/mqdefault.jpg)](https://youtu.be/gP9-u6LWNLQ)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/XnLHw8OKaOc/mqdefault.jpg)](https://youtu.be/XnLHw8OKaOc)
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/qg3laPakmUI/mqdefault.jpg)](https://youtu.be/qg3laPakmUI)
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/gP9-u6LWNLQ/mqdefault.jpg)](https://youtu.be/gP9-u6LWNLQ)
+
