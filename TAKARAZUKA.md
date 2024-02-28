@@ -8,6 +8,11 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/BO1397lAejo/mqdefault.jpg)](https://youtu.be/BO1397lAejo)
 
 
+## ``2023.12.17`` 証言
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/rpR1ASSRS94/mqdefault.jpg)](https://youtu.be/rpR1ASSRS94)
+
+
 # ``2023.12.07`` 証拠が提示
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/M_kEd-rpugc/mqdefault.jpg)](https://youtu.be/M_kEd-rpugc)
