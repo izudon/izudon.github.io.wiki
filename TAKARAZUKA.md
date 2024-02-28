@@ -49,3 +49,7 @@
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/gP9-u6LWNLQ/mqdefault.jpg)](https://youtu.be/gP9-u6LWNLQ)
 
+
+# ``2023.10.08`` 当初は否定されていた
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/Mn8Z2XOMxg8/mqdefault.jpg)](https://youtu.be/Mn8Z2XOMxg8)
