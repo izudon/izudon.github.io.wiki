@@ -34,6 +34,9 @@
 
 * 皆さんそのための武器をこの長い子ども期間の中で本当にくれたんですか。
 
+[![](https://img.youtube.com/vi/KdPXWQexkVE/mqdefault.jpg)](https://youtu.be/KdPXWQexkVE)
+[![](https://img.youtube.com/vi/R_n93n7LCoI/mqdefault.jpg)](https://youtu.be/R_n93n7LCoI)
+
 [![](https://img.youtube.com/vi/2tStdhBtCDU/mqdefault.jpg)](https://youtu.be/2tStdhBtCDU)
 [![](https://img.youtube.com/vi/xLdwAZU2iuc/mqdefault.jpg)](https://youtu.be/xLdwAZU2iuc)
 
