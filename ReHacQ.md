@@ -18,7 +18,7 @@
 # シン・起業塾
 
 [![](https://img.youtube.com/vi/rZR3bgwNdGM/mqdefault.jpg)](https://youtu.be/rZR3bgwNdGM)
-[![](https://img.youtube.com/vi/rZR3bgwNdGM/mqdefault.jpg)](https://youtu.be/rZR3bgwNdGM)
+[![](https://img.youtube.com/vi/io-4-MxNgz0/mqdefault.jpg)](https://youtu.be/io-4-MxNgz0)
 
 [![](https://img.youtube.com/vi/KgXxEln_Wdk/mqdefault.jpg)](https://youtu.be/KgXxEln_Wdk)
 [![](https://img.youtube.com/vi/He1S2WOzoGc/mqdefault.jpg)](https://youtu.be/He1S2WOzoGc)
