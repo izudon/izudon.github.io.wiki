@@ -4,6 +4,8 @@
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/-I-Vfv21Wb4/mqdefault.jpg)](https://youtu.be/-I-Vfv21Wb4)
 
+* 猫カフェの国だったのかという気もしなくもないが。
+
 ``2023.04.05`` / ``2023.04.06``
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/CsNl7P8OZFQ/mqdefault.jpg)](https://youtu.be/CsNl7P8OZFQ)
