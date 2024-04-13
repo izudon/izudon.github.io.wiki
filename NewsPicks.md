@@ -29,6 +29,9 @@
 
 # [2 Sides](https://newspicks.com/movie-series/86)
 
+[![](https://img.youtube.com/vi/LbaJ8gpnsbE/mqdefault.jpg)](https://youtu.be/LbaJ8gpnsbE)
+[![](https://img.youtube.com/vi/b0hiEB4zNTE/mqdefault.jpg)](https://youtu.be/b0hiEB4zNTE)
+
 [![](https://img.youtube.com/vi/i7kfJ8OLU8Q/mqdefault.jpg)](https://youtu.be/i7kfJ8OLU8Q)
 [![](https://img.youtube.com/vi/tcUoDFbSu_U/mqdefault.jpg)](https://youtu.be/tcUoDFbSu_U)
 
