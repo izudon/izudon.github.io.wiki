@@ -34,6 +34,9 @@
 [![](https://img.youtube.com/vi/ICa-kPR2-Q4/mqdefault.jpg)](https://youtu.be/ICa-kPR2-Q4)
 [![](https://img.youtube.com/vi/xEZxd04w3kI/mqdefault.jpg)](https://youtu.be/xEZxd04w3kI)
 
+[![](https://img.youtube.com/vi/BdKlHEj64pw/mqdefault.jpg)](https://youtu.be/BdKlHEj64pw)
+[![](https://img.youtube.com/vi/MlPzSqjuZpY/mqdefault.jpg)](https://youtu.be/MlPzSqjuZpY)
+
 [![](https://img.youtube.com/vi/LbaJ8gpnsbE/mqdefault.jpg)](https://youtu.be/LbaJ8gpnsbE)
 [![](https://img.youtube.com/vi/b0hiEB4zNTE/mqdefault.jpg)](https://youtu.be/b0hiEB4zNTE)
 
