@@ -18,4 +18,7 @@
 # DYNAMITE
 
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/SZddmLsF4lI/mqdefault.jpg)](https://youtu.be/SZddmLsF4lI?si=e4KD4tfktVbEkQZ5)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/lPCCn5hAGJA/mqdefault.jpg)](https://youtu.be/lPCCn5hAGJA?si=ch0fQkUE8euH1c2l)
 
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/zOvFbWf5fX0/mqdefault.jpg)](https://youtu.be/zOvFbWf5fX0?si=w4yk8r_cQd8vDoS6)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/CN4fffh7gmk/mqdefault.jpg)](https://youtu.be/CN4fffh7gmk?si=pf-AYwGn_kxBFWHj)
