@@ -1,14 +1,6 @@
 # 物理学入門
 
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/DEG9OZoYzIU/mqdefault.jpg)](https://youtu.be/DEG9OZoYzIU)
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/4yiyaq0q6xQ/mqdefault.jpg)](https://youtu.be/4yiyaq0q6xQ)
-
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/jyAZpcjzxFU/mqdefault.jpg)](https://youtu.be/jyAZpcjzxFU)
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/hio2XdBPW5Y/mqdefault.jpg)](https://youtu.be/hio2XdBPW5Y)
-
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/5iuWBR80ZWs/mqdefault.jpg)](https://youtu.be/5iuWBR80ZWs)
-[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/lp7PPFsnQAE/mqdefault.jpg)](https://youtu.be/lp7PPFsnQAE)
-
+* -> [[野村泰紀]]
 
 # ズタズタ English
 
