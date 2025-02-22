@@ -27,6 +27,12 @@
 [![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/d5F8t1IoEws/mqdefault.jpg)](https://youtu.be/d5F8t1IoEws?si=GO6MrhkYFcUfRqS6)
 
 
+## その他
+
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/S8i9bAfY2sY/mqdefault.jpg)](https://youtu.be/S8i9bAfY2sY?si=iAbn3gMQkxmxHysk)
+[![〇〇〇〇〇 - YouTube](https://img.youtube.com/vi/MndStH9g19s/mqdefault.jpg)](https://youtu.be/MndStH9g19s?si=KAvYULhSSRMucO7X)
+
+
 # メディア露出
 
 ## ``2024.10`` PIVOT NewsPicks etc.
