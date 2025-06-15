@@ -87,6 +87,7 @@
   [山陽電気鉄道](https://www.google.co.jp/search?tbm=nws&q=%E5%B1%B1%E9%99%BD%E9%9B%BB%E6%B0%97%E9%89%84%E9%81%93)
 / [山陽バス](https://www.google.co.jp/search?tbm=nws&q=%E5%B1%B1%E9%99%BD%E3%83%90%E3%82%B9)
 / [神姫バス](https://www.google.co.jp/search?tbm=nws&q=%E7%A5%9E%E5%A7%AB%E3%83%90%E3%82%B9)
+/ [Java Spring Framework](https://www.google.co.jp/search?tbm=nws&q=java+spring+framework)
 * [地理院](https://www.google.co.jp/search?tbm=nws&q=%E5%9C%B0%E7%90%86%E9%99%A2)
 / [地理空間情報](https://www.google.co.jp/search?tbm=nws&q=%E5%9C%B0%E7%90%86%E7%A9%BA%E9%96%93%E6%83%85%E5%A0%B1)
 / [ベクトルタイル](https://www.google.co.jp/search?tbm=nws&q=%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%AB)
